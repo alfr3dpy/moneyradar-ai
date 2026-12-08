@@ -23,4 +23,14 @@ class TestAnalyze(unittest.TestCase):
         r=run(record("a","Need PDF export"),record("b","Looking for PDF invoice","Hacker News"));self.assertEqual(r["source_types"],2);self.assertEqual(r["score"],39)
     def test_cap(self):
         r=run(*[record(str(i),"Need PDF export",repo="a/"+str(i)) for i in range(15)]);self.assertLessEqual(r["score"],75)
+    def test_show_hn_not_demand(self):
+        r=run(record("a","Show HN: alternative to PDF invoice software","Hacker News"));self.assertEqual(r["score"],0);self.assertEqual(r["promotions_excluded"],1)
+    def test_fix_not_demand(self):
+        self.assertEqual(run(record("a","fix(pdf): missing invoice table borders"))["score"],0)
+    def test_export_word_not_demand(self):
+        self.assertEqual(run(record("a","PDF export tool"))["score"],0)
+    def test_payment_language_not_verified(self):
+        r=run(record("a","Would pay for PDF invoice export","Hacker News"));self.assertEqual(r["payment_language_count"],1);self.assertFalse(r["payment_verified"])
+    def test_multi_topic(self):
+        x=record("a","Need PDF invoice export",query="other");x["queries"]=["other","PDF invoice"];self.assertEqual(run(x)["evidence_count"],1)
 if __name__=="__main__":unittest.main()

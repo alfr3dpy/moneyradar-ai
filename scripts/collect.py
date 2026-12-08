@@ -35,7 +35,7 @@ def collect(fetch=get,now=None):
             found=[]
             for x in result[key]:
                 y=convert(x,topic)
-                if y['title'] and url_ok(y['url']): found.append(y);items[y['id']]=y
+                if y['title'] and url_ok(y['url']): found.append(y);y['queries']=sorted(set(items.get(y['id'],{}).get('queries',[])+[topic]));items[y['id']]=y
             status.append(dict(source=name,topic=topic,ok=True,count=len(found),partial=bool(result.get('incomplete_results',False))))
         except Exception as e:
             status.append(dict(source=name,topic=topic,ok=False,count=0,error=type(e).__name__+(' HTTP '+str(e.code) if hasattr(e,'code') else '')))
@@ -43,10 +43,14 @@ def collect(fetch=get,now=None):
         run('GitHub Issues',q,'https://api.github.com/search/issues',dict(q=f'"{q}" in:title is:issue is:open created:>={recent}',sort='created',order='desc',per_page=20),'items',lambda x,q:item('gh-'+str(x['id']),x['title'],x.get('body'),x['html_url'],x.get('created_at'),'GitHub',q,x.get('reactions',{}).get('total_count'),x.get('comments'),[x['repository_url'].split('/repos/')[-1]] if '/repos/' in x.get('repository_url','') else []))
         run('GitHub Depoları',q,'https://api.github.com/search/repositories',dict(q=f'"{q}" in:name,description pushed:>={recent}',sort='updated',order='desc',per_page=8),'items',lambda x,q:item('repo-'+str(x['id']),x['full_name'],str(x.get('description') or '')+' | Lisans: '+str((x.get('license') or {}).get('spdx_id','Belirsiz'))+' | Son kod gönderimi: '+str(x.get('pushed_at',''))[:10],x['html_url'],x.get('pushed_at'),'GitHub Deposu',q,x.get('stargazers_count'),0,[x['full_name']]))
         run('Hacker News',q,'https://hn.algolia.com/api/v1/search',dict(query=q,tags='story',hitsPerPage=12,numericFilters='created_at_i>='+str(int(cutoff.timestamp()))),'hits',lambda x,q:item('hn-'+str(x['objectID']),x.get('title'),x.get('story_text'), 'https://news.ycombinator.com/item?id='+urllib.parse.quote(str(x['objectID']),safe=''),x.get('created_at'),'Hacker News',q,x.get('points'),x.get('num_comments')))
+        run('Ask HN',q,'https://hn.algolia.com/api/v1/search_by_date',dict(query=q,tags='ask_hn',hitsPerPage=20,numericFilters='created_at_i>='+str(int(cutoff.timestamp()))),'hits',lambda x,q:item('hn-'+str(x['objectID']),x.get('title'),x.get('story_text'), 'https://news.ycombinator.com/item?id='+urllib.parse.quote(str(x['objectID']),safe=''),x.get('created_at'),'Hacker News',q,x.get('points'),x.get('num_comments')))
     selected=[]
     for kind in ('GitHub','Hacker News','GitHub Deposu'):
         group=[x for x in items.values() if x['kind']==kind]
-        selected.extend(sorted(group,key=rank,reverse=True)[:35])
+        for q in TOPICS:
+            matching=[x for x in group if q in x.get('queries',[x['query']])]
+            selected.extend(sorted(matching,key=rank,reverse=True)[:12])
+    selected=list({x['id']:x for x in selected}.values())
     return dict(schema=SCHEMA,date=day,generated_at=now.isoformat(),mode='public-source-signals',status=status,signals=selected,opportunities=[],note='Etkileşim ve lisans bilgileri kaynak sinyalidir; ödeme isteği veya ticari kullanım izni doğrulanmadı. ChatGPT raporu değildir.')
 def write_json(path,data):
     path.parent.mkdir(parents=True,exist_ok=True)
