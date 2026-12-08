@@ -9,7 +9,7 @@ def scripts(name):
 @unittest.skipUnless(shutil.which('node'), 'Node.js gerekli')
 class TestSite(unittest.TestCase):
     def test_inline_script_syntax(self):
-        for name in ('index.html','analyst.html','pipeline.html'):
+        for name in ('index.html','analyst.html','pipeline.html','discover.html'):
             with self.subTest(page=name):
                 source=scripts(name)
                 self.assertTrue(source)
@@ -35,7 +35,7 @@ assert.equal(validateBackup({schema:'moneyradar-sales-v1',rows:[sample]}).length
 
 class TestNavigation(unittest.TestCase):
     def test_sales_and_analyst_links(self):
-        for name,links in [('index.html',['analyst.html','pipeline.html']),('analyst.html',['index.html','pipeline.html']),('pipeline.html',['index.html','analyst.html'])]:
+        for name,links in [('index.html',['analyst.html','pipeline.html','discover.html']),('discover.html',['index.html','analyst.html','pipeline.html']),('analyst.html',['index.html','pipeline.html']),('pipeline.html',['index.html','analyst.html'])]:
             html=(SITE/name).read_text(encoding='utf-8')
             for link in links:
                 self.assertTrue((SITE/link).is_file())
