@@ -1,12 +1,12 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:40:06.334555+00:00",
+  "generated_at": "2026-12-08T12:54:26.153779+00:00",
   "status": [
     {
       "source": "GitHub Issues",
       "topic": "workflow automation",
       "ok": true,
-      "count": 12,
+      "count": 20,
       "partial": false
     },
     {
@@ -27,7 +27,7 @@
       "source": "GitHub Issues",
       "topic": "price monitoring",
       "ok": true,
-      "count": 12,
+      "count": 1,
       "partial": false
     },
     {
@@ -48,7 +48,7 @@
       "source": "GitHub Issues",
       "topic": "PDF invoice",
       "ok": true,
-      "count": 12,
+      "count": 20,
       "partial": false
     },
     {
@@ -69,7 +69,7 @@
       "source": "GitHub Issues",
       "topic": "customer feedback",
       "ok": true,
-      "count": 12,
+      "count": 20,
       "partial": false
     },
     {
@@ -90,7 +90,7 @@
       "source": "GitHub Issues",
       "topic": "open source alternative",
       "ok": true,
-      "count": 12,
+      "count": 5,
       "partial": false
     },
     {
@@ -111,7 +111,7 @@
       "source": "GitHub Issues",
       "topic": "spreadsheet automation",
       "ok": true,
-      "count": 6,
+      "count": 0,
       "partial": false
     },
     {

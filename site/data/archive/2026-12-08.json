@@ -1,14 +1,14 @@
 {
   "schema": "moneyradar-report-v1",
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:40:06.334555+00:00",
+  "generated_at": "2026-12-08T12:54:26.153779+00:00",
   "mode": "public-source-signals",
   "status": [
     {
       "source": "GitHub Issues",
       "topic": "workflow automation",
       "ok": true,
-      "count": 12,
+      "count": 20,
       "partial": false
     },
     {
@@ -29,7 +29,7 @@
       "source": "GitHub Issues",
       "topic": "price monitoring",
       "ok": true,
-      "count": 12,
+      "count": 1,
       "partial": false
     },
     {
@@ -50,7 +50,7 @@
       "source": "GitHub Issues",
       "topic": "PDF invoice",
       "ok": true,
-      "count": 12,
+      "count": 20,
       "partial": false
     },
     {
@@ -71,7 +71,7 @@
       "source": "GitHub Issues",
       "topic": "customer feedback",
       "ok": true,
-      "count": 12,
+      "count": 20,
       "partial": false
     },
     {
@@ -92,7 +92,7 @@
       "source": "GitHub Issues",
       "topic": "open source alternative",
       "ok": true,
-      "count": 12,
+      "count": 5,
       "partial": false
     },
     {
@@ -113,7 +113,7 @@
       "source": "GitHub Issues",
       "topic": "spreadsheet automation",
       "ok": true,
-      "count": 6,
+      "count": 0,
       "partial": false
     },
     {
@@ -1618,7 +1618,7 @@
       "date": "2026-12-08",
       "kind": "GitHub Deposu",
       "query": "workflow automation",
-      "signals": 213465,
+      "signals": 213466,
       "comments": 0,
       "repos": [
         "n8n-io/n8n"
@@ -2438,6 +2438,1154 @@
       "comments": 0,
       "repos": [
         "cleoothman/uas-2802446503-fashion-rental"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6831197441",
+      "title": "[cycle-007] C-007-38: The Automations 'Workflow run completed' trigger only matches GitHub Actions runs started by a push event, so it can't chain off this repo's issues/schedule/workflow_run workflows.",
+      "desc": "# C-007-38: The Automations 'Workflow run completed' trigger only matches GitHub Actions runs started by a push event, so it can't chain off this repo's issues/schedule/workflow_run workflows. - From findings: F-007-R1-34 - Sources: https://docs.grok.com/build/agents-window/cloud-agent/automations - Test kind: doc-check - Testable here: yes - Pass means: sentence found ```bash test # runs from the repo root; exit 0 =",
+      "url": "https://github.com/HeadHonchoXL/grok-research-program/issues/154",
+      "date": "2026-12-06",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 6,
+      "repos": [
+        "HeadHonchoXL/grok-research-program"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6859477129",
+      "title": "[SENTRY] [User Feedback] Unable to complete purchase - Issue #CUSTOMER-NATIVE-APP-THA",
+      "desc": "## 🚨 Sentry Issue Analysis & Fix Recommendation ### Issue Details - **Sentry Issue ID:** #7887906614 - **Error Type:** User Feedback (No explicit error type) - **Frequency:** 1 occurrence in last 24h - **User Impact:** 1 user affected - **Priority:** Medium - **Complexity:** Unknown (needs investigation) ### Problem Analysis **Root Cause:** No explicit error or stack trace is available from the Sentry feedback report",
+      "url": "https://github.com/pagaleve/example-checkout-react-native/issues/607",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 1,
+      "comments": 1,
+      "repos": [
+        "pagaleve/example-checkout-react-native"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6844644722",
+      "title": "[SENTRY] [User Feedback] High interest rates and frequent installment dates - Issue #CUSTOMER-NATIVE-APP-TEY",
+      "desc": "## \u001b[31m\u001b[1m🚨 Sentry Issue Analysis & Fix Recommendation\u001b[0m ### Issue Details - **Sentry Issue ID:** #CUSTOMER-NATIVE-APP-TEY - **Error Type:** User Feedback - **Frequency:** 1 occurrence in last 24h - **User Impact:** 1 user affected - **Priority:** Medium - **Complexity:** Low ### Problem Analysis **Root Cause:** This Sentry issue is a user feedback report indicating dissatisfaction with high interest rates and ve",
+      "url": "https://github.com/pagaleve/example-checkout-react-native/issues/586",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 1,
+      "comments": 1,
+      "repos": [
+        "pagaleve/example-checkout-react-native"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6828054312",
+      "title": "[SENTRY] [User Feedback] Unexpected credit limit reduction - Issue #CUSTOMER-NATIVE-APP-TCT",
+      "desc": "## 🚨 Sentry Issue Analysis & Feedback ### Issue Details - **Sentry Issue ID:** #CUSTOMER-NATIVE-APP-TCT - **Error Type:** User Feedback (No technical error) - **Frequency:** 1 occurrence in last 24h - **User Impact:** 1 user affected - **Priority:** Low - **Complexity:** N/A ### Problem Analysis **Root Cause:** No technical error or stack trace available. Issue reported is customer feedback about an unexpected reduct",
+      "url": "https://github.com/pagaleve/example-checkout-react-native/issues/565",
+      "date": "2026-12-06",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 1,
+      "comments": 1,
+      "repos": [
+        "pagaleve/example-checkout-react-native"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6827771250",
+      "title": "[SENTRY] [User Feedback] Financial entry requirement blocks purchase - Issue #CUSTOMER-NATIVE-APP-TCR",
+      "desc": "## 🚨 Sentry Issue Analysis & Fix Recommendation ### Issue Details - **Sentry Issue ID:** #CUSTOMER-NATIVE-APP-TCR - **Error Type:** User Feedback - **Frequency:** 1 occurrence in last 24h - **User Impact:** 1 user affected - **Priority:** Medium - **Complexity:** Low ### Problem Analysis **Root Cause:** This is user feedback indicating that the current financial entry requirement is preventing some users from making ",
+      "url": "https://github.com/pagaleve/example-checkout-react-native/issues/564",
+      "date": "2026-12-06",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 1,
+      "comments": 1,
+      "repos": [
+        "pagaleve/example-checkout-react-native"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6805746487",
+      "title": "[SENTRY] [User Feedback] Unjustified Credit Limit Reduction - Issue #CUSTOMER-NATIVE-APP-T9F",
+      "desc": "## \u001b[31m\u001b[1m\u001b[22m\u001b[39mSentry Issue Analysis & Fix Recommendation ### Issue Details - **Sentry Issue ID:** #CUSTOMER-NATIVE-APP-T9F - **Error Type:** User Feedback (Non-error) - **Frequency:** 1 occurrence in last 24h - **User Impact:** 1 user affected - **Priority:** Medium - **Complexity:** Medium (requires product and backend logic review) ### Problem Analysis **Root Cause:** This is a user feedback report indicati",
+      "url": "https://github.com/pagaleve/example-checkout-react-native/issues/534",
+      "date": "2026-12-05",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 1,
+      "comments": 1,
+      "repos": [
+        "pagaleve/example-checkout-react-native"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6861816497",
+      "title": "[Bug🐛] Four PR automation workflows fail at startup on pull_request_target",
+      "desc": "### Prerequisites - [x] I have searched existing issues and discussions - [x] This is a bug, not a question (use Discussions for questions) ### Environment GitHub Actions on `mxsm/rocketmq-rust`, base branch `main`. ### Bug Description Opening #13838 triggered three PR automation workflows. All three failed before a job started, while [RocketMQ Rust CI passed on the same commit](https://github.com/mxsm/rocketmq-rust/",
+      "url": "https://github.com/mxsm/rocketmq-rust/issues/13863",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 2,
+      "repos": [
+        "mxsm/rocketmq-rust"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6857151527",
+      "title": "Document GitHub workflows and automation architecture",
+      "desc": "Tracking issue for documenting the new PR-facing workflow architecture, release branch setups, and project lifecycle.",
+      "url": "https://github.com/rancher/terraform-provider-rancher2/issues/2717",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 2,
+      "repos": [
+        "rancher/terraform-provider-rancher2"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6777592139",
+      "title": "Open-source alternative firmware for the Nextube (DST fix, web UI, Home Assistant)",
+      "desc": "Hi, thanks for the notes in this repo and the wiki. They were a useful starting point. I wrote an open-source replacement firmware for the Nextube, in case it is useful for you or for others who land here: https://github.com/thnow/nextube-open-firmware - Correct local time with daylight saving time (POSIX time zones, NTP with sanity checks) - No Nextube Studio needed: setup, settings and updates in the browser, with ",
+      "url": "https://github.com/dgl/nextube/issues/3",
+      "date": "2026-12-03",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 2,
+      "repos": [
+        "dgl/nextube"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6849330992",
+      "title": "[RFC-0001 M4] Automations and workflows: AutomationsStore",
+      "desc": "Part of RFC-0001 (W4 slice). Layer: domain + UI. Module: automations and workflows. ## Owns - `Packages/HappyClawFeatures/Sources/HappyClawFeatures/State/AppStore+Workflows.swift` - `Packages/HappyClawFeatures/Sources/HappyClawFeatures/Features/Automations/*`, `Packages/HappyClawFeatures/Sources/HappyClawFeatures/Features/Platform/WorkflowDetailViews.swift` - Kit `WorkflowAPI.swift`, `WorkflowModels.swift` ## Target ",
+      "url": "https://github.com/flipped0119/happyclaw-apple/issues/94",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "flipped0119/happyclaw-apple"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6869880241",
+      "title": "fix(pdf): missing table borders on the Classic invoice (details box, Total and Round off rows)",
+      "desc": "On a **Classic** A4 invoice (Settings → invoice design → Classic), some table borders are missing, so the bill looks unfinished in two places. **1. Invoice details box (top right)** - The box ends after the last row (Reverse Charge, or the blank cell next to it). The middle line between the two columns stops there, and the space under it, down to the items table, has no lines at all. The left column (seller and buyer",
+      "url": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1593",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "nikhilb2/simple-invoicing-free-gst-billing-software"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6855906786",
+      "title": "Demo feedback notes: Bench & Bolt website with customer and owner screens",
+      "desc": "Source: Ashlee's notes taken while listening to the professor's feedback on other students' presentations, December 7, 2026. These are owner-reported demo expectations, not a verbatim official specification. Requested changes below are pending, not completed or tested. Portfolio coordination: show only PanicType and Bench & Bolt as project articles; remove the headshot; add a short About Me paragraph under Ashlee's n",
+      "url": "https://github.com/ab2855/IS218_GroupCustomer/issues/3",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "ab2855/IS218_GroupCustomer"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6837804018",
+      "title": "Improve Demo Order History and Customer Feedback",
+      "desc": "After reviewing your Cotton Fold storefront plan, I understand that customers want to access their saved order information even after refreshing the website. I would test this by ordering two medium shirts, refreshing the page, and verifying that the same order reference and total of $56 appear. One improvement I would suggest is adding a small message explaining that order history is only saved in the current browse",
+      "url": "https://github.com/mayumizurita/is117brand_studio/issues/9",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "mayumizurita/is117brand_studio"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6867607354",
+      "title": "Contribute: reproducible local automation workflows",
+      "desc": "## Open collaboration Choose a useful improvement to the provider-neutral automation workbench: a deterministic test fixture, local-only workflow error handling, an accessible report/dashboard component, or documentation for reproducing a working demo. ## Scope - Default to offline mocks or authorized local services, with no API keys or paid tools required. - Keep real and simulated outcomes clearly labeled; add test",
+      "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/issues/24",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "vishwasaithalz/AI-Automation-Lab"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6866994062",
+      "title": "This is created for Automation workflow testing",
+      "desc": "This is created for Automation workflow testing",
+      "url": "https://github.com/VanshikaR7/Testing_Purpose/issues/707",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "VanshikaR7/Testing_Purpose"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6864779594",
+      "title": "[Internship] Bristol Myers Squibb — Agentic AI & Enterprise Workflow Automation Intern",
+      "desc": "**Company:** Bristol Myers Squibb **Role:** Agentic AI & Enterprise Workflow Automation Intern **Term(s):** N/A **Location(s):** Remote in USA, Princeton, NJ **Country:** USA **Degrees eligible:** Bachelor's **Apply:** https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336 --- Close this issue once you've applied — it will automatically",
+      "url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4170",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "gurjevanbhatti/Job-Applications"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6864371198",
+      "title": "This is created for Automation workflow testing",
+      "desc": "This is created for Automation workflow testing",
+      "url": "https://github.com/VanshikaR7/Testing_Purpose/issues/706",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "VanshikaR7/Testing_Purpose"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6857207390",
+      "title": "[release/v16] Document GitHub workflows and automation architecture",
+      "desc": "Backport #2713 to release/v16 for #2717 Please add this issue to the proper milestone. Copied from PR: - Addresses: #2717 ## Description This pull request introduces comprehensive documentation for the GitHub Actions workflow ecosystem and release automation architecture, provides cross-repository documentation alignments, adds options for Release Candidate testing, and enhances workflow script robustness. ### Summar",
+      "url": "https://github.com/rancher/terraform-provider-rancher2/issues/2718",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "rancher/terraform-provider-rancher2"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6855268772",
+      "title": "[automation incident] Draft PR Auto-Merge: Workflow setup / Workflow setup",
+      "desc": "## Canonical automation failure This issue groups repeated runs with the same normalized failure signature. - Workflow: `Draft PR Auto-Merge` - Workflow file: `.github/workflows/draft-pr-automerge.lock.yml` - First observed: 2026-12-07T20:16:32.254Z - Run: [47894365560](https://github.com/VeVarunSharma/contoso-vibe-engineering/actions/runs/47894365560) - Attempt: 1 - Conclusion: `startup_failure` - Job: `Workflow set",
+      "url": "https://github.com/VeVarunSharma/contoso-vibe-engineering/issues/547",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "VeVarunSharma/contoso-vibe-engineering"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6853164007",
+      "title": "Native Document Format Validation and Recovery Utility for Automation Workflows",
+      "desc": "### Preliminary remarks This proposal was prepared with the assistance of OpenAI's ChatGPT, following several unsuccessful experiments with automated document customisation. While transitioning from Adobe InDesign to DesignCraft, I asked ChatGPT numerous questions about scripting and document automation because I wanted to generate and customise professional documents more efficiently. As I was sometimes quite lost w",
+      "url": "https://github.com/storytold/designcraft/issues/3841",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "storytold/designcraft"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6851871617",
+      "title": "Workflow automation builder",
+      "desc": "Compose reusable sequences of existing Dockyard actions with explicit safeguards. --- Original issue: [MAT-64](https://linear.app/matthewallen/issue/MAT-64/workflow-automation-builder) Target release: 2.0.0 — Complete Development Workspace Priority: Medium Original status: Backlog",
+      "url": "https://github.com/matthewjrallen/dockyard/issues/17",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "matthewjrallen/dockyard"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6851275107",
+      "title": "This is created for Automation workflow testing",
+      "desc": "This is created for Automation workflow testing",
+      "url": "https://github.com/VanshikaR7/Testing_Purpose/issues/705",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "VanshikaR7/Testing_Purpose"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6849042693",
+      "title": "Workflow automation - unable to add tasks automatically when a Lead record is created",
+      "desc": "**Describe the bug** I am trying to automate the creation of tasks when a CRM lead record is created in Frappe CRM in the workflow automation **To Reproduce** Steps to reproduce the behavior: 1. Create a new workflow automation 2. Add a new Trigger: (DocType = CRM Lead; Event: Record is created) 3. Add a new Action : (Step type = Action, Action: Create Document; Document Type: CRM Task) 4. When i click on the \"Insert",
+      "url": "https://github.com/frappe/crm/issues/3929",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "frappe/crm"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6847817321",
+      "title": "[P2] Create a visual builder for agent workflows and business automations",
+      "desc": "## Goal Let non-technical business owners compose supported agent workflows visually while keeping execution and validation on the server. ## Existing code to inspect - Agent workflow entities/services and API DTOs. - Angular agent/dashboard architecture and current UI conventions. - Existing tool schemas, risk classification, and approval flow. ## Scope - Define a versioned workflow graph schema (nodes, edges, input",
+      "url": "https://github.com/aliahsan9/BusinessOS/issues/52",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "aliahsan9/BusinessOS"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6847486058",
+      "title": "This is created for Automation workflow testing",
+      "desc": "This is created for Automation workflow testing",
+      "url": "https://github.com/VanshikaR7/Testing_Purpose/issues/704",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "VanshikaR7/Testing_Purpose"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6844312730",
+      "title": "[P1 Workflows] Watch CI with OpenCode automations and call an agent once per new failure",
+      "desc": "## Outcome Give a Maestro owner a “Watch CI” recipe that checks a selected repository, branch or PR and its required job every five minutes using ordinary code. A passing check ends quietly. A new, actionable failure opens one evidence-backed investigation with the owner's chosen agent. The owner can see what was checked, what changed and what the investigation cost. Five minutes is the polling interval for this exam",
+      "url": "https://github.com/loftwah/app-composer/issues/2256",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "loftwah/app-composer"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6840541468",
+      "title": "[automation incident] Automation Incident Reporter: Deduplicate workflow failure / Create or update the canonical incident",
+      "desc": "## Canonical automation failure This issue groups repeated runs with the same normalized failure signature. - Workflow: `Automation Incident Reporter` - Workflow file: `.github/workflows/automation-incident-reporter.yml` - First observed: 2026-12-07T07:22:57.070Z - Run: [47758358498](https://github.com/VeVarunSharma/contoso-vibe-engineering/actions/runs/47758358498) - Attempt: 1 - Conclusion: `failure` - Job: `Dedupl",
+      "url": "https://github.com/VeVarunSharma/contoso-vibe-engineering/issues/543",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "VeVarunSharma/contoso-vibe-engineering"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6839078465",
+      "title": "This is created for Automation workflow testing",
+      "desc": "This is created for Automation workflow testing",
+      "url": "https://github.com/VanshikaR7/Testing_Purpose/issues/703",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "VanshikaR7/Testing_Purpose"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6822821034",
+      "title": "Workflow pack contribution: Export AI n8n Workflows (5 MIT import-ready B2B export & AI automation templates)",
+      "desc": "### Workflow Pack Contribution Suggestion: Export AI n8n Workflows (5 Production B2B Export & AI Automation Templates, MIT) I would like to contribute a 5-workflow MIT-licensed starter pack from **[`zidliu11-ops/export-ai-n8n-workflows`](https://github.com/zidliu11-ops/export-ai-n8n-workflows)** covering cross-border B2B manufacturing/export and AI operations workflows. *(Opened as an Issue due to a temporary GitHub ",
+      "url": "https://github.com/lqshow/awesome-n8n-workflows/issues/21",
+      "date": "2026-12-06",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "lqshow/awesome-n8n-workflows"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6814264301",
+      "title": "[Pricing Radar] Monitoring failure — scan_20261205T162219_75b0",
+      "desc": "## Monitoring run needs attention Run `scan_20261205T162219_75b0` (live) finished with status **partial**. Sources attempted: 19, successful: 17. | Provider | Source | Failure | Detail | |---|---|---|---| | seerbit | [sbt-pricing](https://www.seerbit.com/pricing) | network | HTTPSConnectionPool(host='www.seerbit.com', port=443): Max retries exceeded with url: /pricing (Caused by SSLError(SSLEr | Last successful obser",
+      "url": "https://github.com/Esohe1/pricing-radar/issues/16",
+      "date": "2026-12-05",
+      "kind": "GitHub",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Esohe1/pricing-radar"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6869810203",
+      "title": "Phase 8: PDF and photo invoices with Textract",
+      "desc": "Accept PDF and image uploads in uploads/. The worker calls Textract AnalyzeExpense (StartExpenseAnalysis for multi-page files), maps SummaryFields and LineItemGroups to invoice_id, supplier, date and amount, then runs the existing validation and anomaly checks. Needs: task role permission for Textract, the S3 event filter extended to .pdf/.png/.jpg, and a cost note per page.",
+      "url": "https://github.com/alialsaleh560/invoiceflow-platform/issues/30",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "alialsaleh560/invoiceflow-platform"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6869488802",
+      "title": "[Billing] Download receipt fails for a paid USD invoice whose original PDF opens",
+      "desc": "### Description Download receipt fails for an issued, paid USD invoice with a zero total and zero tax. The primary action should retrieve the invoice PDF. The original-invoice fallback opens the matching one-page PDF. ### Steps to Reproduce 1. Open NyxID personal billing in Chinese and find a paid historical USD invoice with zero tax and a zero total. 2. Select 下载收据 (Download receipt). Repeat with the same invoice. 3",
+      "url": "https://github.com/ChronoAIProject/NyxID/issues/3350",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "ChronoAIProject/NyxID"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6869156463",
+      "title": "Invoice PDF always fails: `actualHours is not defined`",
+      "desc": "**Priority:** critical **Where:** utils/professionalInvoiceGenerator.js:175 **Problem** The wage refactor removed `const actualHours` from `generateProfessionalInvoice`, but line 175 still calls `actualHours.toFixed(1)`. **Failure scenario** Clicking **Invoice** in the time-tracking form always shows \"Failed to generate PDF\". **Suggested fix** Use `wages.hours`. _Found in the codebase audit of 2026-12-08._",
+      "url": "https://github.com/shondsouza/Financify/issues/14",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "shondsouza/Financify"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "gh-6865556104",
+      "title": "[Feature][Reports] White-Label Monthly Client PDF Maintenance Reports with Invoice Auto-Attachment",
+      "desc": "- **Problem / Root Cause:** 1. `ReportProcessor` (`apps/worker/src/processors/report/report.processor.ts:739`) generates only an internal multi-client fleet summary PDF; agencies cannot send branded, client-scoped monthly maintenance proof to individual clients. 2. Monthly maintenance invoices in `InvoicesModule` lack an attached operational proof-of-service report showing uptime, verified backups, updates applied, s",
+      "url": "https://github.com/garamahq/bedrock-forge/issues/178",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "garamahq/bedrock-forge"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "hn-50784519",
+      "title": "Show HN: Kritado – my take on a to-do list and journal",
+      "desc": "There are hundreds, if not thousands, of alternatives out there. Kritado brings together the features I want for myself. I’m sharing it in case it helps someone else. The Windows app is free, with no ads or tracking. The code is open source. You’re welcome to fork it, suggest a feature, or contribute a fix. https:&#x2F;&#x2F;github.com&#x2F;AshwinRaghavendra&#x2F;kritado",
+      "url": "https://news.ycombinator.com/item?id=50784519",
+      "date": "2026-12-06",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 2,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "hn-50806527",
+      "title": "Show HN: StackX – Local CLI to audit, fix, and sync AI coding configs",
+      "desc": "Hey HN, I built StackX (`npx stackx doctor`) after realizing my own AI coding setups across Cursor and Claude Code were silently burning 30k+ tokens per turn and feeding stale file paths to the model. Most teams accumulate `.cursorrules`, `.cursor&#x2F;rules&#x2F; .mdc`, `CLAUDE.md`, `AGENTS.md`, `SKILL.md`, and `.mcp.json` files over time. Three things go wrong fast: 1. Context bloat: A handful of always-on MCP serv",
+      "url": "https://news.ycombinator.com/item?id=50806527",
+      "date": "2026-12-08",
+      "kind": "Hacker News",
+      "query": "customer feedback",
+      "signals": 1,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-945190605",
+      "title": "openathleteorg/openathlete",
+      "desc": "The open-source alternative to TrainingPeaks. Self-hostable endurance training platform. Your data stays yours. | Lisans: AGPL-3.0 | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/openathleteorg/openathlete",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 168,
+      "comments": 0,
+      "repos": [
+        "openathleteorg/openathlete"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1198595586",
+      "title": "SnmpLens/SnmpLens",
+      "desc": "Free SNMP MIB browser and trap receiver for Windows, macOS and Linux. SNMPv1/v2c/v3, MIB editor with diagnostics, OID monitoring, alert routing to syslog/webhook/email. An open-source alternative to iReasoning MIB Browser and Paessler SNMP Tester. | Lisans: MIT | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/SnmpLens/SnmpLens",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 33,
+      "comments": 0,
+      "repos": [
+        "SnmpLens/SnmpLens"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1203696212",
+      "title": "gethardcount/hardcount",
+      "desc": "Open-source alternative to Stripe Billing and Lago for selling prepaid AI credit: price tokens by model, sell credit by card, let your LLM gateway read what each customer has left, see margin per customer. Self-hosted; Stripe only charges the card (and works out tax, if you turn on Stripe Tax). | Lisans: MIT | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/gethardcount/hardcount",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 8,
+      "comments": 0,
+      "repos": [
+        "gethardcount/hardcount"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1439113271",
+      "title": "just-every/run-stump",
+      "desc": "Stump: an earned-channels marketing desk. Open-source alternative to Hootsuite, Buffer and Typefully. | Lisans: MIT | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/just-every/run-stump",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 2,
+      "comments": 0,
+      "repos": [
+        "just-every/run-stump"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1238766171",
+      "title": "ressl/paperless-archivist",
+      "desc": "AI-assisted document workflow automation for Paperless-ngx | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/ressl/paperless-archivist",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 1,
+      "comments": 0,
+      "repos": [
+        "ressl/paperless-archivist"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1488261775",
+      "title": "Burakkylmz/claude-code-business-automation",
+      "desc": "Hands-on Claude Code training for non-developers, covering Agentic AI, business productivity, document processing, data analysis, workflow automation, and AI-powered tool development. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/Burakkylmz/claude-code-business-automation",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Burakkylmz/claude-code-business-automation"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1488448176",
+      "title": "saif27217/unfoldbiochem-site",
+      "desc": "UnfoldBiochem landing page — healthcare workflow automation for clinics & diagnostic centres | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/saif27217/unfoldbiochem-site",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "saif27217/unfoldbiochem-site"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1478879986",
+      "title": "QaziOng/workflow-automation-builder",
+      "desc": "Simple no code workflow automation builder | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/QaziOng/workflow-automation-builder",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "QaziOng/workflow-automation-builder"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1452501793",
+      "title": "fork-svg/jd-memory-prices",
+      "desc": "京东内存价格监控 - JD Memory Price Monitor | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/fork-svg/jd-memory-prices",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "fork-svg/jd-memory-prices"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1452501998",
+      "title": "fork-svg/jd-gpu-prices",
+      "desc": "京东GPU显卡价格监控 - JD GPU Price Monitor | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/fork-svg/jd-gpu-prices",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "fork-svg/jd-gpu-prices"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1452501895",
+      "title": "fork-svg/jd-cpu-prices",
+      "desc": "京东CPU价格监控 - JD CPU Price Monitor | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/fork-svg/jd-cpu-prices",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "fork-svg/jd-cpu-prices"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "repo-1484803812",
+      "title": "NikitaMipl/pdf_invoice_ai",
+      "desc": "| Lisans: GPL-3.0 | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/NikitaMipl/pdf_invoice_ai",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "NikitaMipl/pdf_invoice_ai"
       ],
       "cat": "Hizmet",
       "rating": [
