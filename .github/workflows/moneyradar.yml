@@ -1,0 +1,58 @@
+name: MoneyRadar - Veri topla ve yayınla
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', 'tests/**', 'site/index.html', '.github/workflows/moneyradar.yml']
+concurrency:
+  group: moneyradar-cloud
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: python3 -m unittest discover -s tests -v
+      - name: Kaynakları tara
+        id: scan
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        continue-on-error: true
+        run: python3 scripts/collect.py
+      - name: Arşivi kaydet
+        run: |
+          git config user.name 'moneyradar-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/data
+          if ! git diff --cached --quiet; then
+            git commit -m 'MoneyRadar: kaynak arşivi'
+            git push
+          fi
+      - name: Pages dosyalarını paketle
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Tam kaynak başarısızlığını işaretle
+        if: steps.scan.outcome == 'failure'
+        run: echo 'Tüm kaynaklar başarısız; son başarılı rapor korunuyor.' >> "$GITHUB_STEP_SUMMARY"
+  publish:
+    needs: collect
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: GitHub Pages yayınla
+        id: deployment
+        uses: actions/deploy-pages@v4
