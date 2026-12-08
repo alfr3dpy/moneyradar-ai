@@ -1,7 +1,7 @@
 {
   "schema": "moneyradar-report-v1",
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:59:56.945360+00:00",
+  "generated_at": "2026-12-08T13:29:43.439268+00:00",
   "mode": "public-source-signals",
   "status": [
     {
@@ -106,7 +106,7 @@
       "source": "Hacker News",
       "topic": "customer feedback",
       "ok": true,
-      "count": 12,
+      "count": 7,
       "partial": false
     },
     {
@@ -1049,7 +1049,7 @@
       "url": "https://news.ycombinator.com/item?id=50733032",
       "date": "2026-12-02",
       "kind": "Hacker News",
-      "query": "customer feedback",
+      "query": "workflow automation",
       "signals": 20,
       "comments": 19,
       "repos": [],
@@ -1064,7 +1064,6 @@
       "cost": 0,
       "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
       "queries": [
-        "customer feedback",
         "workflow automation"
       ]
     },
@@ -1151,7 +1150,7 @@
       "date": "2026-12-07",
       "kind": "Hacker News",
       "query": "workflow automation",
-      "signals": 6,
+      "signals": 7,
       "comments": 2,
       "repos": [],
       "cat": "Hizmet",
@@ -1746,7 +1745,7 @@
       "date": "2026-12-08",
       "kind": "GitHub Deposu",
       "query": "workflow automation",
-      "signals": 213466,
+      "signals": 213472,
       "comments": 0,
       "repos": [
         "n8n-io/n8n"
@@ -1991,7 +1990,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "repo-1469802421",
@@ -2039,7 +2041,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "repo-1486364467",
@@ -2165,7 +2170,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "repo-1488384038",
@@ -4741,6 +4749,353 @@
       "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
       "queries": [
         "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "gh-6871520554",
+      "title": "[SENTRY] User Feedback - Excessive Interest Rate Calculation - Issue #CUSTOMER-NATIVE-APP-TJ9",
+      "desc": "## Sentry Issue Analysis & Fix Recommendation ### Issue Details - **Sentry Issue ID:** #CUSTOMER-NATIVE-APP-TJ9 - **Error Type:** User Feedback - Business Logic Concern (Excessive interest rate) - **Frequency:** 1 occurrence in last 30 days - **User Impact:** 1 user affected - **Priority:** Low - **Complexity:** Medium (requires domain knowledge of business rules) ### Problem Analysis **Root Cause:** A user reports t",
+      "url": "https://github.com/pagaleve/example-checkout-react-native/issues/617",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 1,
+      "comments": 1,
+      "repos": [
+        "pagaleve/example-checkout-react-native"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "hn-50807654",
+      "title": "Show HN: WorkWing – field service software that talks to your existing systems",
+      "desc": "Hi HN, I&#x27;m Ben and I&#x27;ve been building WorkWing in my evenings and weekends for the last couple of years. For the last 10 years I was working at an ISP with multiple brands doing all sorts of different installations and service calls, and trying to find field service software that didn&#x27;t break the bank, but also let us customise it to how we worked didn&#x27;t really end up with many options. So I start",
+      "url": "https://news.ycombinator.com/item?id=50807654",
+      "date": "2026-12-08",
+      "kind": "Hacker News",
+      "query": "customer feedback",
+      "signals": 1,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "hn-50795585",
+      "title": "Show HN: I built a single journey planner for Slovenia's trains and buses",
+      "desc": "Hey HN! I&#x27;m a solo developer from Slovenia. Public transport here as a whole is a pure nightmare, and trying to find or plan a trip means looking at 5 different websites from different providers and manually combining and calculating things yourself. A lot of the &quot;real-time&quot; things, such as rail replacement buses are still in PDFs straight from 2005. I built tilaa for my own personal needs, but it quic",
+      "url": "https://news.ycombinator.com/item?id=50795585",
+      "date": "2026-12-07",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 1,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-573661753",
+      "title": "activepieces/activepieces",
+      "desc": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/activepieces/activepieces",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 25952,
+      "comments": 0,
+      "repos": [
+        "activepieces/activepieces"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1488474754",
+      "title": "Shajed1/frozex-call-intelligence",
+      "desc": "🚀 Production-ready AI Call Intelligence CRM built with MERN Stack & TypeScript. Features n8n workflow automation, real-time telephony analytics, and enterprise-grade OWASP security. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/Shajed1/frozex-call-intelligence",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 1,
+      "comments": 0,
+      "repos": [
+        "Shajed1/frozex-call-intelligence"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1487484796",
+      "title": "Tushit-exe/nody-quest",
+      "desc": "Learn n8n-style workflow automation by playing. A free browser game with a robot guide and an AI helper. | Lisans: MIT | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/Tushit-exe/nody-quest",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Tushit-exe/nody-quest"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1052091177",
+      "title": "tpt-solutions/tpt-government",
+      "desc": "Open-source government services platform — AI-powered document processing, multi-tenant departments, workflow automation, digital signatures, WCAG 2.1 accessibility, multi-language PWA. PHP 8.2. MIT licensed. | Lisans: MIT | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/tpt-solutions/tpt-government",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "tpt-solutions/tpt-government"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-33660820",
+      "title": "invoice-x/invoice2data",
+      "desc": "Extract structured data from PDF invoices | Lisans: MIT | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/invoice-x/invoice2data",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 2266,
+      "comments": 0,
+      "repos": [
+        "invoice-x/invoice2data"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "repo-1369913325",
+      "title": "mouadamraji2020-star/ReviewRise",
+      "desc": "Collect customer feedback effortlessly through email, QR codes, or direct links. Turn happy customers into public reviews on Google or Trustpilot, while private feedback helps you identify problems and improve the customer experience. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/mouadamraji2020-star/ReviewRise",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "mouadamraji2020-star/ReviewRise"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-488804911",
+      "title": "windmill-labs/windmill",
+      "desc": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/windmill-labs/windmill",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 19027,
+      "comments": 0,
+      "repos": [
+        "windmill-labs/windmill"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1400849760",
+      "title": "Speicherstadt/haben",
+      "desc": "Selbst gehostete Buchhaltung für Freiberufler, Selbstständige, Kleinunternehmer, GmbH und UG: E-Rechnung (ZUGFeRD, XRechnung), Belege, Bankabgleich, EÜR oder Bilanz, E-Bilanz und Steuererklärungen an ELSTER. Für die GoBD gebaut, DATEV-Export. Open-Source-Alternative zu Lexware Office (lexoffice) und sevDesk. Docker-Image für den eigenen Server. | Lisans: AGPL-3.0 | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/Speicherstadt/haben",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 930,
+      "comments": 0,
+      "repos": [
+        "Speicherstadt/haben"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1488460527",
+      "title": "MuhammedBesir/open-design",
+      "desc": "Free, open-source alternative to getdesign.md: DESIGN.md styles with live previews and a Claude Code skill | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/MuhammedBesir/open-design",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "MuhammedBesir/open-design"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1488482978",
+      "title": "cryptoblinx/nod",
+      "desc": "Self-hosted cold email where a person approves every message. Open-source alternative to Instantly. AGPL-3.0. | Lisans: AGPL-3.0 | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/cryptoblinx/nod",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "cryptoblinx/nod"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
       ]
     }
   ],

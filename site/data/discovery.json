@@ -1,0 +1,145 @@
+{
+  "schema": "moneyradar-discovery-v1",
+  "date": "2026-12-08",
+  "sectors": [
+    "property management",
+    "food service"
+  ],
+  "status": [
+    {
+      "source": "GitHub",
+      "term": "tenant screening",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "tenant screening",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "maintenance requests",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "maintenance requests",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "lease renewal",
+      "ok": true,
+      "eligible": 1
+    },
+    {
+      "source": "Hacker News",
+      "term": "lease renewal",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "inspection checklist",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "inspection checklist",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "food waste",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "food waste",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "menu costing",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "menu costing",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "supplier orders",
+      "ok": true,
+      "eligible": 1
+    },
+    {
+      "source": "Hacker News",
+      "term": "supplier orders",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "allergen management",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "allergen management",
+      "ok": true,
+      "eligible": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "gh-6803812006",
+      "url": "https://github.com/git-stunts/locks/issues/305",
+      "title": "Renewal cannot resurrect an expired lease: deterministic witness with a competing acquisition",
+      "desc": "```yaml .dag: issue-dag/2 .id: git-stunts/locks#305 .kind: task .type: investigation .blocked_by: [] .size_hours: 6 ``` ## Outcome It is established, with a deterministic test, whether a late renewal in the Rust preview's `with --renew` can bring back an expired lease. If it can, the bug is fixed so",
+      "date": "2026-12-05",
+      "project": "git-stunts/locks",
+      "comments": 1,
+      "kind": "GitHub",
+      "term": "lease renewal",
+      "sector": "property management",
+      "payment_language": false,
+      "payment_verified": false,
+      "validation": "Kaynağı oku; sorunun kimde ve ne sıklıkla oluştuğunu, mevcut çözümü ve ücretli pilot isteğini doğrula.",
+      "repo_search": "https://github.com/search?type=repositories&q=lease%20renewal"
+    },
+    {
+      "id": "gh-6815123694",
+      "url": "https://github.com/ZyrilR/TankWatch/issues/33",
+      "title": "US1.4.3: As an LPG Retailer, I want to log out securely from my retailer order-management workspace on a shared shop or counter device, so that unauthorized store staff or bystanders cannot accept orders, decline deliveries, or alter my supplier pricing.",
+      "desc": "AC1: GIVEN I am logged in as an LPG Retailer on any retailer screen, WHEN I click Log Out, THEN my session ends immediately and I am redirected to the Login screen with a signed-out confirmation. AC2: GIVEN I have just logged out of my LPG Retailer account on a shop device, WHEN someone clicks the b",
+      "date": "2026-12-05",
+      "project": "ZyrilR/TankWatch",
+      "comments": 0,
+      "kind": "GitHub",
+      "term": "supplier orders",
+      "sector": "food service",
+      "payment_language": false,
+      "payment_verified": false,
+      "validation": "Kaynağı oku; sorunun kimde ve ne sıklıkla oluştuğunu, mevcut çözümü ve ücretli pilot isteğini doğrula.",
+      "repo_search": "https://github.com/search?type=repositories&q=supplier%20orders"
+    }
+  ],
+  "eligible_count": 2,
+  "duplicates": 0,
+  "diversity_filtered": 0,
+  "history_count": 2,
+  "note": "Yeni kaynaklara dayalı problem adaylarıdır; satış fikri ve ödeme isteği henüz doğrulanmamıştır. Yeterli kanıt yoksa liste boş kalır."
+}

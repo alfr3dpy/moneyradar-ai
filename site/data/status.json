@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:59:56.945360+00:00",
+  "generated_at": "2026-12-08T13:29:43.439268+00:00",
   "status": [
     {
       "source": "GitHub Issues",
@@ -104,7 +104,7 @@
       "source": "Hacker News",
       "topic": "customer feedback",
       "ok": true,
-      "count": 12,
+      "count": 7,
       "partial": false
     },
     {

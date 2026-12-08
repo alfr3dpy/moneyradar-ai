@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-08",
+  "status": [
+    {
+      "source": "GitHub",
+      "term": "tenant screening",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "tenant screening",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "maintenance requests",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "maintenance requests",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "lease renewal",
+      "ok": true,
+      "eligible": 1
+    },
+    {
+      "source": "Hacker News",
+      "term": "lease renewal",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "inspection checklist",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "inspection checklist",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "food waste",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "food waste",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "menu costing",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "menu costing",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "supplier orders",
+      "ok": true,
+      "eligible": 1
+    },
+    {
+      "source": "Hacker News",
+      "term": "supplier orders",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "GitHub",
+      "term": "allergen management",
+      "ok": true,
+      "eligible": 0
+    },
+    {
+      "source": "Hacker News",
+      "term": "allergen management",
+      "ok": true,
+      "eligible": 0
+    }
+  ]
+}

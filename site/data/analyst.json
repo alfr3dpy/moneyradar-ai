@@ -1,8 +1,8 @@
 {
   "schema": "moneyradar-analyst-v1",
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:59:56.945360+00:00",
-  "source_count": 178,
+  "generated_at": "2026-12-08T13:29:43.439268+00:00",
+  "source_count": 191,
   "topics": [
     {
       "id": "customer feedback",
@@ -112,8 +112,8 @@
       "payment_verified": false,
       "payment_language_count": 0,
       "promotions_excluded": 1,
-      "matched": 19,
-      "rejected": 10
+      "matched": 20,
+      "rejected": 11
     },
     {
       "id": "workflow automation",
@@ -156,7 +156,7 @@
           "kind": "GitHub Deposu",
           "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 213466,
+          "signals": 213472,
           "classification": "solution"
         },
         {
@@ -284,7 +284,7 @@
       "payment_verified": false,
       "payment_language_count": 0,
       "promotions_excluded": 2,
-      "matched": 15,
+      "matched": 16,
       "rejected": 12
     },
     {
