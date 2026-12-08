@@ -9,7 +9,7 @@ def scripts(name):
 @unittest.skipUnless(shutil.which('node'), 'Node.js gerekli')
 class TestSite(unittest.TestCase):
     def test_inline_script_syntax(self):
-        for name in ('index.html','analyst.html','pipeline.html','discover.html'):
+        for name in ('index.html','analyst.html','pipeline.html','discover.html','classic.html'):
             with self.subTest(page=name):
                 source=scripts(name)
                 self.assertTrue(source)
@@ -35,9 +35,15 @@ assert.equal(validateBackup({schema:'moneyradar-sales-v1',rows:[sample]}).length
 
 class TestNavigation(unittest.TestCase):
     def test_sales_and_analyst_links(self):
-        for name,links in [('index.html',['analyst.html','pipeline.html','discover.html']),('discover.html',['index.html','analyst.html','pipeline.html']),('analyst.html',['index.html','pipeline.html']),('pipeline.html',['index.html','analyst.html'])]:
+        for name,links in [('index.html',['analyst.html','pipeline.html','classic.html']),('discover.html',['index.html','analyst.html','pipeline.html','classic.html']),('classic.html',['index.html','analyst.html','pipeline.html']),('analyst.html',['index.html','pipeline.html']),('pipeline.html',['index.html','analyst.html'])]:
             html=(SITE/name).read_text(encoding='utf-8')
             for link in links:
                 self.assertTrue((SITE/link).is_file())
                 self.assertIn('href="'+link+'"',html)
+    def test_home_is_live_demand_not_static_seeds(self):
+        html=(SITE/'index.html').read_text(encoding='utf-8')
+        self.assertIn('data/demand.json',html)
+        self.assertNotIn('const seed=',html)
+        self.assertIn('İlgilenmiyorum',html)
+        self.assertEqual(html,(SITE/'discover.html').read_text(encoding='utf-8'))
 if __name__=='__main__': unittest.main()
