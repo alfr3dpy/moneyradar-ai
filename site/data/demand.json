@@ -1,0 +1,207 @@
+{
+  "schema": "moneyradar-demand-v1",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T18:30:23.118310+03:00",
+  "candidates": [
+    {
+      "id": "hn-50773852",
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "desc": "I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out. It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It&#x27;s the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then hangs up! It seems that the only way to get help is to file a ticket inside the M365 admin portal, the very thing I am locked out of. So I filed a ticket ",
+      "date": "2026-12-05",
+      "project": "",
+      "comments": 37,
+      "kind": "Hacker News",
+      "term": "would pay",
+      "sector": "Serbest keşif",
+      "payment_language": false,
+      "payment_verified": false,
+      "type": "Çözüm arayışı",
+      "repo_search": "https://github.com/search?type=repositories&q=being%20fix%20human%20microsoft%20problem",
+      "competition_search": "https://www.google.com/search?q=being%20fix%20human%20microsoft%20problem%20software%20pricing",
+      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
+    }
+  ],
+  "scanned": 132,
+  "eligible": 1,
+  "duplicates": 0,
+  "limited": 0,
+  "rejected": {
+    "weak_intent": 96,
+    "technical_or_promo": 5,
+    "irrelevant": 30
+  },
+  "history_count": 1,
+  "status": [
+    {
+      "source": "Hacker News",
+      "term": "looking for software",
+      "ok": true,
+      "scanned": 7,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 7
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "looking for a tool",
+      "ok": true,
+      "scanned": 9,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 9
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "recommend a tool",
+      "ok": true,
+      "scanned": 1,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 1
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "would pay",
+      "ok": true,
+      "scanned": 24,
+      "eligible": 1,
+      "rejected": {
+        "weak_intent": 22,
+        "technical_or_promo": 1
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "too expensive",
+      "ok": true,
+      "scanned": 3,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 3
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "manual process",
+      "ok": true,
+      "scanned": 1,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 1
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "how do you manage",
+      "ok": true,
+      "scanned": 17,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 14,
+        "irrelevant": 3
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "how do you track",
+      "ok": true,
+      "scanned": 6,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 4,
+        "irrelevant": 2
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "software for small business",
+      "ok": true,
+      "scanned": 3,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 3
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "spreadsheet alternative",
+      "ok": true,
+      "scanned": 1,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 1
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "looking for a service",
+      "ok": true,
+      "scanned": 7,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 7
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "any recommendations",
+      "ok": true,
+      "scanned": 4,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 4
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "lease renewal",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "irrelevant": 16,
+        "technical_or_promo": 1,
+        "weak_intent": 3
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "maintenance requests",
+      "ok": true,
+      "scanned": 11,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 7,
+        "irrelevant": 3,
+        "technical_or_promo": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "menu costing",
+      "ok": true,
+      "scanned": 1,
+      "eligible": 0,
+      "rejected": {
+        "irrelevant": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "supplier orders",
+      "ok": true,
+      "scanned": 17,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 10,
+        "irrelevant": 5,
+        "technical_or_promo": 2
+      }
+    }
+  ],
+  "note": "Gerçek kaynak ifadeleri, ticari talep veya doğrulanmış ödeme değildir. Başlıklar kaynak dilindedir. Yeni kanıt yoksa liste boş kalır."
+}

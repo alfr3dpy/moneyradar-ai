@@ -1,0 +1,25 @@
+[
+  {
+    "published": "2026-12-08",
+    "url": "https://news.ycombinator.com/item?id=50773852",
+    "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+    "candidate": {
+      "id": "hn-50773852",
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "desc": "I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out. It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It&#x27;s the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then hangs up! It seems that the only way to get help is to file a ticket inside the M365 admin portal, the very thing I am locked out of. So I filed a ticket ",
+      "date": "2026-12-05",
+      "project": "",
+      "comments": 37,
+      "kind": "Hacker News",
+      "term": "would pay",
+      "sector": "Serbest keşif",
+      "payment_language": false,
+      "payment_verified": false,
+      "type": "Çözüm arayışı",
+      "repo_search": "https://github.com/search?type=repositories&q=being%20fix%20human%20microsoft%20problem",
+      "competition_search": "https://www.google.com/search?q=being%20fix%20human%20microsoft%20problem%20software%20pricing",
+      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
+    }
+  }
+]
