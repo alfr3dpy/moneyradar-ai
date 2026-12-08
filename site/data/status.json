@@ -1,1 +1,132 @@
-{"generated_at":null,"status":[]}
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T12:40:06.334555+00:00",
+  "status": [
+    {
+      "source": "GitHub Issues",
+      "topic": "workflow automation",
+      "ok": true,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "workflow automation",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "workflow automation",
+      "ok": true,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "open source alternative",
+      "ok": true,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "open source alternative",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "open source alternative",
+      "ok": true,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "spreadsheet automation",
+      "ok": true,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "spreadsheet automation",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "spreadsheet automation",
+      "ok": true,
+      "count": 2,
+      "partial": false
+    }
+  ]
+}
