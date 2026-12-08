@@ -10,7 +10,7 @@ def fake(url,p):
 def bad(*args): raise OSError('offline')
 class TestCollect(unittest.TestCase):
     def test_dedup(self):
-        r=collect(fake,NOW); self.assertEqual(len(r['signals']),3);self.assertEqual(len(r['status']),len(TOPICS)*3);self.assertEqual(r['opportunities'],[])
+        r=collect(fake,NOW); self.assertEqual(len(r['signals']),3);self.assertEqual(len(r['status']),len(TOPICS)*4);self.assertEqual(r['opportunities'],[])
     def test_partial(self):
         def f(url,p):
             if 'algolia' in url: return bad()
