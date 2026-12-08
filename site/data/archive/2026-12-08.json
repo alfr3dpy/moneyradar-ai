@@ -1,7 +1,7 @@
 {
   "schema": "moneyradar-report-v1",
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:54:26.153779+00:00",
+  "generated_at": "2026-12-08T12:59:56.945360+00:00",
   "mode": "public-source-signals",
   "status": [
     {
@@ -26,6 +26,13 @@
       "partial": false
     },
     {
+      "source": "Ask HN",
+      "topic": "workflow automation",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
       "source": "GitHub Issues",
       "topic": "price monitoring",
       "ok": true,
@@ -44,6 +51,13 @@
       "topic": "price monitoring",
       "ok": true,
       "count": 1,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 0,
       "partial": false
     },
     {
@@ -68,6 +82,13 @@
       "partial": false
     },
     {
+      "source": "Ask HN",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
       "source": "GitHub Issues",
       "topic": "customer feedback",
       "ok": true,
@@ -86,6 +107,13 @@
       "topic": "customer feedback",
       "ok": true,
       "count": 12,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 1,
       "partial": false
     },
     {
@@ -110,6 +138,13 @@
       "partial": false
     },
     {
+      "source": "Ask HN",
+      "topic": "open source alternative",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
       "source": "GitHub Issues",
       "topic": "spreadsheet automation",
       "ok": true,
@@ -128,6 +163,13 @@
       "topic": "spreadsheet automation",
       "ok": true,
       "count": 2,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "spreadsheet automation",
+      "ok": true,
+      "count": 0,
       "partial": false
     }
   ],
@@ -850,7 +892,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "gh-6760761250",
@@ -992,7 +1037,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50733032",
@@ -1014,7 +1062,11 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback",
+        "workflow automation"
+      ]
     },
     {
       "id": "hn-50731291",
@@ -1036,7 +1088,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "hn-50724857",
@@ -1058,7 +1113,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50798431",
@@ -1080,7 +1138,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "hn-50801595",
@@ -1102,7 +1163,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "hn-50720041",
@@ -1124,7 +1188,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50714247",
@@ -1168,7 +1235,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50717021",
@@ -1190,7 +1260,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50802305",
@@ -1212,7 +1285,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50726040",
@@ -1234,7 +1310,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50715512",
@@ -1256,7 +1335,11 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback",
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50724025",
@@ -1278,7 +1361,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50729939",
@@ -1300,7 +1386,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "hn-50776066",
@@ -1322,7 +1411,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "hn-50740545",
@@ -1344,7 +1436,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
     },
     {
       "id": "hn-50730448",
@@ -1366,7 +1461,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "hn-50714982",
@@ -1388,7 +1486,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
     },
     {
       "id": "hn-50729129",
@@ -1410,7 +1511,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "hn-50714483",
@@ -1432,7 +1536,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "hn-50789937",
@@ -1454,7 +1561,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "hn-50783037",
@@ -1498,7 +1608,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50745766",
@@ -1520,7 +1633,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "hn-50754438",
@@ -1542,7 +1658,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "hn-50786361",
@@ -1564,7 +1683,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "hn-50714552",
@@ -1586,7 +1708,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50729554",
@@ -1608,7 +1733,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
     },
     {
       "id": "repo-193215554",
@@ -1632,7 +1760,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "repo-875661263",
@@ -1656,7 +1787,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "repo-1420501280",
@@ -1704,7 +1838,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "repo-1454967165",
@@ -1752,7 +1889,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
     },
     {
       "id": "repo-1419144527",
@@ -1824,7 +1964,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "repo-1307121896",
@@ -1968,7 +2111,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "repo-1488038172",
@@ -1992,7 +2138,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "repo-1252313733",
@@ -2040,7 +2189,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
     },
     {
       "id": "repo-1339849199",
@@ -2112,7 +2264,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
     },
     {
       "id": "repo-1231284104",
@@ -2184,7 +2339,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
     },
     {
       "id": "repo-1475114521",
@@ -2208,7 +2366,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "repo-1480287146",
@@ -2232,7 +2393,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "repo-1488183153",
@@ -2256,7 +2420,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "repo-1482471403",
@@ -2280,7 +2447,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "repo-1483792534",
@@ -2304,7 +2474,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "repo-1488154182",
@@ -2328,7 +2501,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "repo-1488123902",
@@ -2352,7 +2528,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "repo-1488439423",
@@ -2376,7 +2555,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "repo-437049861",
@@ -2400,7 +2582,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "repo-1488406002",
@@ -2424,7 +2609,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "repo-1480532619",
@@ -2448,7 +2636,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "gh-6831197441",
@@ -2472,7 +2663,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6859477129",
@@ -2496,7 +2690,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "gh-6844644722",
@@ -2520,7 +2717,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "gh-6828054312",
@@ -2544,7 +2744,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "gh-6827771250",
@@ -2568,7 +2771,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "gh-6805746487",
@@ -2592,7 +2798,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "gh-6861816497",
@@ -2616,7 +2825,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6857151527",
@@ -2640,7 +2852,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6777592139",
@@ -2664,7 +2879,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "gh-6849330992",
@@ -2688,7 +2906,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6869880241",
@@ -2712,7 +2933,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "gh-6855906786",
@@ -2736,7 +2960,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "gh-6837804018",
@@ -2760,7 +2987,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "gh-6867607354",
@@ -2784,7 +3014,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6866994062",
@@ -2808,7 +3041,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6864779594",
@@ -2832,7 +3068,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6864371198",
@@ -2856,7 +3095,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6857207390",
@@ -2880,7 +3122,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6855268772",
@@ -2904,7 +3149,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6853164007",
@@ -2928,7 +3176,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6851871617",
@@ -2952,7 +3203,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "gh-6851275107",
@@ -3168,7 +3422,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
     },
     {
       "id": "gh-6869810203",
@@ -3192,7 +3449,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "gh-6869488802",
@@ -3216,7 +3476,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "gh-6869156463",
@@ -3240,7 +3503,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "gh-6865556104",
@@ -3264,7 +3530,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
     },
     {
       "id": "hn-50784519",
@@ -3286,7 +3555,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "hn-50806527",
@@ -3308,7 +3580,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
     },
     {
       "id": "repo-945190605",
@@ -3332,7 +3607,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "repo-1198595586",
@@ -3356,7 +3634,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "repo-1203696212",
@@ -3380,7 +3661,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
     },
     {
       "id": "repo-1439113271",
@@ -3428,7 +3712,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "repo-1488261775",
@@ -3452,7 +3739,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "repo-1488448176",
@@ -3476,7 +3766,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "repo-1478879986",
@@ -3500,7 +3793,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
     },
     {
       "id": "repo-1452501793",
@@ -3524,7 +3820,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
     },
     {
       "id": "repo-1452501998",
@@ -3548,7 +3847,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
     },
     {
       "id": "repo-1452501895",
@@ -3572,7 +3874,10 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
     },
     {
       "id": "repo-1484803812",
@@ -3596,7 +3901,847 @@
         0
       ],
       "cost": 0,
-      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı."
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-6864040327",
+      "title": "Engineer C – Tax, Numbering, Invoice PDF, Payments and Reconciliation",
+      "desc": "**Owner:** Engineer C **Product Module:** - Phase 1: Tax and numbering engine, invoice PDF. - Phase 2 onward: Payments, allocation and reconciliation. **Platform Responsibility:** Asynchronous Work – Queues, retries, dead-letter handling and webhooks. **Acceptance Criteria:** 1. Tax calculations and invoice numbering work correctly. 2. Invoice PDFs are generated successfully. 3. Payments can be recorded and allocated",
+      "url": "https://github.com/Abolifaye13/PayTrack/issues/19",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Abolifaye13/PayTrack"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-6863756844",
+      "title": "Week 3 Wednesday: Download invoice PDF and export time entries as CSV",
+      "desc": "## Goal Let the user download an invoice as a PDF and export their time entries as a CSV file. ## Scope - `GET /invoices/{id}/pdf`: invoice number, client name and email, issue date, due date, status, one row per item (description, time, rate, amount) and the total. An older invoice with no items shows one \"Billed time\" line with its stored total. - `GET /export/time-entries.csv`: the signed-in user's entries with da",
+      "url": "https://github.com/yaswanthtechie/clientflow/issues/56",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "yaswanthtechie/clientflow"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-6860804821",
+      "title": "Add Stripe payment links to invoice PDFs and emails",
+      "desc": "Build on the existing customer portal and Stripe Checkout. When online payment is enabled for a saved invoice, include its stable Pay invoice link in the PDF and email. Customers can pay without an InvoFlow account. Use the current outstanding balance at checkout and handle paid, voided, partially paid and disconnected invoices. Verify webhook retries do not duplicate payments. Test the flow in Stripe test mode.",
+      "url": "https://github.com/nishantpatel227/invoice-app/issues/35",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "nishantpatel227/invoice-app"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-6851928606",
+      "title": "Brand: invoices show the PDF, issue date and paid date",
+      "desc": "## Problem The brand Invoices page has no PDF download, no issue date and no paid date. Finance teams need the PDF for their books. On a phone, the page switches to a separate bordered list. ## Solution Add an Issued column, a Paid on date and a PDF row action. Use the shared data table layout on phone too, or keep the list without its border if the table has no phone layout. ## Acceptance criteria - [ ] Each finaliz",
+      "url": "https://github.com/Eggflame/app/issues/753",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Eggflame/app"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-6843379835",
+      "title": "[M4] Invoice: model, penomoran, PDF, tandai lunas manual",
+      "desc": "Penagihan jalur utama MVP: invoice + tandai lunas manual. Midtrans (#26, #25) adalah jalur tambahan yang diuji sandbox. Lihat PRD bagian 8. **Kerjakan duluan sebelum Midtrans.** Tenant **FreePass tidak dibuatkan invoice** dan tidak diperpanjang lewat pembayaran. **Estimasi:** 1 hari **Milestone:** Minggu 4 ### Subtugas - [ ] Migrasi + model `invoices` & `payments` - [ ] Penomoran `INV-YYYY-NNNN` unik (aman terhadap r",
+      "url": "https://github.com/Fiastaraa/lms-master/issues/23",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Fiastaraa/lms-master"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-6834358074",
+      "title": "Windows: invoice PDF verification always reports \"result unclear\" (realpath separator mismatch)",
+      "desc": "## Observed Release 0.2.0 on **Windows** (XAMPP, Dolibarr 24.0.3, PHP 8.3). Booking with invoice succeeds, the invoice PDF is generated correctly (`documents/facture/IN2612-0077/IN2612-0077.pdf`, ~170 KB, `last_main_doc` set), but the result page reports: > PDF status: PDF generation result unclear; no automatic regeneration. (`MSMPdfInterrupted` / `MSMPdfUnknown`) ## Cause `MsmInvoicePdfService::expected()` (`class/",
+      "url": "https://github.com/iLLixM/dolibarr-member-subscription-massaction/issues/110",
+      "date": "2026-12-06",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "iLLixM/dolibarr-member-subscription-massaction"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-6833881996",
+      "title": "Implement PDF template storage and invoice report generation",
+      "desc": "## Description Implement implement pdf template storage and invoice report generation for the scoped service. ## Context This task belongs to CS-EPIC-13. Relative effort: L. Preserve the owning service module and data boundary. ## Scope - Implement reusable templates and initial invoice/report generation abstractions. ## Out of Scope - Execute untrusted template code or store files outside PDF ownership. ## Technical",
+      "url": "https://github.com/nyambogahezron/core-stack/issues/121",
+      "date": "2026-12-06",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "nyambogahezron/core-stack"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-6868347475",
+      "title": "Customer cannot close a resolved ticket when mandatory feedback dialog is skipped",
+      "desc": "### Description With mandatory ticket feedback enabled, the customer portal can skip the feedback dialog and submit a status-only close request. The server then rejects it with `Ticket must be resolved with a feedback`. Observed on a self-hosted installation with a resolved ticket, no feedback rating, and an outgoing Communication. The relevant frontend and backend logic is also present in official main. ### Reproduc",
+      "url": "https://github.com/frappe/helpdesk/issues/4209",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "frappe/helpdesk"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-6860179274",
+      "title": "As a customer, I would like to provide my feedback on items that I have purchased",
+      "desc": "As a customer, I would like to provide my feedback on items that I have purchased Учебный шаблон Parts Unlimited · PBI · Approved",
+      "url": "https://github.com/ProgIngFirst/lab-2-import-fixture/issues/86",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "ProgIngFirst/lab-2-import-fixture"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-6860146229",
+      "title": "Ask for customer feedback",
+      "desc": "Ask for customer feedback Учебный шаблон Parts Unlimited · Feature · New",
+      "url": "https://github.com/ProgIngFirst/lab-2-import-fixture/issues/62",
+      "date": "2026-12-08",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "ProgIngFirst/lab-2-import-fixture"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-6858634657",
+      "title": "As a customer, I would like to provide my feedback on items that I have purchased",
+      "desc": "As a customer, I would like to provide my feedback on items that I have purchased Учебный шаблон Parts Unlimited · PBI · Approved",
+      "url": "https://github.com/Arkuz-NM/parts-unlimited-pickup/issues/69",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Arkuz-NM/parts-unlimited-pickup"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-6856390068",
+      "title": "Add Knovum as an open-source alternative to NotebookLM and Evernote",
+      "desc": "Add open source alternative to NotebookLM and Evernote: - Name: Knovum - Repository: https://github.com/madebyzan/knovum - Website: https://madebyzan.github.io/knovum/ - Description: Local-first knowledge base for macOS and Windows where you drop in notes, PDFs, screenshots, web pages and recordings, and an AI answers questions from them with every claim cited to the page, paragraph or timestamp it came from. - Categ",
+      "url": "https://github.com/junaid33/opensource.builders/issues/615",
+      "date": "2026-12-07",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "junaid33/opensource.builders"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-6793899611",
+      "title": "Alternative open data source usage",
+      "desc": "For quite some datasets, we might optionally link to amazon open data, or source cooperative or open azure geo datasets Might be worth it to try and create some backups for the community build of the tools?",
+      "url": "https://github.com/FastFlood/FastFlood-Core/issues/1",
+      "date": "2026-12-04",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "FastFlood/FastFlood-Core"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-6777963504",
+      "title": "Add Muxflow as an open-source alternative to Conductor",
+      "desc": "Following [CONTRIBUTING_TO_OSB.md](https://github.com/junaid33/opensource.builders/blob/master/CONTRIBUTING_TO_OSB.md), submitting Muxflow as an open-source alternative to Conductor. Add open source alternative to Conductor: - Name: Muxflow - Repository: https://github.com/gal064/muxflow - Website: https://gal064.github.io/muxflow/ - Description: Remote-first tmux IDE for coding agents. Agent notifications on desk an",
+      "url": "https://github.com/junaid33/opensource.builders/issues/614",
+      "date": "2026-12-03",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "junaid33/opensource.builders"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-6732820136",
+      "title": "Add Hermoso as an open-source alternative to Buffer and Hootsuite",
+      "desc": "I'd like to suggest Hermoso as an open-source alternative to Buffer and Hootsuite. Add open source tool: Hermoso - **Repository:** https://github.com/hermoso-ai/hermoso - **Website:** https://hermoso.ai (hosted version) - **Description:** An AI marketing platform: post and schedule to social channels, make image and video ads, run campaigns on 16 ad platforms, send email and SMS, and track results, from your own AI o",
+      "url": "https://github.com/junaid33/opensource.builders/issues/613",
+      "date": "2026-12-01",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "junaid33/opensource.builders"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1488463686",
+      "title": "SHLOKaher/workflow-automation-agent",
+      "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/SHLOKaher/workflow-automation-agent",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "SHLOKaher/workflow-automation-agent"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1488468978",
+      "title": "Rekning/ava-open",
+      "desc": "An open-source AI developer toolkit for architecture, multimodal intelligence, professional knowledge bases, software integration and workflow automation. | Lisans: MIT | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/Rekning/ava-open",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Rekning/ava-open"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1416755587",
+      "title": "sayhellosu/Tesla-SpaceX-Monitoring",
+      "desc": "Tesla & SpaceX Price Monitoring Ahead Merger | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/sayhellosu/Tesla-SpaceX-Monitoring",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "sayhellosu/Tesla-SpaceX-Monitoring"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "repo-1480170957",
+      "title": "abdulmuinn/multilingual-feedback-intelligence",
+      "desc": "End-to-end multilingual sentiment analysis for Indonesian, English, and Javanese customer feedback using NusaX-Senti. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/abdulmuinn/multilingual-feedback-intelligence",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "abdulmuinn/multilingual-feedback-intelligence"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1488355270",
+      "title": "kusumasreesangoju22-Gokul/customer-feedback-analyzer",
+      "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/kusumasreesangoju22-Gokul/customer-feedback-analyzer",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "kusumasreesangoju22-Gokul/customer-feedback-analyzer"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1273736665",
+      "title": "maxbeech/feedlark",
+      "desc": "Free customer feedback boards, public roadmap & changelog — the no-growth-tax Canny alternative. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/maxbeech/feedlark",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "maxbeech/feedlark"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1232105889",
+      "title": "KazKozDev/WebOperator",
+      "desc": "Local-first AI browser agent and MCP server for Chrome — runs on Ollama or any cloud model. Open-source alternative to OpenAI Operator. | Lisans: MIT | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/KazKozDev/WebOperator",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 5,
+      "comments": 0,
+      "repos": [
+        "KazKozDev/WebOperator"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1443258614",
+      "title": "papierleicht/papierleicht-app",
+      "desc": "Lokale Desktop-App für Selbstständige in Deutschland: Angebote und E-Rechnungen (XRechnung, ZUGFeRD), Mahnungen, Belege, Bankabgleich, Umsatzsteuer, EÜR und DATEV-Export. Ohne Server, offline nutzbar. Open-Source-Alternative zu Lexware Office und sevDesk. | Lisans: MPL-2.0 | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/papierleicht/papierleicht-app",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 3,
+      "comments": 0,
+      "repos": [
+        "papierleicht/papierleicht-app"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1416699973",
+      "title": "PSFIN/portfolio",
+      "desc": "Shinod V.S. - bookkeeping, financial models and spreadsheet automation samples | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/PSFIN/portfolio",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "PSFIN/portfolio"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1486862535",
+      "title": "sanjaysivaramakrishnan/DataPilot-",
+      "desc": "Natural Language Spreadsheet Automation Agent | Lisans: Apache-2.0 | Son kod gönderimi: 2026-12-08",
+      "url": "https://github.com/sanjaysivaramakrishnan/DataPilot-",
+      "date": "2026-12-08",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "sanjaysivaramakrishnan/DataPilot-"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1256376985",
+      "title": "neuraaak/Flash-Excel",
+      "desc": "A fast and intuitive Python tool for high-performance Excel file manipulation and spreadsheet automation. | Lisans: MIT | Son kod gönderimi: 2026-12-07",
+      "url": "https://github.com/neuraaak/Flash-Excel",
+      "date": "2026-12-07",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "neuraaak/Flash-Excel"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1485939210",
+      "title": "azuma-works/spreadsheet-automation-api",
+      "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-06",
+      "url": "https://github.com/azuma-works/spreadsheet-automation-api",
+      "date": "2026-12-06",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "azuma-works/spreadsheet-automation-api"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1475746244",
+      "title": "TamMoussa/catalogflow",
+      "desc": "Open-source product catalog intelligence platform for spreadsheet automation, barcode research, data validation, and multilingual AI enrichment. | Lisans: MIT | Son kod gönderimi: 2026-12-06",
+      "url": "https://github.com/TamMoussa/catalogflow",
+      "date": "2026-12-06",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "TamMoussa/catalogflow"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1485677750",
+      "title": "Mwambeslay/the-baddest-workspace",
+      "desc": "A transparent integrated web workspace for coding and spreadsheet automation. | Lisans: MIT | Son kod gönderimi: 2026-12-06",
+      "url": "https://github.com/Mwambeslay/the-baddest-workspace",
+      "date": "2026-12-06",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Mwambeslay/the-baddest-workspace"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1485674241",
+      "title": "Mwambeslay/the-baddest",
+      "desc": "A transparent integrated web workspace for coding and spreadsheet automation. | Lisans: MIT | Son kod gönderimi: 2026-12-06",
+      "url": "https://github.com/Mwambeslay/the-baddest",
+      "date": "2026-12-06",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Mwambeslay/the-baddest"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1485673263",
+      "title": "Mwambeslay/coding-excel-workspace",
+      "desc": "A transparent integrated web workspace for coding and spreadsheet automation. | Lisans: MIT | Son kod gönderimi: 2026-12-06",
+      "url": "https://github.com/Mwambeslay/coding-excel-workspace",
+      "date": "2026-12-06",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Mwambeslay/coding-excel-workspace"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
     }
   ],
   "opportunities": [],

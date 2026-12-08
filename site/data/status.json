@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:54:26.153779+00:00",
+  "generated_at": "2026-12-08T12:59:56.945360+00:00",
   "status": [
     {
       "source": "GitHub Issues",
@@ -24,6 +24,13 @@
       "partial": false
     },
     {
+      "source": "Ask HN",
+      "topic": "workflow automation",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
       "source": "GitHub Issues",
       "topic": "price monitoring",
       "ok": true,
@@ -42,6 +49,13 @@
       "topic": "price monitoring",
       "ok": true,
       "count": 1,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 0,
       "partial": false
     },
     {
@@ -66,6 +80,13 @@
       "partial": false
     },
     {
+      "source": "Ask HN",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
       "source": "GitHub Issues",
       "topic": "customer feedback",
       "ok": true,
@@ -84,6 +105,13 @@
       "topic": "customer feedback",
       "ok": true,
       "count": 12,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 1,
       "partial": false
     },
     {
@@ -108,6 +136,13 @@
       "partial": false
     },
     {
+      "source": "Ask HN",
+      "topic": "open source alternative",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
       "source": "GitHub Issues",
       "topic": "spreadsheet automation",
       "ok": true,
@@ -126,6 +161,13 @@
       "topic": "spreadsheet automation",
       "ok": true,
       "count": 2,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "spreadsheet automation",
+      "ok": true,
+      "count": 0,
       "partial": false
     }
   ]

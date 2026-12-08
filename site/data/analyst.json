@@ -1,191 +1,9 @@
 {
   "schema": "moneyradar-analyst-v1",
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:54:26.153779+00:00",
-  "source_count": 147,
+  "generated_at": "2026-12-08T12:59:56.945360+00:00",
+  "source_count": 178,
   "topics": [
-    {
-      "id": "open source alternative",
-      "title": "Açık kaynak alternatifleri",
-      "buyer": "Abonelik giderini azaltmak isteyen ekipler",
-      "product": "Tek araç için kurulum ve geçiş hizmeti",
-      "price_test": "$49–199 / kurulum",
-      "next_step": "Bir ücretli aracın kullanıcılarına geçiş engellerini sor; lisansı kontrol et.",
-      "score": 41,
-      "stage": "Görüşme adayı",
-      "evidence_count": 3,
-      "source_types": 1,
-      "evidence": [
-        {
-          "title": "Show HN: Theo Notes – open-source alternative to Apple Notes and Obsidian",
-          "url": "https://news.ycombinator.com/item?id=50720041",
-          "date": "2026-12-01",
-          "kind": "Hacker News",
-          "desc": "Açıklama yok; kaynağı incele.",
-          "comments": 3,
-          "signals": 3
-        },
-        {
-          "title": "Show HN: MiniMail, an open source alternative to Spark email",
-          "url": "https://news.ycombinator.com/item?id=50717021",
-          "date": "2026-12-01",
-          "kind": "Hacker News",
-          "desc": "Açıklama yok; kaynağı incele.",
-          "comments": 3,
-          "signals": 1
-        },
-        {
-          "title": "Show HN: Subscriber.dev – open-source alternative to Loops",
-          "url": "https://news.ycombinator.com/item?id=50715512",
-          "date": "2026-12-01",
-          "kind": "Hacker News",
-          "desc": "Hey HN, I run an open-source alternative to Trello called Kan ( https:&#x2F;&#x2F;kan.bn ). I didn&#x27;t want to pay Loops or Customer.io prices for onboarding emails and a monthly changelog so I built my own. It sends through your own account with Resend, Postmark, SES or Cloudflare so you&#x27;re not locked into a single provider. You can self host it, or use the cloud version if you don&#x27;t want to manage your",
-          "comments": 0,
-          "signals": 4
-        }
-      ],
-      "repos": [
-        {
-          "title": "Beingpax/VoiceInk",
-          "url": "https://github.com/Beingpax/VoiceInk",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 7304
-        },
-        {
-          "title": "stablebox/StableBar",
-          "url": "https://github.com/stablebox/StableBar",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or KiwiDesk workspaces. A free, open-source alternative to SketchyBar. | Lisans: MIT | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 383
-        },
-        {
-          "title": "yannicschuller/flowplan",
-          "url": "https://github.com/yannicschuller/flowplan",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Open-source alternative to Notion and AppFlowy – documents, databases, whiteboards and a daily journal. | Lisans: AGPL-3.0 | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 291
-        },
-        {
-          "title": "RobbyAJM/api-lab",
-          "url": "https://github.com/RobbyAJM/api-lab",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Lightweight open-source alternative to Postman, Insomnia, Bruno and Hoppscotch for HTTP, gRPC and FIX. Native Rust/Tauri desktop API client (~8 MB) with gRPC reflection, OpenAPI sync, pm.* scripting, API workflows and self-hosted real-time collaboration. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 4
-        },
-        {
-          "title": "checkfu/checkfu",
-          "url": "https://github.com/checkfu/checkfu",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Open-source alternative to Claude Managed Agents and OpenAI Agents API. Works with any harness and runs in your Cloudflare account. | Lisans: Apache-2.0 | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 2
-        }
-      ],
-      "payment_verified": false,
-      "matched": 9,
-      "rejected": 6
-    },
-    {
-      "id": "workflow automation",
-      "title": "İş akışı otomasyonu",
-      "buyer": "Küçük işletmeler, operasyon ekipleri",
-      "product": "Form → tablo → e-posta otomasyonu",
-      "price_test": "$99–299 / pilot",
-      "next_step": "3 işletmeye bir manuel sürecin süresini sor; tek akışı demo et.",
-      "score": 41,
-      "stage": "Görüşme adayı",
-      "evidence_count": 3,
-      "source_types": 1,
-      "evidence": [
-        {
-          "title": "[cycle-007] C-007-38: The Automations 'Workflow run completed' trigger only matches GitHub Actions runs started by a push event, so it can't chain off this repo's issues/schedule/workflow_run workflows.",
-          "url": "https://github.com/HeadHonchoXL/grok-research-program/issues/154",
-          "date": "2026-12-06",
-          "kind": "GitHub",
-          "desc": "# C-007-38: The Automations 'Workflow run completed' trigger only matches GitHub Actions runs started by a push event, so it can't chain off this repo's issues/schedule/workflow_run workflows. - From findings: F-007-R1-34 - Sources: https://docs.grok.com/build/agents-window/cloud-agent/automations - Test kind: doc-check - Testable here: yes - Pass means: sentence found ```bash test # runs from the repo root; exit 0 =",
-          "comments": 6,
-          "signals": 0
-        },
-        {
-          "title": "Workflow automation - unable to add tasks automatically when a Lead record is created",
-          "url": "https://github.com/frappe/crm/issues/3929",
-          "date": "2026-12-07",
-          "kind": "GitHub",
-          "desc": "**Describe the bug** I am trying to automate the creation of tasks when a CRM lead record is created in Frappe CRM in the workflow automation **To Reproduce** Steps to reproduce the behavior: 1. Create a new workflow automation 2. Add a new Trigger: (DocType = CRM Lead; Event: Record is created) 3. Add a new Action : (Step type = Action, Action: Create Document; Document Type: CRM Task) 4. When i click on the \"Insert",
-          "comments": 0,
-          "signals": 0
-        },
-        {
-          "title": "Workflow pack contribution: Export AI n8n Workflows (5 MIT import-ready B2B export & AI automation templates)",
-          "url": "https://github.com/lqshow/awesome-n8n-workflows/issues/21",
-          "date": "2026-12-06",
-          "kind": "GitHub",
-          "desc": "### Workflow Pack Contribution Suggestion: Export AI n8n Workflows (5 Production B2B Export & AI Automation Templates, MIT) I would like to contribute a 5-workflow MIT-licensed starter pack from **[`zidliu11-ops/export-ai-n8n-workflows`](https://github.com/zidliu11-ops/export-ai-n8n-workflows)** covering cross-border B2B manufacturing/export and AI operations workflows. *(Opened as an Issue due to a temporary GitHub ",
-          "comments": 0,
-          "signals": 0
-        }
-      ],
-      "repos": [
-        {
-          "title": "n8n-io/n8n",
-          "url": "https://github.com/n8n-io/n8n",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 213466
-        },
-        {
-          "title": "kzazzco2009-hub/replora",
-          "url": "https://github.com/kzazzco2009-hub/replora",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "AI-assisted file workflow automation SaaS platform | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0
-        },
-        {
-          "title": "errer441122/errer441122",
-          "url": "https://github.com/errer441122/errer441122",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "B2B Marketing & Event Operations, CRM Governance, AI Workflow Automation (n8n), and AI Search Visibility (GEO/AEO). | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0
-        },
-        {
-          "title": "LuyenLe/personal-ai-skills",
-          "url": "https://github.com/LuyenLe/personal-ai-skills",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Personal AI Skills – A private, version-controlled collection of reusable AI skills for quantitative research, software quality, workflow automation, financial analysis, business growth, and personal development. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0
-        },
-        {
-          "title": "laddu222222/LWflow.-",
-          "url": "https://github.com/laddu222222/LWflow.-",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Workflow automation | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0
-        }
-      ],
-      "payment_verified": false,
-      "matched": 21,
-      "rejected": 14
-    },
     {
       "id": "customer feedback",
       "title": "Müşteri geri bildirimleri",
@@ -193,9 +11,9 @@
       "product": "Geri bildirimleri tek panelde sınıflandırma",
       "price_test": "$9–29 / ay",
       "next_step": "3 ekipten mevcut takip yöntemini öğren; örnek rapor hazırla.",
-      "score": 17,
-      "stage": "Zayıf sinyal",
-      "evidence_count": 1,
+      "score": 53,
+      "stage": "Görüşme adayı",
+      "evidence_count": 4,
       "source_types": 1,
       "evidence": [
         {
@@ -205,7 +23,38 @@
           "kind": "GitHub",
           "desc": "## 🚨 Sentry Issue Analysis & Fix Recommendation ### Issue Details - **Sentry Issue ID:** #7887906614 - **Error Type:** User Feedback (No explicit error type) - **Frequency:** 1 occurrence in last 24h - **User Impact:** 1 user affected - **Priority:** Medium - **Complexity:** Unknown (needs investigation) ### Problem Analysis **Root Cause:** No explicit error or stack trace is available from the Sentry feedback report",
           "comments": 1,
-          "signals": 1
+          "signals": 1,
+          "classification": "problem"
+        },
+        {
+          "title": "Customer cannot close a resolved ticket when mandatory feedback dialog is skipped",
+          "url": "https://github.com/frappe/helpdesk/issues/4209",
+          "date": "2026-12-08",
+          "kind": "GitHub",
+          "desc": "### Description With mandatory ticket feedback enabled, the customer portal can skip the feedback dialog and submit a status-only close request. The server then rejects it with `Ticket must be resolved with a feedback`. Observed on a self-hosted installation with a resolved ticket, no feedback rating, and an outgoing Communication. The relevant frontend and backend logic is also present in official main. ### Reproduc",
+          "comments": 0,
+          "signals": 0,
+          "classification": "problem"
+        },
+        {
+          "title": "As a customer, I would like to provide my feedback on items that I have purchased",
+          "url": "https://github.com/ProgIngFirst/lab-2-import-fixture/issues/86",
+          "date": "2026-12-08",
+          "kind": "GitHub",
+          "desc": "As a customer, I would like to provide my feedback on items that I have purchased Учебный шаблон Parts Unlimited · PBI · Approved",
+          "comments": 0,
+          "signals": 0,
+          "classification": "problem"
+        },
+        {
+          "title": "As a customer, I would like to provide my feedback on items that I have purchased",
+          "url": "https://github.com/Arkuz-NM/parts-unlimited-pickup/issues/69",
+          "date": "2026-12-07",
+          "kind": "GitHub",
+          "desc": "As a customer, I would like to provide my feedback on items that I have purchased Учебный шаблон Parts Unlimited · PBI · Approved",
+          "comments": 0,
+          "signals": 0,
+          "classification": "problem"
         }
       ],
       "repos": [
@@ -216,7 +65,8 @@
           "kind": "GitHub Deposu",
           "desc": "An LLM-powered customer feedback analysis prototype integrating RAG, structured outputs, AI agents and workflow automation. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "Jeta08/ai-feedback-analyzer",
@@ -225,7 +75,8 @@
           "kind": "GitHub Deposu",
           "desc": "NSSA-102 Final Project – Cloud Hosted AI Customer Feedback Analyzer | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "sumuongit/angular-customer-feedback-app",
@@ -234,7 +85,8 @@
           "kind": "GitHub Deposu",
           "desc": "An Angular-based customer feedback application with REST API integration, enabling customers to rate food and delivery services, submit comments, and manage feedback through unique links. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "abhilash-saram16/AI-Powered-Customer-Feedback-Product-Intelligence",
@@ -243,7 +95,8 @@
           "kind": "GitHub Deposu",
           "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "cleoothman/uas-2802446503-fashion-rental",
@@ -252,12 +105,106 @@
           "kind": "GitHub Deposu",
           "desc": "Enterprise Analytics project using Rent the Runway customer feedback to prioritize catalog reviews. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         }
       ],
       "payment_verified": false,
-      "matched": 13,
-      "rejected": 9
+      "payment_language_count": 0,
+      "promotions_excluded": 1,
+      "matched": 19,
+      "rejected": 10
+    },
+    {
+      "id": "workflow automation",
+      "title": "İş akışı otomasyonu",
+      "buyer": "Küçük işletmeler, operasyon ekipleri",
+      "product": "Form → tablo → e-posta otomasyonu",
+      "price_test": "$99–299 / pilot",
+      "next_step": "3 işletmeye bir manuel sürecin süresini sor; tek akışı demo et.",
+      "score": 29,
+      "stage": "Görüşme adayı",
+      "evidence_count": 2,
+      "source_types": 1,
+      "evidence": [
+        {
+          "title": "[cycle-007] C-007-38: The Automations 'Workflow run completed' trigger only matches GitHub Actions runs started by a push event, so it can't chain off this repo's issues/schedule/workflow_run workflows.",
+          "url": "https://github.com/HeadHonchoXL/grok-research-program/issues/154",
+          "date": "2026-12-06",
+          "kind": "GitHub",
+          "desc": "# C-007-38: The Automations 'Workflow run completed' trigger only matches GitHub Actions runs started by a push event, so it can't chain off this repo's issues/schedule/workflow_run workflows. - From findings: F-007-R1-34 - Sources: https://docs.grok.com/build/agents-window/cloud-agent/automations - Test kind: doc-check - Testable here: yes - Pass means: sentence found ```bash test # runs from the repo root; exit 0 =",
+          "comments": 6,
+          "signals": 0,
+          "classification": "problem"
+        },
+        {
+          "title": "Workflow automation - unable to add tasks automatically when a Lead record is created",
+          "url": "https://github.com/frappe/crm/issues/3929",
+          "date": "2026-12-07",
+          "kind": "GitHub",
+          "desc": "**Describe the bug** I am trying to automate the creation of tasks when a CRM lead record is created in Frappe CRM in the workflow automation **To Reproduce** Steps to reproduce the behavior: 1. Create a new workflow automation 2. Add a new Trigger: (DocType = CRM Lead; Event: Record is created) 3. Add a new Action : (Step type = Action, Action: Create Document; Document Type: CRM Task) 4. When i click on the \"Insert",
+          "comments": 0,
+          "signals": 0,
+          "classification": "problem"
+        }
+      ],
+      "repos": [
+        {
+          "title": "n8n-io/n8n",
+          "url": "https://github.com/n8n-io/n8n",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 213466,
+          "classification": "solution"
+        },
+        {
+          "title": "kzazzco2009-hub/replora",
+          "url": "https://github.com/kzazzco2009-hub/replora",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "AI-assisted file workflow automation SaaS platform | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "errer441122/errer441122",
+          "url": "https://github.com/errer441122/errer441122",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "B2B Marketing & Event Operations, CRM Governance, AI Workflow Automation (n8n), and AI Search Visibility (GEO/AEO). | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "LuyenLe/personal-ai-skills",
+          "url": "https://github.com/LuyenLe/personal-ai-skills",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "Personal AI Skills – A private, version-controlled collection of reusable AI skills for quantitative research, software quality, workflow automation, financial analysis, business growth, and personal development. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "laddu222222/LWflow.-",
+          "url": "https://github.com/laddu222222/LWflow.-",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "Workflow automation | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        }
+      ],
+      "payment_verified": false,
+      "payment_language_count": 0,
+      "promotions_excluded": 1,
+      "matched": 22,
+      "rejected": 15
     },
     {
       "id": "PDF invoice",
@@ -272,13 +219,14 @@
       "source_types": 1,
       "evidence": [
         {
-          "title": "fix(pdf): missing table borders on the Classic invoice (details box, Total and Round off rows)",
-          "url": "https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1593",
-          "date": "2026-12-08",
+          "title": "[M4] Invoice: model, penomoran, PDF, tandai lunas manual",
+          "url": "https://github.com/Fiastaraa/lms-master/issues/23",
+          "date": "2026-12-07",
           "kind": "GitHub",
-          "desc": "On a **Classic** A4 invoice (Settings → invoice design → Classic), some table borders are missing, so the bill looks unfinished in two places. **1. Invoice details box (top right)** - The box ends after the last row (Reverse Charge, or the blank cell next to it). The middle line between the two columns stops there, and the space under it, down to the items table, has no lines at all. The left column (seller and buyer",
-          "comments": 1,
-          "signals": 0
+          "desc": "Penagihan jalur utama MVP: invoice + tandai lunas manual. Midtrans (#26, #25) adalah jalur tambahan yang diuji sandbox. Lihat PRD bagian 8. **Kerjakan duluan sebelum Midtrans.** Tenant **FreePass tidak dibuatkan invoice** dan tidak diperpanjang lewat pembayaran. **Estimasi:** 1 hari **Milestone:** Minggu 4 ### Subtugas - [ ] Migrasi + model `invoices` & `payments` - [ ] Penomoran `INV-YYYY-NNNN` unik (aman terhadap r",
+          "comments": 0,
+          "signals": 0,
+          "classification": "problem"
         }
       ],
       "repos": [
@@ -289,7 +237,8 @@
           "kind": "GitHub Deposu",
           "desc": "PDF Invoice and Packing Slip for WooCommerce | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 3
+          "signals": 3,
+          "classification": "solution"
         },
         {
           "title": "woojinlim530/solo-founder-toolkit",
@@ -298,7 +247,8 @@
           "kind": "GitHub Deposu",
           "desc": "Free offline HTML tools for indie founders & freelancers: 30s PDF Invoice Builder, Shopify/Amazon ROAS Calculator & AI Prompt Library (zero signups). | Lisans: MIT | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "david0154/nexuzy-booking",
@@ -307,7 +257,8 @@
           "kind": "GitHub Deposu",
           "desc": "Open-source hotel booking platform with live room availability, online and advance payments, Razorpay integration, booking management, customer portal, PDF invoices, and direct Nexuzy PMS integration. Built with PHP and MySQL. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "amanjha38/CineManage",
@@ -316,7 +267,8 @@
           "kind": "GitHub Deposu",
           "desc": "A Java-based desktop CRM for content creators featuring client management, shoot scheduling, project tracking, revenue analytics and PDF invoice generation using Java Swing, JDBC and MySQL. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "MinhazulKabir/SimpleECommerce",
@@ -325,12 +277,85 @@
           "kind": "GitHub Deposu",
           "desc": "AuroraStore: Production-ready Django e-commerce storefront & custom admin panel with live AJAX cart, coupons, courier zone billing, PDF invoices, verified-buyer reviews, and 7-day auto-purging error logs. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         }
       ],
       "payment_verified": false,
-      "matched": 8,
-      "rejected": 5
+      "payment_language_count": 0,
+      "promotions_excluded": 2,
+      "matched": 15,
+      "rejected": 12
+    },
+    {
+      "id": "open source alternative",
+      "title": "Açık kaynak alternatifleri",
+      "buyer": "Abonelik giderini azaltmak isteyen ekipler",
+      "product": "Tek araç için kurulum ve geçiş hizmeti",
+      "price_test": "$49–199 / kurulum",
+      "next_step": "Bir ücretli aracın kullanıcılarına geçiş engellerini sor; lisansı kontrol et.",
+      "score": 0,
+      "stage": "Kanıt yok",
+      "evidence_count": 0,
+      "source_types": 0,
+      "evidence": [],
+      "repos": [
+        {
+          "title": "Beingpax/VoiceInk",
+          "url": "https://github.com/Beingpax/VoiceInk",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 7304,
+          "classification": "solution"
+        },
+        {
+          "title": "stablebox/StableBar",
+          "url": "https://github.com/stablebox/StableBar",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or KiwiDesk workspaces. A free, open-source alternative to SketchyBar. | Lisans: MIT | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 383,
+          "classification": "solution"
+        },
+        {
+          "title": "yannicschuller/flowplan",
+          "url": "https://github.com/yannicschuller/flowplan",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "Open-source alternative to Notion and AppFlowy – documents, databases, whiteboards and a daily journal. | Lisans: AGPL-3.0 | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 291,
+          "classification": "solution"
+        },
+        {
+          "title": "RobbyAJM/api-lab",
+          "url": "https://github.com/RobbyAJM/api-lab",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "Lightweight open-source alternative to Postman, Insomnia, Bruno and Hoppscotch for HTTP, gRPC and FIX. Native Rust/Tauri desktop API client (~8 MB) with gRPC reflection, OpenAPI sync, pm.* scripting, API workflows and self-hosted real-time collaboration. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 4,
+          "classification": "solution"
+        },
+        {
+          "title": "checkfu/checkfu",
+          "url": "https://github.com/checkfu/checkfu",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "Open-source alternative to Claude Managed Agents and OpenAI Agents API. Works with any harness and runs in your Cloudflare account. | Lisans: Apache-2.0 | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 2,
+          "classification": "solution"
+        }
+      ],
+      "payment_verified": false,
+      "payment_language_count": 0,
+      "promotions_excluded": 6,
+      "matched": 13,
+      "rejected": 13
     },
     {
       "id": "price monitoring",
@@ -352,7 +377,8 @@
           "kind": "GitHub Deposu",
           "desc": "Python-based trading system for CS2 marketplaces, with automated buy orders, inventory management, price monitoring, and failure recovery. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 13
+          "signals": 13,
+          "classification": "solution"
         },
         {
           "title": "jan-maradin/caralliance-case-study",
@@ -361,7 +387,8 @@
           "kind": "GitHub Deposu",
           "desc": "AI email operations and market price monitoring for a car rental company (case study) | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "Reiclid/OnniMart",
@@ -370,7 +397,8 @@
           "kind": "GitHub Deposu",
           "desc": "Price monitoring platform for 14 grocery chains: Rust scraper, NestJS, Prisma, PostgreSQL, Redis, Next.js | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "hongtaog9-rgb/priceai-monitor",
@@ -379,7 +407,8 @@
           "kind": "GitHub Deposu",
           "desc": "PriceAI Price Monitor | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         },
         {
           "title": "joao-victor-e-b/s25-prices",
@@ -388,10 +417,13 @@
           "kind": "GitHub Deposu",
           "desc": "S25 Ultra refurb price monitor (BR) | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
           "comments": 0,
-          "signals": 0
+          "signals": 0,
+          "classification": "solution"
         }
       ],
       "payment_verified": false,
+      "payment_language_count": 0,
+      "promotions_excluded": 0,
       "matched": 2,
       "rejected": 1
     },
@@ -407,11 +439,64 @@
       "evidence_count": 0,
       "source_types": 0,
       "evidence": [],
-      "repos": [],
+      "repos": [
+        {
+          "title": "PSFIN/portfolio",
+          "url": "https://github.com/PSFIN/portfolio",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "Shinod V.S. - bookkeeping, financial models and spreadsheet automation samples | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "sanjaysivaramakrishnan/DataPilot-",
+          "url": "https://github.com/sanjaysivaramakrishnan/DataPilot-",
+          "date": "2026-12-08",
+          "kind": "GitHub Deposu",
+          "desc": "Natural Language Spreadsheet Automation Agent | Lisans: Apache-2.0 | Son kod gönderimi: 2026-12-08",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "neuraaak/Flash-Excel",
+          "url": "https://github.com/neuraaak/Flash-Excel",
+          "date": "2026-12-07",
+          "kind": "GitHub Deposu",
+          "desc": "A fast and intuitive Python tool for high-performance Excel file manipulation and spreadsheet automation. | Lisans: MIT | Son kod gönderimi: 2026-12-07",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "azuma-works/spreadsheet-automation-api",
+          "url": "https://github.com/azuma-works/spreadsheet-automation-api",
+          "date": "2026-12-06",
+          "kind": "GitHub Deposu",
+          "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-06",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "TamMoussa/catalogflow",
+          "url": "https://github.com/TamMoussa/catalogflow",
+          "date": "2026-12-06",
+          "kind": "GitHub Deposu",
+          "desc": "Open-source product catalog intelligence platform for spreadsheet automation, barcode research, data validation, and multilingual AI enrichment. | Lisans: MIT | Son kod gönderimi: 2026-12-06",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        }
+      ],
       "payment_verified": false,
-      "matched": 0,
+      "payment_language_count": 0,
+      "promotions_excluded": 0,
+      "matched": 3,
       "rejected": 0
     }
   ],
-  "note": "Puan, yalnızca yakın tarihli açık problem ifadesi ve kaynak çeşitliliğini ölçen kurallı bir ön elemedir. 25 puan müşteri doğrulamasına ayrılmıştır; otomatik verilmez. Fiyatlar deney hipotezidir; gelir garantisi değildir."
+  "note": "Ürün duyuruları ve kod değişikliği başlıkları talep sayılmaz. Puan, yalnızca yakın tarihli açık problem ifadesi ve kaynak çeşitliliğini ölçen kurallı bir ön elemedir. 25 puan müşteri doğrulamasına ayrılmıştır; otomatik verilmez. Fiyatlar deney hipotezidir; gelir garantisi değildir."
 }
