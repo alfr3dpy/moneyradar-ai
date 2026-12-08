@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/**', 'tests/**', 'site/index.html', 'site/analyst.html', '.github/workflows/moneyradar.yml']
+    paths: ['scripts/**', 'tests/**', 'site/**', '.github/workflows/moneyradar.yml']
 concurrency:
   group: moneyradar-cloud
   cancel-in-progress: false
