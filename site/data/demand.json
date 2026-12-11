@@ -1,22 +1,61 @@
 {
   "schema": "moneyradar-demand-v1",
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T23:49:46.642313+03:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:55:24.908524+03:00",
   "candidates": [],
-  "scanned": 155,
+  "scanned": 136,
   "eligible": 0,
   "duplicates": 0,
   "limited": 0,
   "rejected": {
-    "weak_intent": 108,
-    "irrelevant": 42,
-    "technical_or_promo": 5
+    "weak_intent": 113,
+    "irrelevant": 21,
+    "technical_or_promo": 2
   },
   "history_count": 2,
   "status": [
     {
       "source": "Hacker News",
       "term": "looking for software",
+      "ok": true,
+      "scanned": 12,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 12
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "looking for a tool",
+      "ok": true,
+      "scanned": 15,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 15
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "recommend a tool",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "would pay",
+      "ok": true,
+      "scanned": 30,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 28,
+        "irrelevant": 2
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "too expensive",
       "ok": true,
       "scanned": 8,
       "eligible": 0,
@@ -26,53 +65,12 @@
     },
     {
       "source": "Hacker News",
-      "term": "looking for a tool",
-      "ok": true,
-      "scanned": 11,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 11
-      }
-    },
-    {
-      "source": "Hacker News",
-      "term": "recommend a tool",
-      "ok": true,
-      "scanned": 1,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 1
-      }
-    },
-    {
-      "source": "Hacker News",
-      "term": "would pay",
-      "ok": true,
-      "scanned": 30,
-      "eligible": 0,
-      "rejected": {
-        "irrelevant": 2,
-        "weak_intent": 27,
-        "technical_or_promo": 1
-      }
-    },
-    {
-      "source": "Hacker News",
-      "term": "too expensive",
-      "ok": true,
-      "scanned": 7,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 7
-      }
-    },
-    {
-      "source": "Hacker News",
       "term": "manual process",
       "ok": true,
-      "scanned": 1,
+      "scanned": 2,
       "eligible": 0,
       "rejected": {
+        "irrelevant": 1,
         "weak_intent": 1
       }
     },
@@ -80,11 +78,11 @@
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 17,
+      "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 4,
-        "weak_intent": 13
+        "weak_intent": 16,
+        "irrelevant": 4
       }
     },
     {
@@ -94,8 +92,8 @@
       "scanned": 9,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 4,
-        "weak_intent": 5
+        "weak_intent": 6,
+        "irrelevant": 3
       }
     },
     {
@@ -122,66 +120,58 @@
       "source": "Hacker News",
       "term": "looking for a service",
       "ok": true,
-      "scanned": 8,
+      "scanned": 9,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 8
+        "weak_intent": 9
       }
     },
     {
       "source": "Hacker News",
       "term": "any recommendations",
       "ok": true,
-      "scanned": 4,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 4
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "caption editing",
-      "ok": true,
       "scanned": 5,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 5
+        "weak_intent": 5
       }
     },
     {
       "source": "GitHub",
-      "term": "accessible forms",
+      "term": "royalty tracking",
       "ok": true,
-      "scanned": 11,
+      "scanned": 0,
       "eligible": 0,
-      "rejected": {
-        "technical_or_promo": 1,
-        "irrelevant": 7,
-        "weak_intent": 3
-      }
+      "rejected": {}
     },
     {
       "source": "GitHub",
-      "term": "barcode scanning",
-      "ok": true,
-      "scanned": 18,
-      "eligible": 0,
-      "rejected": {
-        "irrelevant": 9,
-        "weak_intent": 7,
-        "technical_or_promo": 2
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "stock count",
+      "term": "content approval",
       "ok": true,
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 11,
-        "weak_intent": 8,
-        "technical_or_promo": 1
+        "technical_or_promo": 2,
+        "weak_intent": 7,
+        "irrelevant": 11
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "donor reporting",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "GitHub",
+      "term": "volunteer scheduling",
+      "ok": true,
+      "scanned": 1,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 1
       }
     }
   ],
