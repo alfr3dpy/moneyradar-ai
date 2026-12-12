@@ -1,25 +1,25 @@
 {
   "date": "2026-12-12",
-  "checked_at": "2026-12-12T00:55:24.908524+03:00",
+  "checked_at": "2026-12-12T23:42:23.435720+03:00",
   "status": [
     {
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 12,
+      "scanned": 9,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 12
+        "weak_intent": 9
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 15,
+      "scanned": 9,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 15
+        "weak_intent": 9
       }
     },
     {
@@ -37,28 +37,28 @@
       "scanned": 30,
       "eligible": 0,
       "rejected": {
+        "irrelevant": 1,
         "weak_intent": 28,
-        "irrelevant": 2
+        "technical_or_promo": 1
       }
     },
     {
       "source": "Hacker News",
       "term": "too expensive",
       "ok": true,
-      "scanned": 8,
+      "scanned": 5,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 8
+        "weak_intent": 5
       }
     },
     {
       "source": "Hacker News",
       "term": "manual process",
       "ok": true,
-      "scanned": 2,
+      "scanned": 1,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 1,
         "weak_intent": 1
       }
     },
@@ -66,32 +66,32 @@
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 20,
+      "scanned": 22,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 16,
-        "irrelevant": 4
+        "irrelevant": 5,
+        "weak_intent": 17
       }
     },
     {
       "source": "Hacker News",
       "term": "how do you track",
       "ok": true,
-      "scanned": 9,
+      "scanned": 6,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 6,
-        "irrelevant": 3
+        "irrelevant": 2,
+        "weak_intent": 4
       }
     },
     {
       "source": "Hacker News",
       "term": "software for small business",
       "ok": true,
-      "scanned": 4,
+      "scanned": 3,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 4
+        "weak_intent": 3
       }
     },
     {
@@ -108,20 +108,20 @@
       "source": "Hacker News",
       "term": "looking for a service",
       "ok": true,
-      "scanned": 9,
+      "scanned": 7,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 9
+        "weak_intent": 7
       }
     },
     {
       "source": "Hacker News",
       "term": "any recommendations",
       "ok": true,
-      "scanned": 5,
+      "scanned": 6,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 5
+        "weak_intent": 6
       }
     },
     {
