@@ -36,7 +36,7 @@ class DemandTests(unittest.TestCase):
         a,h,_,_=select([],DAY,[dict(published=str(DAY),url=x["url"],title=x["title"],candidate=x)]);self.assertEqual(a,[]);self.assertEqual(h,[])
     def test_bounded_and_failure(self):
         def bad(*args):raise OSError("offline")
-        a,s=get_candidates(DAY,bad);self.assertEqual(a,[]);self.assertEqual(len(s),16);self.assertFalse(any(x["ok"] for x in s))
+        a,s=get_candidates(DAY,bad);self.assertEqual(a,[]);self.assertEqual(len(s),104);self.assertFalse(any(x["ok"] for x in s))
     def test_empty_success(self):
         a,s=get_candidates(DAY,lambda u,p:{"hits":[]} if "algolia" in u else {"items":[]});self.assertEqual(a,[]);self.assertTrue(all(x["ok"] for x in s))
     def test_rotation(self):
