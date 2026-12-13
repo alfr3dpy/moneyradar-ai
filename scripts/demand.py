@@ -75,9 +75,10 @@ def qualify(row,day):
     return "eligible"
 def make_jobs(day):
     start=int(dt.datetime.combine(day-dt.timedelta(days=30),dt.time(),tzinfo=dt.timezone.utc).timestamp())
-    jobs=[("Hacker News",q,"Serbest keşif","https://hn.algolia.com/api/v1/search_by_date",{"query":q,"tags":"ask_hn","hitsPerPage":30,"numericFilters":"created_at_i>="+str(start)},"hits") for q in SEARCHES]
+    queries=SEARCHES + [f"{term} {intent}" for _, *terms in SECTORS for term in terms for intent in ("looking for","manual","too expensive")]
+    jobs=[("Hacker News",q,"Serbest keşif","https://hn.algolia.com/api/v1/search_by_date",{"query":q,"tags":"ask_hn","hitsPerPage":30,"numericFilters":"created_at_i>="+str(start)},"hits") for q in queries]
     recent=(day-dt.timedelta(days=14)).isoformat()
-    for i in range(2):
+    for i in range(4):
         sector,*terms=SECTORS[(day.toordinal()*2+i)%len(SECTORS)]
         for q in terms:
             jobs.append(("GitHub",q,sector,"https://api.github.com/search/issues",{"q":f'"{q}" in:title is:issue is:open created:>={recent} -label:bug',"sort":"created","order":"desc","per_page":20},"items"))
