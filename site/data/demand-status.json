@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "checked_at": "2026-12-14T01:15:11.650730+03:00",
+  "checked_at": "2026-12-14T01:30:20.664628+03:00",
   "status": [
     {
       "source": "Hacker News",
@@ -66,11 +66,11 @@
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 21,
+      "scanned": 17,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 6,
-        "weak_intent": 15
+        "weak_intent": 13,
+        "irrelevant": 4
       }
     },
     {
@@ -125,6 +125,680 @@
       }
     },
     {
+      "source": "Hacker News",
+      "term": "shipping label looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "shipping label manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "shipping label too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "returns management looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "returns management manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "returns management too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "clinic scheduling looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "clinic scheduling manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "clinic scheduling too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "patient intake looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "patient intake manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "patient intake too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "job costing looking for",
+      "ok": true,
+      "scanned": 2,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 2
+      }
+    },
+    {
+      "source": "Hacker News",
+      "term": "job costing manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "job costing too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "change orders looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "change orders manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "change orders too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "attendance tracking looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "attendance tracking manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "attendance tracking too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "course scheduling looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "course scheduling manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "course scheduling too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "lease renewal looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "lease renewal manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "lease renewal too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "maintenance requests looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "maintenance requests manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "maintenance requests too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "menu costing looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "menu costing manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "menu costing too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "supplier orders looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "supplier orders manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "supplier orders too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "client onboarding looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "client onboarding manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "client onboarding too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "proposal approval looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "proposal approval manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "proposal approval too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "quality inspection looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "quality inspection manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "quality inspection too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "inventory reconciliation looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "inventory reconciliation manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "inventory reconciliation too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "caption editing looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "caption editing manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "caption editing too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "accessible forms looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "accessible forms manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "accessible forms too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "barcode scanning looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "barcode scanning manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "barcode scanning too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "stock count looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "stock count manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "stock count too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "service dispatch looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "service dispatch manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "service dispatch too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "work orders looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "work orders manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "work orders too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "document retention looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "document retention manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "document retention too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "audit trail looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "audit trail manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "audit trail too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "royalty tracking looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "royalty tracking manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "royalty tracking too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "content approval looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "content approval manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "content approval too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "donor reporting looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "donor reporting manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "donor reporting too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "volunteer scheduling looking for",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "volunteer scheduling manual",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "Hacker News",
+      "term": "volunteer scheduling too expensive",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
       "source": "GitHub",
       "term": "job costing",
       "ok": true,
@@ -163,6 +837,52 @@
       "scanned": 0,
       "eligible": 0,
       "rejected": {}
+    },
+    {
+      "source": "GitHub",
+      "term": "lease renewal",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "irrelevant": 9,
+        "weak_intent": 9,
+        "technical_or_promo": 2
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "maintenance requests",
+      "ok": true,
+      "scanned": 9,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 6,
+        "irrelevant": 2,
+        "technical_or_promo": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "menu costing",
+      "ok": true,
+      "scanned": 1,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "supplier orders",
+      "ok": true,
+      "scanned": 14,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 7,
+        "irrelevant": 5,
+        "technical_or_promo": 2
+      }
     }
   ]
 }
