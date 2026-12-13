@@ -129,8 +129,8 @@ def select(candidates,day,history,legacy=()):
     recent=[]
     for x in history:
         date=parse_day(x.get("published"))
-        if date and 0<=(day-date).days<90:recent.append(x)
-    old=[x for x in legacy if (parse_day(x.get("published")) and 0<=(day-parse_day(x.get("published"))).days<90)]
+        if date and 0<=(day-date).days<365:recent.append(x)
+    old=[x for x in legacy if (parse_day(x.get("published")) and 0<=(day-parse_day(x.get("published"))).days<365)]
     # Same-day reruns must not resurrect an invalid older candidate.
     selected=[x["candidate"] for x in recent if x.get("published")==str(day) and isinstance(x.get("candidate"),dict) and qualify(x["candidate"],day)=="eligible"]
     recent=[x for x in recent if x.get("published")!=str(day) or any(x.get("url")==y["url"] for y in selected)]
