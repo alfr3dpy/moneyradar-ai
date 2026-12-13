@@ -1,15 +1,15 @@
 {
   "schema": "moneyradar-demand-v1",
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T23:42:23.435720+03:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T22:34:02.943210+03:00",
   "candidates": [],
-  "scanned": 120,
+  "scanned": 131,
   "eligible": 0,
   "duplicates": 0,
   "limited": 0,
   "rejected": {
-    "weak_intent": 98,
-    "irrelevant": 19,
+    "weak_intent": 108,
+    "irrelevant": 20,
     "technical_or_promo": 3
   },
   "history_count": 2,
@@ -18,20 +18,20 @@
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 9,
+      "scanned": 11,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 9
+        "weak_intent": 11
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 9,
+      "scanned": 13,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 9
+        "weak_intent": 13
       }
     },
     {
@@ -49,8 +49,8 @@
       "scanned": 30,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 1,
         "weak_intent": 28,
+        "irrelevant": 1,
         "technical_or_promo": 1
       }
     },
@@ -71,29 +71,29 @@
       "scanned": 1,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 1
+        "irrelevant": 1
       }
     },
     {
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 22,
+      "scanned": 21,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 5,
-        "weak_intent": 17
+        "irrelevant": 6,
+        "weak_intent": 15
       }
     },
     {
       "source": "Hacker News",
       "term": "how do you track",
       "ok": true,
-      "scanned": 6,
+      "scanned": 8,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 2,
-        "weak_intent": 4
+        "weak_intent": 6,
+        "irrelevant": 2
       }
     },
     {
@@ -120,10 +120,10 @@
       "source": "Hacker News",
       "term": "looking for a service",
       "ok": true,
-      "scanned": 7,
+      "scanned": 8,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 7
+        "weak_intent": 8
       }
     },
     {
@@ -138,40 +138,46 @@
     },
     {
       "source": "GitHub",
-      "term": "royalty tracking",
+      "term": "shipping label",
       "ok": true,
-      "scanned": 0,
-      "eligible": 0,
-      "rejected": {}
-    },
-    {
-      "source": "GitHub",
-      "term": "content approval",
-      "ok": true,
-      "scanned": 20,
+      "scanned": 8,
       "eligible": 0,
       "rejected": {
         "technical_or_promo": 2,
-        "weak_intent": 7,
-        "irrelevant": 11
+        "irrelevant": 2,
+        "weak_intent": 4
       }
     },
     {
       "source": "GitHub",
-      "term": "donor reporting",
+      "term": "returns management",
       "ok": true,
-      "scanned": 0,
+      "scanned": 7,
       "eligible": 0,
-      "rejected": {}
+      "rejected": {
+        "weak_intent": 5,
+        "irrelevant": 2
+      }
     },
     {
       "source": "GitHub",
-      "term": "volunteer scheduling",
+      "term": "clinic scheduling",
       "ok": true,
       "scanned": 1,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 1
+        "irrelevant": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "patient intake",
+      "ok": true,
+      "scanned": 8,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 3,
+        "irrelevant": 5
       }
     }
   ],
