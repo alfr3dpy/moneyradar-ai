@@ -1,16 +1,16 @@
 {
   "schema": "moneyradar-demand-v1",
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T22:53:40.434043+03:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T01:15:11.650730+03:00",
   "candidates": [],
-  "scanned": 131,
+  "scanned": 150,
   "eligible": 0,
   "duplicates": 0,
   "limited": 0,
   "rejected": {
-    "weak_intent": 108,
-    "irrelevant": 20,
-    "technical_or_promo": 3
+    "weak_intent": 127,
+    "irrelevant": 21,
+    "technical_or_promo": 2
   },
   "history_count": 2,
   "status": [
@@ -58,10 +58,10 @@
       "source": "Hacker News",
       "term": "too expensive",
       "ok": true,
-      "scanned": 5,
+      "scanned": 6,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 5
+        "weak_intent": 6
       }
     },
     {
@@ -138,47 +138,43 @@
     },
     {
       "source": "GitHub",
-      "term": "shipping label",
+      "term": "job costing",
       "ok": true,
-      "scanned": 8,
+      "scanned": 2,
       "eligible": 0,
       "rejected": {
-        "technical_or_promo": 2,
-        "irrelevant": 2,
-        "weak_intent": 4
+        "weak_intent": 2
       }
     },
     {
       "source": "GitHub",
-      "term": "returns management",
+      "term": "change orders",
       "ok": true,
-      "scanned": 7,
+      "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 5,
-        "irrelevant": 2
+        "irrelevant": 11,
+        "weak_intent": 9
       }
     },
     {
       "source": "GitHub",
-      "term": "clinic scheduling",
+      "term": "attendance tracking",
       "ok": true,
-      "scanned": 1,
+      "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 1
+        "weak_intent": 19,
+        "technical_or_promo": 1
       }
     },
     {
       "source": "GitHub",
-      "term": "patient intake",
+      "term": "course scheduling",
       "ok": true,
-      "scanned": 8,
+      "scanned": 0,
       "eligible": 0,
-      "rejected": {
-        "weak_intent": 3,
-        "irrelevant": 5
-      }
+      "rejected": {}
     }
   ],
   "note": "Gerçek kaynak ifadeleri, ticari talep veya doğrulanmış ödeme değildir. Başlıklar kaynak dilindedir. Yeni kanıt yoksa liste boş kalır."
