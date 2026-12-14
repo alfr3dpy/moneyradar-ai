@@ -1,8 +1,8 @@
 {
   "schema": "moneyradar-analyst-v1",
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T13:29:43.439268+00:00",
-  "source_count": 191,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T23:20:10.980463+00:00",
+  "source_count": 202,
   "topics": [
     {
       "id": "customer feedback",
@@ -11,9 +11,9 @@
       "product": "Geri bildirimleri tek panelde sınıflandırma",
       "price_test": "$9–29 / ay",
       "next_step": "3 ekipten mevcut takip yöntemini öğren; örnek rapor hazırla.",
-      "score": 53,
+      "score": 41,
       "stage": "Görüşme adayı",
-      "evidence_count": 4,
+      "evidence_count": 3,
       "source_types": 1,
       "evidence": [
         {
@@ -45,65 +45,55 @@
           "comments": 0,
           "signals": 0,
           "classification": "problem"
-        },
-        {
-          "title": "As a customer, I would like to provide my feedback on items that I have purchased",
-          "url": "https://github.com/Arkuz-NM/parts-unlimited-pickup/issues/69",
-          "date": "2026-12-07",
-          "kind": "GitHub",
-          "desc": "As a customer, I would like to provide my feedback on items that I have purchased Учебный шаблон Parts Unlimited · PBI · Approved",
-          "comments": 0,
-          "signals": 0,
-          "classification": "problem"
         }
       ],
       "repos": [
         {
-          "title": "Lilica310/ai-customer-insight-copilot",
-          "url": "https://github.com/Lilica310/ai-customer-insight-copilot",
-          "date": "2026-12-08",
+          "title": "Pranay-Kumar-02/elucis-ai",
+          "url": "https://github.com/Pranay-Kumar-02/elucis-ai",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "An LLM-powered customer feedback analysis prototype integrating RAG, structured outputs, AI agents and workflow automation. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "desc": "ELUCIS — Evidence-Led Unified Customer Intelligence System. Building an AI-powered product intelligence platform that transforms customer feedback, support tickets and product analytics into traceable insights, RICE/ICE prioritization, evidence-backed PRDs, user stories and strategic roadmaps. Python · FastAPI · React · PostgreSQL · pgvector. | Lisans: MIT | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 1,
+          "classification": "solution"
+        },
+        {
+          "title": "madashti23/rewuu-joomla-plugin",
+          "url": "https://github.com/madashti23/rewuu-joomla-plugin",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "Joomla 5 content plugin for Rewuu Feedback Forms (AI customer feedback software) | Lisans: GPL-2.0 | Son kod gönderimi: 2026-12-14",
           "comments": 0,
           "signals": 0,
           "classification": "solution"
         },
         {
-          "title": "Jeta08/ai-feedback-analyzer",
-          "url": "https://github.com/Jeta08/ai-feedback-analyzer",
-          "date": "2026-12-08",
+          "title": "faiqagasiyev09-beep/RestoFeedback",
+          "url": "https://github.com/faiqagasiyev09-beep/RestoFeedback",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "NSSA-102 Final Project – Cloud Hosted AI Customer Feedback Analyzer | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "desc": "Restaurant customer feedback and complaint management system | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
           "comments": 0,
           "signals": 0,
           "classification": "solution"
         },
         {
-          "title": "sumuongit/angular-customer-feedback-app",
-          "url": "https://github.com/sumuongit/angular-customer-feedback-app",
-          "date": "2026-12-08",
+          "title": "marvin1604/voce-ai",
+          "url": "https://github.com/marvin1604/voce-ai",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "An Angular-based customer feedback application with REST API integration, enabling customers to rate food and delivery services, submit comments, and manage feedback through unique links. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "desc": "AI-powered customer feedback intelligence platform for hospitality businesses. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
           "comments": 0,
           "signals": 0,
           "classification": "solution"
         },
         {
-          "title": "abhilash-saram16/AI-Powered-Customer-Feedback-Product-Intelligence",
-          "url": "https://github.com/abhilash-saram16/AI-Powered-Customer-Feedback-Product-Intelligence",
-          "date": "2026-12-08",
+          "title": "sedra-fares/ReviewLens",
+          "url": "https://github.com/sedra-fares/ReviewLens",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "cleoothman/uas-2802446503-fashion-rental",
-          "url": "https://github.com/cleoothman/uas-2802446503-fashion-rental",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Enterprise Analytics project using Rent the Runway customer feedback to prioritize catalog reviews. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "desc": "An AI-Powered Customer Feedback Intelligence Platform | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
           "comments": 0,
           "signals": 0,
           "classification": "solution"
@@ -111,181 +101,9 @@
       ],
       "payment_verified": false,
       "payment_language_count": 0,
-      "promotions_excluded": 1,
-      "matched": 20,
-      "rejected": 11
-    },
-    {
-      "id": "workflow automation",
-      "title": "İş akışı otomasyonu",
-      "buyer": "Küçük işletmeler, operasyon ekipleri",
-      "product": "Form → tablo → e-posta otomasyonu",
-      "price_test": "$99–299 / pilot",
-      "next_step": "3 işletmeye bir manuel sürecin süresini sor; tek akışı demo et.",
-      "score": 29,
-      "stage": "Görüşme adayı",
-      "evidence_count": 2,
-      "source_types": 1,
-      "evidence": [
-        {
-          "title": "[cycle-007] C-007-38: The Automations 'Workflow run completed' trigger only matches GitHub Actions runs started by a push event, so it can't chain off this repo's issues/schedule/workflow_run workflows.",
-          "url": "https://github.com/HeadHonchoXL/grok-research-program/issues/154",
-          "date": "2026-12-06",
-          "kind": "GitHub",
-          "desc": "# C-007-38: The Automations 'Workflow run completed' trigger only matches GitHub Actions runs started by a push event, so it can't chain off this repo's issues/schedule/workflow_run workflows. - From findings: F-007-R1-34 - Sources: https://docs.grok.com/build/agents-window/cloud-agent/automations - Test kind: doc-check - Testable here: yes - Pass means: sentence found ```bash test # runs from the repo root; exit 0 =",
-          "comments": 6,
-          "signals": 0,
-          "classification": "problem"
-        },
-        {
-          "title": "Workflow automation - unable to add tasks automatically when a Lead record is created",
-          "url": "https://github.com/frappe/crm/issues/3929",
-          "date": "2026-12-07",
-          "kind": "GitHub",
-          "desc": "**Describe the bug** I am trying to automate the creation of tasks when a CRM lead record is created in Frappe CRM in the workflow automation **To Reproduce** Steps to reproduce the behavior: 1. Create a new workflow automation 2. Add a new Trigger: (DocType = CRM Lead; Event: Record is created) 3. Add a new Action : (Step type = Action, Action: Create Document; Document Type: CRM Task) 4. When i click on the \"Insert",
-          "comments": 0,
-          "signals": 0,
-          "classification": "problem"
-        }
-      ],
-      "repos": [
-        {
-          "title": "n8n-io/n8n",
-          "url": "https://github.com/n8n-io/n8n",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 213472,
-          "classification": "solution"
-        },
-        {
-          "title": "kzazzco2009-hub/replora",
-          "url": "https://github.com/kzazzco2009-hub/replora",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "AI-assisted file workflow automation SaaS platform | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "errer441122/errer441122",
-          "url": "https://github.com/errer441122/errer441122",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "B2B Marketing & Event Operations, CRM Governance, AI Workflow Automation (n8n), and AI Search Visibility (GEO/AEO). | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "LuyenLe/personal-ai-skills",
-          "url": "https://github.com/LuyenLe/personal-ai-skills",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Personal AI Skills – A private, version-controlled collection of reusable AI skills for quantitative research, software quality, workflow automation, financial analysis, business growth, and personal development. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "laddu222222/LWflow.-",
-          "url": "https://github.com/laddu222222/LWflow.-",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Workflow automation | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        }
-      ],
-      "payment_verified": false,
-      "payment_language_count": 0,
-      "promotions_excluded": 1,
-      "matched": 22,
-      "rejected": 15
-    },
-    {
-      "id": "PDF invoice",
-      "title": "PDF belge dönüştürme",
-      "buyer": "Muhasebe ve küçük işletmeler",
-      "product": "PDF faturadan düzenlenebilir CSV / Excel",
-      "price_test": "$10–40 / iş",
-      "next_step": "3 anonim veya sentetik belgeyle alan doğruluğunu ölç; ücretli pilot teklif et.",
-      "score": 17,
-      "stage": "Zayıf sinyal",
-      "evidence_count": 1,
-      "source_types": 1,
-      "evidence": [
-        {
-          "title": "[M4] Invoice: model, penomoran, PDF, tandai lunas manual",
-          "url": "https://github.com/Fiastaraa/lms-master/issues/23",
-          "date": "2026-12-07",
-          "kind": "GitHub",
-          "desc": "Penagihan jalur utama MVP: invoice + tandai lunas manual. Midtrans (#26, #25) adalah jalur tambahan yang diuji sandbox. Lihat PRD bagian 8. **Kerjakan duluan sebelum Midtrans.** Tenant **FreePass tidak dibuatkan invoice** dan tidak diperpanjang lewat pembayaran. **Estimasi:** 1 hari **Milestone:** Minggu 4 ### Subtugas - [ ] Migrasi + model `invoices` & `payments` - [ ] Penomoran `INV-YYYY-NNNN` unik (aman terhadap r",
-          "comments": 0,
-          "signals": 0,
-          "classification": "problem"
-        }
-      ],
-      "repos": [
-        {
-          "title": "wpwing-dev/wpwing-pdf-invoice-packing-slip-for-woocommerce",
-          "url": "https://github.com/wpwing-dev/wpwing-pdf-invoice-packing-slip-for-woocommerce",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "PDF Invoice and Packing Slip for WooCommerce | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 3,
-          "classification": "solution"
-        },
-        {
-          "title": "woojinlim530/solo-founder-toolkit",
-          "url": "https://github.com/woojinlim530/solo-founder-toolkit",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Free offline HTML tools for indie founders & freelancers: 30s PDF Invoice Builder, Shopify/Amazon ROAS Calculator & AI Prompt Library (zero signups). | Lisans: MIT | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "david0154/nexuzy-booking",
-          "url": "https://github.com/david0154/nexuzy-booking",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Open-source hotel booking platform with live room availability, online and advance payments, Razorpay integration, booking management, customer portal, PDF invoices, and direct Nexuzy PMS integration. Built with PHP and MySQL. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "amanjha38/CineManage",
-          "url": "https://github.com/amanjha38/CineManage",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "A Java-based desktop CRM for content creators featuring client management, shoot scheduling, project tracking, revenue analytics and PDF invoice generation using Java Swing, JDBC and MySQL. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "MinhazulKabir/SimpleECommerce",
-          "url": "https://github.com/MinhazulKabir/SimpleECommerce",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "AuroraStore: Production-ready Django e-commerce storefront & custom admin panel with live AJAX cart, coupons, courier zone billing, PDF invoices, verified-buyer reviews, and 7-day auto-purging error logs. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        }
-      ],
-      "payment_verified": false,
-      "payment_language_count": 0,
-      "promotions_excluded": 2,
-      "matched": 16,
-      "rejected": 12
+      "promotions_excluded": 0,
+      "matched": 23,
+      "rejected": 14
     },
     {
       "id": "open source alternative",
@@ -294,6 +112,97 @@
       "product": "Tek araç için kurulum ve geçiş hizmeti",
       "price_test": "$49–199 / kurulum",
       "next_step": "Bir ücretli aracın kullanıcılarına geçiş engellerini sor; lisansı kontrol et.",
+      "score": 29,
+      "stage": "Görüşme adayı",
+      "evidence_count": 2,
+      "source_types": 1,
+      "evidence": [
+        {
+          "title": "[Feature Request] 3DCraft – AI-powered open-source alternative to Autodesk 3ds Max",
+          "url": "https://github.com/storytold/craft-anything/issues/2928",
+          "date": "2026-12-12",
+          "kind": "GitHub",
+          "desc": "What you'd like to do: I would love to see an AI-powered, open-source alternative to Autodesk 3ds Max, potentially called 3DCraft, as part of the ArtCraft ecosystem. Suggested features: Professional 3D modeling and sculpting. AI-assisted creation and modification of 3D objects using natural language. Polygon, mesh and spline modeling. Non-destructive modifier stack. AI-assisted generation of fully editable 3D scenes.",
+          "comments": 0,
+          "signals": 0,
+          "classification": "problem"
+        },
+        {
+          "title": "[App Request] Open-source alternative to Ansys Fluent (CFD)",
+          "url": "https://github.com/storytold/artcraft/issues/3080",
+          "date": "2026-12-09",
+          "kind": "GitHub",
+          "desc": "Hi team, Could the suite get an open-source alternative to Ansys Fluent, for computational fluid dynamics (CFD)? **Why** - Fluent is quote-priced, out of reach for students, hobbyists and small engineering firms, and the free student version caps the mesh size. - Open-source solvers are strong but run from config files and a terminal. The missing piece is the graphical workflow Fluent users expect. - Related requests",
+          "comments": 0,
+          "signals": 0,
+          "classification": "problem"
+        }
+      ],
+      "repos": [
+        {
+          "title": "different-ai/openwork",
+          "url": "https://github.com/different-ai/openwork",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "The open-source alternative to Claude Cowork (powered by opencode) | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 24777,
+          "classification": "solution"
+        },
+        {
+          "title": "OpenAltFinder/openaltfinder",
+          "url": "https://github.com/OpenAltFinder/openaltfinder",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "Find the Best Open Source Alternatives to Popular Software | Lisans: MIT | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 11,
+          "classification": "solution"
+        },
+        {
+          "title": "onmyway133/awesome-open-source-alternatives",
+          "url": "https://github.com/onmyway133/awesome-open-source-alternatives",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "A curated list of open source alternatives to popular SaaS | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 9,
+          "classification": "solution"
+        },
+        {
+          "title": "Pnwcomputers/esp32-s3-encrypted-vault",
+          "url": "https://github.com/Pnwcomputers/esp32-s3-encrypted-vault",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "DIY inexpensive encrypted USB drive project; using a $30 USB-A Waveshare ESP32-S3-LCD-1.47 + any microSD card. AES-256-GCM on the card, unlocked from your phone over the device's own Wi-Fi, then it mounts as a normal USB drive. An open-source alternative to $150+ encrypted flash drives. | Lisans: MIT | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 7,
+          "classification": "solution"
+        },
+        {
+          "title": "checkfu/kira",
+          "url": "https://github.com/checkfu/kira",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "Open source alternative to Linear that runs in your Cloudflare account. | Lisans: MIT | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 3,
+          "classification": "solution"
+        }
+      ],
+      "payment_verified": false,
+      "payment_language_count": 0,
+      "promotions_excluded": 3,
+      "matched": 17,
+      "rejected": 12
+    },
+    {
+      "id": "PDF invoice",
+      "title": "PDF belge dönüştürme",
+      "buyer": "Muhasebe ve küçük işletmeler",
+      "product": "PDF faturadan düzenlenebilir CSV / Excel",
+      "price_test": "$10–40 / iş",
+      "next_step": "3 anonim veya sentetik belgeyle alan doğruluğunu ölç; ücretli pilot teklif et.",
       "score": 0,
       "stage": "Kanıt yok",
       "evidence_count": 0,
@@ -301,61 +210,61 @@
       "evidence": [],
       "repos": [
         {
-          "title": "Beingpax/VoiceInk",
-          "url": "https://github.com/Beingpax/VoiceInk",
-          "date": "2026-12-08",
+          "title": "Foufou-exe/homebox-clipper",
+          "url": "https://github.com/Foufou-exe/homebox-clipper",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 7304,
-          "classification": "solution"
-        },
-        {
-          "title": "stablebox/StableBar",
-          "url": "https://github.com/stablebox/StableBar",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or KiwiDesk workspaces. A free, open-source alternative to SketchyBar. | Lisans: MIT | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 383,
-          "classification": "solution"
-        },
-        {
-          "title": "yannicschuller/flowplan",
-          "url": "https://github.com/yannicschuller/flowplan",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Open-source alternative to Notion and AppFlowy – documents, databases, whiteboards and a daily journal. | Lisans: AGPL-3.0 | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 291,
-          "classification": "solution"
-        },
-        {
-          "title": "RobbyAJM/api-lab",
-          "url": "https://github.com/RobbyAJM/api-lab",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Lightweight open-source alternative to Postman, Insomnia, Bruno and Hoppscotch for HTTP, gRPC and FIX. Native Rust/Tauri desktop API client (~8 MB) with gRPC reflection, OpenAPI sync, pm.* scripting, API workflows and self-hosted real-time collaboration. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-08",
+          "desc": "An import tool for online shops: from the order page, it identifies the product, price, date, order number, seller and PDF invoice, then creates the item in your HomeBox instance. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-14",
           "comments": 0,
           "signals": 4,
           "classification": "solution"
         },
         {
-          "title": "checkfu/checkfu",
-          "url": "https://github.com/checkfu/checkfu",
-          "date": "2026-12-08",
+          "title": "GayathriRamu/AI-invoice-extractor",
+          "url": "https://github.com/GayathriRamu/AI-invoice-extractor",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "Open-source alternative to Claude Managed Agents and OpenAI Agents API. Works with any harness and runs in your Cloudflare account. | Lisans: Apache-2.0 | Son kod gönderimi: 2026-12-08",
+          "desc": "AI invoice processing workflow built with n8n and Gemini. Extracts fields from text or PDF invoices, validates them, detects duplicates, routes to Google Sheets, alerts Slack, and reports failures via an error workflow. | Lisans: MIT | Son kod gönderimi: 2026-12-14",
           "comments": 0,
-          "signals": 2,
+          "signals": 1,
+          "classification": "solution"
+        },
+        {
+          "title": "Performant-Web/performant-pdf-invoices",
+          "url": "https://github.com/Performant-Web/performant-pdf-invoices",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "PDF invoices and packing slips for WooCommerce: professional, machine-readable, generated on order, stored or on demand. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "mc0de/laravel-invoices",
+          "url": "https://github.com/mc0de/laravel-invoices",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "Laravel package to generate PDF invoices from various customizable parameters | Lisans: GPL-3.0 | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "NourhanFouad/pdf-invoices",
+          "url": "https://github.com/NourhanFouad/pdf-invoices",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "Invoice app that generates real PDF invoices with line items, VAT and automatic numbering | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 0,
           "classification": "solution"
         }
       ],
       "payment_verified": false,
       "payment_language_count": 0,
-      "promotions_excluded": 6,
-      "matched": 13,
-      "rejected": 13
+      "promotions_excluded": 1,
+      "matched": 28,
+      "rejected": 20
     },
     {
       "id": "price monitoring",
@@ -373,39 +282,19 @@
         {
           "title": "ChardXBT/CS2-Marketplace-Trading-System",
           "url": "https://github.com/ChardXBT/CS2-Marketplace-Trading-System",
-          "date": "2026-12-08",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "Python-based trading system for CS2 marketplaces, with automated buy orders, inventory management, price monitoring, and failure recovery. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "desc": "Python-based trading system for CS2 marketplaces, with automated buy orders, inventory management, price monitoring, and failure recovery. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
           "comments": 0,
-          "signals": 13,
+          "signals": 16,
           "classification": "solution"
         },
         {
-          "title": "jan-maradin/caralliance-case-study",
-          "url": "https://github.com/jan-maradin/caralliance-case-study",
-          "date": "2026-12-08",
+          "title": "a96009467/btc-price-alert",
+          "url": "https://github.com/a96009467/btc-price-alert",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "AI email operations and market price monitoring for a car rental company (case study) | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "Reiclid/OnniMart",
-          "url": "https://github.com/Reiclid/OnniMart",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "Price monitoring platform for 14 grocery chains: Rust scraper, NestJS, Prisma, PostgreSQL, Redis, Next.js | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "hongtaog9-rgb/priceai-monitor",
-          "url": "https://github.com/hongtaog9-rgb/priceai-monitor",
-          "date": "2026-12-08",
-          "kind": "GitHub Deposu",
-          "desc": "PriceAI Price Monitor | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "desc": "BTC price monitor with Bark push notification via GitHub Actions | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
           "comments": 0,
           "signals": 0,
           "classification": "solution"
@@ -413,9 +302,29 @@
         {
           "title": "joao-victor-e-b/s25-prices",
           "url": "https://github.com/joao-victor-e-b/s25-prices",
-          "date": "2026-12-08",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "S25 Ultra refurb price monitor (BR) | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "desc": "S25 Ultra refurb price monitor (BR) | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "neuroiisergeeva-alt/price-monitoring-krasnodar",
+          "url": "https://github.com/neuroiisergeeva-alt/price-monitoring-krasnodar",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "hongtaog9-rgb/priceai-monitor",
+          "url": "https://github.com/hongtaog9-rgb/priceai-monitor",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "PriceAI Price Monitor | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
           "comments": 0,
           "signals": 0,
           "classification": "solution"
@@ -424,8 +333,8 @@
       "payment_verified": false,
       "payment_language_count": 0,
       "promotions_excluded": 0,
-      "matched": 2,
-      "rejected": 1
+      "matched": 6,
+      "rejected": 4
     },
     {
       "id": "spreadsheet automation",
@@ -441,21 +350,41 @@
       "evidence": [],
       "repos": [
         {
-          "title": "PSFIN/portfolio",
-          "url": "https://github.com/PSFIN/portfolio",
-          "date": "2026-12-08",
+          "title": "Wewake257/Self-Healing-Spreadsheet-Automation-Engine",
+          "url": "https://github.com/Wewake257/Self-Healing-Spreadsheet-Automation-Engine",
+          "date": "2026-12-14",
           "kind": "GitHub Deposu",
-          "desc": "Shinod V.S. - bookkeeping, financial models and spreadsheet automation samples | Lisans: Belirsiz | Son kod gönderimi: 2026-12-08",
+          "desc": "Spreadsheet-Sentinel: Self-Healing Data Hygiene & RapidFuzz Multi-Table Reconciliation Engine (Python, Streamlit, OpenPyXL) | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
           "comments": 0,
           "signals": 0,
           "classification": "solution"
         },
         {
-          "title": "sanjaysivaramakrishnan/DataPilot-",
-          "url": "https://github.com/sanjaysivaramakrishnan/DataPilot-",
-          "date": "2026-12-08",
+          "title": "MOTIVS-PRODUCTS/motivs-claude-plugin",
+          "url": "https://github.com/MOTIVS-PRODUCTS/motivs-claude-plugin",
+          "date": "2026-12-13",
           "kind": "GitHub Deposu",
-          "desc": "Natural Language Spreadsheet Automation Agent | Lisans: Apache-2.0 | Son kod gönderimi: 2026-12-08",
+          "desc": "Motivs plugin for Claude: build and validate spreadsheet automations without sending source rows or cell values to the AI tool. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-13",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "shruti-4002/Sheet_Pilot_Website_for-Excel_Automation",
+          "url": "https://github.com/shruti-4002/Sheet_Pilot_Website_for-Excel_Automation",
+          "date": "2026-12-13",
+          "kind": "GitHub Deposu",
+          "desc": "AI-powered spreadsheet automation and audit engine built with FastAPI, React, Gemini API, Celery, and Pandas — featuring natural-language formula generation, automated data validation, and anomaly detection. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-13",
+          "comments": 0,
+          "signals": 0,
+          "classification": "solution"
+        },
+        {
+          "title": "Surwasekiran1/excel-automation-toolkit",
+          "url": "https://github.com/Surwasekiran1/excel-automation-toolkit",
+          "date": "2026-12-13",
+          "kind": "GitHub Deposu",
+          "desc": "Python toolkit for spreadsheet automation, data cleaning and reporting. | Lisans: MIT | Son kod gönderimi: 2026-12-13",
           "comments": 0,
           "signals": 0,
           "classification": "solution"
@@ -463,29 +392,9 @@
         {
           "title": "neuraaak/Flash-Excel",
           "url": "https://github.com/neuraaak/Flash-Excel",
-          "date": "2026-12-07",
+          "date": "2026-12-12",
           "kind": "GitHub Deposu",
-          "desc": "A fast and intuitive Python tool for high-performance Excel file manipulation and spreadsheet automation. | Lisans: MIT | Son kod gönderimi: 2026-12-07",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "azuma-works/spreadsheet-automation-api",
-          "url": "https://github.com/azuma-works/spreadsheet-automation-api",
-          "date": "2026-12-06",
-          "kind": "GitHub Deposu",
-          "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-06",
-          "comments": 0,
-          "signals": 0,
-          "classification": "solution"
-        },
-        {
-          "title": "TamMoussa/catalogflow",
-          "url": "https://github.com/TamMoussa/catalogflow",
-          "date": "2026-12-06",
-          "kind": "GitHub Deposu",
-          "desc": "Open-source product catalog intelligence platform for spreadsheet automation, barcode research, data validation, and multilingual AI enrichment. | Lisans: MIT | Son kod gönderimi: 2026-12-06",
+          "desc": "A fast and intuitive Python tool for high-performance Excel file manipulation and spreadsheet automation. | Lisans: MIT | Son kod gönderimi: 2026-12-12",
           "comments": 0,
           "signals": 0,
           "classification": "solution"
@@ -494,8 +403,78 @@
       "payment_verified": false,
       "payment_language_count": 0,
       "promotions_excluded": 0,
-      "matched": 3,
+      "matched": 5,
       "rejected": 0
+    },
+    {
+      "id": "workflow automation",
+      "title": "İş akışı otomasyonu",
+      "buyer": "Küçük işletmeler, operasyon ekipleri",
+      "product": "Form → tablo → e-posta otomasyonu",
+      "price_test": "$99–299 / pilot",
+      "next_step": "3 işletmeye bir manuel sürecin süresini sor; tek akışı demo et.",
+      "score": 0,
+      "stage": "Kanıt yok",
+      "evidence_count": 0,
+      "source_types": 0,
+      "evidence": [],
+      "repos": [
+        {
+          "title": "bytechefhq/bytechef",
+          "url": "https://github.com/bytechefhq/bytechef",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 1068,
+          "classification": "solution"
+        },
+        {
+          "title": "rush86999/atom",
+          "url": "https://github.com/rush86999/atom",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "Self-hosted AI employees and workflow automation for business operations. Teach agents your rules, review their sources, and approve actions. | Lisans: AGPL-3.0 | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 914,
+          "classification": "solution"
+        },
+        {
+          "title": "henrydaum/second-brain",
+          "url": "https://github.com/henrydaum/second-brain",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "Second Brain is an agentic framework that acts as an operating system, using local file intelligence, workflow automation, and LLMs to complete tasks and communicate over multiple modalities and messaging platforms. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 695,
+          "classification": "solution"
+        },
+        {
+          "title": "jung372/BRE-Workflow-Automation2",
+          "url": "https://github.com/jung372/BRE-Workflow-Automation2",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 1,
+          "classification": "solution"
+        },
+        {
+          "title": "gilkeygabriel-wq/devflow-ai",
+          "url": "https://github.com/gilkeygabriel-wq/devflow-ai",
+          "date": "2026-12-14",
+          "kind": "GitHub Deposu",
+          "desc": "Early-stage Python development toolkit for exploring developer workflow automation and productivity. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
+          "comments": 0,
+          "signals": 1,
+          "classification": "solution"
+        }
+      ],
+      "payment_verified": false,
+      "payment_language_count": 0,
+      "promotions_excluded": 0,
+      "matched": 23,
+      "rejected": 17
     }
   ],
   "note": "Ürün duyuruları ve kod değişikliği başlıkları talep sayılmaz. Puan, yalnızca yakın tarihli açık problem ifadesi ve kaynak çeşitliliğini ölçen kurallı bir ön elemedir. 25 puan müşteri doğrulamasına ayrılmıştır; otomatik verilmez. Fiyatlar deney hipotezidir; gelir garantisi değildir."

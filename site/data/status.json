@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T13:29:43.439268+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T23:20:10.980463+00:00",
   "status": [
     {
       "source": "GitHub Issues",
@@ -20,7 +20,7 @@
       "source": "Hacker News",
       "topic": "workflow automation",
       "ok": true,
-      "count": 4,
+      "count": 6,
       "partial": false
     },
     {
@@ -34,7 +34,7 @@
       "source": "GitHub Issues",
       "topic": "price monitoring",
       "ok": true,
-      "count": 1,
+      "count": 4,
       "partial": false
     },
     {
@@ -48,7 +48,7 @@
       "source": "Hacker News",
       "topic": "price monitoring",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "partial": false
     },
     {
@@ -76,7 +76,7 @@
       "source": "Hacker News",
       "topic": "PDF invoice",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "partial": false
     },
     {
@@ -104,7 +104,7 @@
       "source": "Hacker News",
       "topic": "customer feedback",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "partial": false
     },
     {
@@ -118,7 +118,7 @@
       "source": "GitHub Issues",
       "topic": "open source alternative",
       "ok": true,
-      "count": 5,
+      "count": 9,
       "partial": false
     },
     {
@@ -139,7 +139,7 @@
       "source": "Ask HN",
       "topic": "open source alternative",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "partial": false
     },
     {
@@ -160,7 +160,7 @@
       "source": "Hacker News",
       "topic": "spreadsheet automation",
       "ok": true,
-      "count": 2,
+      "count": 0,
       "partial": false
     },
     {
