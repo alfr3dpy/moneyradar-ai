@@ -44,5 +44,28 @@
       "competition_search": "https://www.google.com/search?q=applications%20approach%20features%20powered%20testing%20software%20pricing",
       "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
     }
+  },
+  {
+    "published": "2026-12-15",
+    "url": "https://news.ycombinator.com/item?id=50884554",
+    "title": "Ask HN: How do you choose what to work on",
+    "candidate": {
+      "id": "hn-50884554",
+      "url": "https://news.ycombinator.com/item?id=50884554",
+      "title": "Ask HN: How do you choose what to work on",
+      "desc": "Hi HN, how do you folks choose what area to work on. Like many if you here, I work in tech (software engineer). The majority of tech work is as an enabler in some other domain, i.e. you work in tech for banking, healthcare, video games etc. How do you go about choosing the domain in which you apply your skills to? I ask this as someone working in payments, but is currently looking for more interesting areas to work in.",
+      "date": "2026-12-14",
+      "project": "",
+      "comments": 1,
+      "kind": "Hacker News",
+      "term": "looking for software",
+      "sector": "Serbest keşif",
+      "payment_language": false,
+      "payment_verified": false,
+      "type": "Çözüm arayışı",
+      "repo_search": "https://github.com/search?type=repositories&q=choose%20work",
+      "competition_search": "https://www.google.com/search?q=choose%20work%20software%20pricing",
+      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
+    }
   }
 ]
