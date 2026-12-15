@@ -1,25 +1,25 @@
 {
   "date": "2026-12-15",
-  "checked_at": "2026-12-15T01:28:36.799747+03:00",
+  "checked_at": "2026-12-15T11:59:47.136784+03:00",
   "status": [
     {
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 12,
+      "scanned": 13,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 11
+        "weak_intent": 12
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 16,
+      "scanned": 17,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 15,
+        "weak_intent": 16,
         "irrelevant": 1
       }
     },
@@ -38,19 +38,18 @@
       "scanned": 30,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 28,
-        "technical_or_promo": 1,
-        "irrelevant": 1
+        "weak_intent": 29,
+        "technical_or_promo": 1
       }
     },
     {
       "source": "Hacker News",
       "term": "too expensive",
       "ok": true,
-      "scanned": 4,
+      "scanned": 5,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 4
+        "weak_intent": 5
       }
     },
     {
@@ -813,9 +812,9 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 8,
+        "technical_or_promo": 4,
         "irrelevant": 10,
-        "technical_or_promo": 2
+        "weak_intent": 6
       }
     },
     {
@@ -842,10 +841,10 @@
       "source": "GitHub",
       "term": "supplier orders",
       "ok": true,
-      "scanned": 16,
+      "scanned": 18,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 10,
+        "weak_intent": 12,
         "irrelevant": 4,
         "technical_or_promo": 2
       }
@@ -854,10 +853,10 @@
       "source": "GitHub",
       "term": "client onboarding",
       "ok": true,
-      "scanned": 16,
+      "scanned": 15,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 11,
+        "weak_intent": 10,
         "technical_or_promo": 3,
         "irrelevant": 2
       }
@@ -869,8 +868,8 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 10,
-        "irrelevant": 8,
+        "irrelevant": 10,
+        "weak_intent": 8,
         "technical_or_promo": 2
       }
     },
@@ -878,9 +877,10 @@
       "source": "GitHub",
       "term": "quality inspection",
       "ok": true,
-      "scanned": 3,
+      "scanned": 4,
       "eligible": 0,
       "rejected": {
+        "irrelevant": 1,
         "weak_intent": 3
       }
     },
@@ -888,10 +888,10 @@
       "source": "GitHub",
       "term": "inventory reconciliation",
       "ok": true,
-      "scanned": 8,
+      "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 8
+        "weak_intent": 20
       }
     }
   ]
