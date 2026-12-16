@@ -1,7 +1,7 @@
 {
   "schema": "moneyradar-demand-v1",
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T04:06:21.012753+03:00",
+  "generated_at": "2026-12-16T18:56:56.549521+03:00",
   "candidates": [
     {
       "id": "gh-7034477225",
@@ -20,37 +20,55 @@
       "repo_search": "https://github.com/search?type=repositories&q=approval%20explicit%20fallback%20proposal%20route",
       "competition_search": "https://www.google.com/search?q=approval%20explicit%20fallback%20proposal%20route%20software%20pricing",
       "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
+    },
+    {
+      "id": "hn-50913951",
+      "url": "https://news.ycombinator.com/item?id=50913951",
+      "title": "Ask HN: How do you organize your monorepo?",
+      "desc": "Thanks to the LLM based AI, recently my codebase gets larger in several magnitude. Although the good collective wisdom of OSS ecosystem let me handles most of those complexities, the thing I am having hard time is the classic naming problem for the source code. Currently it&#x27;s organized in &#x2F;&lt;sub-org&gt;&#x2F;&lt;ou-slug&gt;&#x2F;&lt;package or module&gt;&#x2F;* pattern. and this was one I migrated from the hierarchical one reflecting organizational unit&#x27;s relation because, the reformation of the OU based on business decision was quite painful on source code refactoring and all the build cache miss etc. So I migrated this vers",
+      "date": "2026-12-16",
+      "project": "",
+      "comments": 3,
+      "kind": "Hacker News",
+      "term": "how do you manage",
+      "sector": "Serbest keşif",
+      "payment_language": false,
+      "payment_verified": false,
+      "type": "Çözüm arayışı",
+      "repo_search": "https://github.com/search?type=repositories&q=monorepo%20organize%20your",
+      "competition_search": "https://www.google.com/search?q=monorepo%20organize%20your%20software%20pricing",
+      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
     }
   ],
-  "scanned": 254,
-  "eligible": 2,
-  "duplicates": 1,
+  "scanned": 217,
+  "eligible": 3,
+  "duplicates": 2,
   "limited": 0,
   "rejected": {
-    "weak_intent": 177,
-    "irrelevant": 68,
-    "technical_or_promo": 7
+    "weak_intent": 136,
+    "irrelevant": 70,
+    "technical_or_promo": 8
   },
-  "history_count": 4,
+  "history_count": 5,
   "status": [
     {
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 13,
+      "scanned": 8,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 12
+        "weak_intent": 7
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 21,
+      "scanned": 10,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 20,
+        "weak_intent": 9,
         "irrelevant": 1
       }
     },
@@ -58,20 +76,19 @@
       "source": "Hacker News",
       "term": "recommend a tool",
       "ok": true,
-      "scanned": 1,
+      "scanned": 0,
       "eligible": 0,
-      "rejected": {
-        "weak_intent": 1
-      }
+      "rejected": {}
     },
     {
       "source": "Hacker News",
       "term": "would pay",
       "ok": true,
-      "scanned": 30,
+      "scanned": 29,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 29,
+        "irrelevant": 1,
+        "weak_intent": 27,
         "technical_or_promo": 1
       }
     },
@@ -79,42 +96,40 @@
       "source": "Hacker News",
       "term": "too expensive",
       "ok": true,
-      "scanned": 6,
+      "scanned": 2,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 6
+        "weak_intent": 2
       }
     },
     {
       "source": "Hacker News",
       "term": "manual process",
       "ok": true,
-      "scanned": 1,
+      "scanned": 0,
       "eligible": 0,
-      "rejected": {
-        "irrelevant": 1
-      }
+      "rejected": {}
     },
     {
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 21,
-      "eligible": 0,
+      "scanned": 17,
+      "eligible": 1,
       "rejected": {
-        "irrelevant": 6,
-        "weak_intent": 15
+        "weak_intent": 12,
+        "irrelevant": 4
       }
     },
     {
       "source": "Hacker News",
       "term": "how do you track",
       "ok": true,
-      "scanned": 8,
+      "scanned": 5,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 6,
-        "irrelevant": 2
+        "irrelevant": 2,
+        "weak_intent": 3
       }
     },
     {
@@ -141,20 +156,20 @@
       "source": "Hacker News",
       "term": "looking for a service",
       "ok": true,
-      "scanned": 13,
+      "scanned": 8,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 13
+        "weak_intent": 8
       }
     },
     {
       "source": "Hacker News",
       "term": "any recommendations",
       "ok": true,
-      "scanned": 6,
+      "scanned": 5,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 6
+        "weak_intent": 5
       }
     },
     {
@@ -257,11 +272,10 @@
       "source": "Hacker News",
       "term": "job costing looking for",
       "ok": true,
-      "scanned": 2,
+      "scanned": 1,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 1,
-        "weak_intent": 1
+        "irrelevant": 1
       }
     },
     {
@@ -276,11 +290,9 @@
       "source": "Hacker News",
       "term": "job costing too expensive",
       "ok": true,
-      "scanned": 1,
+      "scanned": 0,
       "eligible": 0,
-      "rejected": {
-        "weak_intent": 1
-      }
+      "rejected": {}
     },
     {
       "source": "Hacker News",
@@ -550,11 +562,9 @@
       "source": "Hacker News",
       "term": "caption editing looking for",
       "ok": true,
-      "scanned": 2,
+      "scanned": 0,
       "eligible": 0,
-      "rejected": {
-        "weak_intent": 2
-      }
+      "rejected": {}
     },
     {
       "source": "Hacker News",
@@ -698,11 +708,9 @@
       "source": "Hacker News",
       "term": "document retention looking for",
       "ok": true,
-      "scanned": 1,
+      "scanned": 0,
       "eligible": 0,
-      "rejected": {
-        "weak_intent": 1
-      }
+      "rejected": {}
     },
     {
       "source": "Hacker News",
@@ -844,12 +852,12 @@
       "source": "GitHub",
       "term": "client onboarding",
       "ok": true,
-      "scanned": 13,
+      "scanned": 14,
       "eligible": 0,
       "rejected": {
+        "irrelevant": 3,
         "weak_intent": 9,
-        "technical_or_promo": 2,
-        "irrelevant": 2
+        "technical_or_promo": 2
       }
     },
     {
@@ -859,8 +867,8 @@
       "scanned": 20,
       "eligible": 1,
       "rejected": {
-        "irrelevant": 10,
-        "weak_intent": 8,
+        "weak_intent": 9,
+        "irrelevant": 9,
         "technical_or_promo": 1
       }
     },
@@ -868,11 +876,11 @@
       "source": "GitHub",
       "term": "quality inspection",
       "ok": true,
-      "scanned": 4,
+      "scanned": 5,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 1,
-        "weak_intent": 3
+        "weak_intent": 4,
+        "irrelevant": 1
       }
     },
     {
@@ -899,12 +907,12 @@
       "source": "GitHub",
       "term": "accessible forms",
       "ok": true,
-      "scanned": 18,
+      "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 12,
-        "weak_intent": 5,
-        "technical_or_promo": 1
+        "irrelevant": 14,
+        "technical_or_promo": 2,
+        "weak_intent": 4
       }
     },
     {
@@ -926,8 +934,8 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 9,
-        "irrelevant": 10,
+        "weak_intent": 7,
+        "irrelevant": 12,
         "technical_or_promo": 1
       }
     }

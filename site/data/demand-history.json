@@ -90,5 +90,28 @@
       "competition_search": "https://www.google.com/search?q=approval%20explicit%20fallback%20proposal%20route%20software%20pricing",
       "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
     }
+  },
+  {
+    "published": "2026-12-16",
+    "url": "https://news.ycombinator.com/item?id=50913951",
+    "title": "Ask HN: How do you organize your monorepo?",
+    "candidate": {
+      "id": "hn-50913951",
+      "url": "https://news.ycombinator.com/item?id=50913951",
+      "title": "Ask HN: How do you organize your monorepo?",
+      "desc": "Thanks to the LLM based AI, recently my codebase gets larger in several magnitude. Although the good collective wisdom of OSS ecosystem let me handles most of those complexities, the thing I am having hard time is the classic naming problem for the source code. Currently it&#x27;s organized in &#x2F;&lt;sub-org&gt;&#x2F;&lt;ou-slug&gt;&#x2F;&lt;package or module&gt;&#x2F;* pattern. and this was one I migrated from the hierarchical one reflecting organizational unit&#x27;s relation because, the reformation of the OU based on business decision was quite painful on source code refactoring and all the build cache miss etc. So I migrated this vers",
+      "date": "2026-12-16",
+      "project": "",
+      "comments": 3,
+      "kind": "Hacker News",
+      "term": "how do you manage",
+      "sector": "Serbest keşif",
+      "payment_language": false,
+      "payment_verified": false,
+      "type": "Çözüm arayışı",
+      "repo_search": "https://github.com/search?type=repositories&q=monorepo%20organize%20your",
+      "competition_search": "https://www.google.com/search?q=monorepo%20organize%20your%20software%20pricing",
+      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
+    }
   }
 ]
