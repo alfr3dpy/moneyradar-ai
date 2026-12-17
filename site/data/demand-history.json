@@ -113,5 +113,28 @@
       "competition_search": "https://www.google.com/search?q=monorepo%20organize%20your%20software%20pricing",
       "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
     }
+  },
+  {
+    "published": "2026-12-17",
+    "url": "https://news.ycombinator.com/item?id=50927198",
+    "title": "Ask HN: Do I need to teach my kids to read?",
+    "candidate": {
+      "id": "hn-50927198",
+      "url": "https://news.ycombinator.com/item?id=50927198",
+      "title": "Ask HN: Do I need to teach my kids to read?",
+      "desc": "(just kidding, I&#x27;m not seriously planning that sort of thing) After seeing the recent announcement of OpenAI Skydive[0], I had to share the elevator with someone making voice notes on all their WhatsApp chats. That makes me wonder: as computer interfaces transition away from typing, will text itself eventually become a thing of the past? Out in the real world, I see a lot of people that prefer to learn and&#x2F;or communicate via spoken words or body language. In the past, Inca empire was able to make it pretty far using quipu record-keeping instead of formalized scripts. In the present, I know people (smarter and more consciencous than ",
+      "date": "2026-12-16",
+      "project": "",
+      "comments": 4,
+      "kind": "Hacker News",
+      "term": "would pay",
+      "sector": "Serbest keşif",
+      "payment_language": false,
+      "payment_verified": false,
+      "type": "Çözüm arayışı",
+      "repo_search": "https://github.com/search?type=repositories&q=kids%20read%20teach",
+      "competition_search": "https://www.google.com/search?q=kids%20read%20teach%20software%20pricing",
+      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
+    }
   }
 ]

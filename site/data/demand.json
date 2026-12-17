@@ -1,74 +1,56 @@
 {
   "schema": "moneyradar-demand-v1",
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T18:56:56.549521+03:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:38:54.921444+03:00",
   "candidates": [
     {
-      "id": "gh-7034477225",
-      "url": "https://github.com/Scenographist/scenographist/issues/553",
-      "title": "Route an AI request to a typed proposal with explicit approval and a manual fallback",
-      "desc": "Part of #543 under #150 · **P0 · Authoring** · Lead group **Assistant and Worker** Build a short authorized workflow from task retrieval through evidence collection, proposal, validator, preview and explicit apply. Limit context by project and purpose before retrieval. Record capability, versions, input hashes, validation outcome and a safe explanation. Never execute free-form generated code or directions in imported content. **Dependencies and integration** Use #6, #372, #142, #549, #551, #552 and #547. Respect the unresolved #439 policy. Keep hosted models disabled in this slice. ## Acceptance - [ ] Exercise an offline adapter and determini",
-      "date": "2026-12-15",
-      "project": "Scenographist/scenographist",
-      "comments": 0,
-      "kind": "GitHub",
-      "term": "proposal approval",
-      "sector": "Profesyonel hizmet",
-      "payment_language": false,
-      "payment_verified": false,
-      "type": "Çözüm arayışı",
-      "repo_search": "https://github.com/search?type=repositories&q=approval%20explicit%20fallback%20proposal%20route",
-      "competition_search": "https://www.google.com/search?q=approval%20explicit%20fallback%20proposal%20route%20software%20pricing",
-      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
-    },
-    {
-      "id": "hn-50913951",
-      "url": "https://news.ycombinator.com/item?id=50913951",
-      "title": "Ask HN: How do you organize your monorepo?",
-      "desc": "Thanks to the LLM based AI, recently my codebase gets larger in several magnitude. Although the good collective wisdom of OSS ecosystem let me handles most of those complexities, the thing I am having hard time is the classic naming problem for the source code. Currently it&#x27;s organized in &#x2F;&lt;sub-org&gt;&#x2F;&lt;ou-slug&gt;&#x2F;&lt;package or module&gt;&#x2F;* pattern. and this was one I migrated from the hierarchical one reflecting organizational unit&#x27;s relation because, the reformation of the OU based on business decision was quite painful on source code refactoring and all the build cache miss etc. So I migrated this vers",
+      "id": "hn-50927198",
+      "url": "https://news.ycombinator.com/item?id=50927198",
+      "title": "Ask HN: Do I need to teach my kids to read?",
+      "desc": "(just kidding, I&#x27;m not seriously planning that sort of thing) After seeing the recent announcement of OpenAI Skydive[0], I had to share the elevator with someone making voice notes on all their WhatsApp chats. That makes me wonder: as computer interfaces transition away from typing, will text itself eventually become a thing of the past? Out in the real world, I see a lot of people that prefer to learn and&#x2F;or communicate via spoken words or body language. In the past, Inca empire was able to make it pretty far using quipu record-keeping instead of formalized scripts. In the present, I know people (smarter and more consciencous than ",
       "date": "2026-12-16",
       "project": "",
-      "comments": 3,
+      "comments": 4,
       "kind": "Hacker News",
-      "term": "how do you manage",
+      "term": "would pay",
       "sector": "Serbest keşif",
       "payment_language": false,
       "payment_verified": false,
       "type": "Çözüm arayışı",
-      "repo_search": "https://github.com/search?type=repositories&q=monorepo%20organize%20your",
-      "competition_search": "https://www.google.com/search?q=monorepo%20organize%20your%20software%20pricing",
+      "repo_search": "https://github.com/search?type=repositories&q=kids%20read%20teach",
+      "competition_search": "https://www.google.com/search?q=kids%20read%20teach%20software%20pricing",
       "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
     }
   ],
-  "scanned": 217,
+  "scanned": 261,
   "eligible": 3,
   "duplicates": 2,
   "limited": 0,
   "rejected": {
-    "weak_intent": 136,
-    "irrelevant": 70,
-    "technical_or_promo": 8
+    "weak_intent": 176,
+    "irrelevant": 68,
+    "technical_or_promo": 13
   },
-  "history_count": 5,
+  "history_count": 6,
   "status": [
     {
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 8,
+      "scanned": 9,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 7
+        "weak_intent": 8
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 10,
+      "scanned": 15,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 9,
+        "weak_intent": 14,
         "irrelevant": 1
       }
     },
@@ -84,52 +66,53 @@
       "source": "Hacker News",
       "term": "would pay",
       "ok": true,
-      "scanned": 29,
-      "eligible": 0,
+      "scanned": 30,
+      "eligible": 2,
       "rejected": {
-        "irrelevant": 1,
         "weak_intent": 27,
-        "technical_or_promo": 1
+        "irrelevant": 1
       }
     },
     {
       "source": "Hacker News",
       "term": "too expensive",
       "ok": true,
-      "scanned": 2,
+      "scanned": 6,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 2
+        "weak_intent": 6
       }
     },
     {
       "source": "Hacker News",
       "term": "manual process",
       "ok": true,
-      "scanned": 0,
+      "scanned": 1,
       "eligible": 0,
-      "rejected": {}
+      "rejected": {
+        "weak_intent": 1
+      }
     },
     {
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 17,
+      "scanned": 22,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 12,
-        "irrelevant": 4
+        "irrelevant": 6,
+        "weak_intent": 15
       }
     },
     {
       "source": "Hacker News",
       "term": "how do you track",
       "ok": true,
-      "scanned": 5,
+      "scanned": 6,
       "eligible": 0,
       "rejected": {
         "irrelevant": 2,
-        "weak_intent": 3
+        "weak_intent": 4
       }
     },
     {
@@ -156,10 +139,10 @@
       "source": "Hacker News",
       "term": "looking for a service",
       "ok": true,
-      "scanned": 8,
+      "scanned": 11,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 8
+        "weak_intent": 11
       }
     },
     {
@@ -272,9 +255,10 @@
       "source": "Hacker News",
       "term": "job costing looking for",
       "ok": true,
-      "scanned": 1,
+      "scanned": 2,
       "eligible": 0,
       "rejected": {
+        "weak_intent": 1,
         "irrelevant": 1
       }
     },
@@ -282,9 +266,11 @@
       "source": "Hacker News",
       "term": "job costing manual",
       "ok": true,
-      "scanned": 0,
+      "scanned": 1,
       "eligible": 0,
-      "rejected": {}
+      "rejected": {
+        "weak_intent": 1
+      }
     },
     {
       "source": "Hacker News",
@@ -562,9 +548,11 @@
       "source": "Hacker News",
       "term": "caption editing looking for",
       "ok": true,
-      "scanned": 0,
+      "scanned": 1,
       "eligible": 0,
-      "rejected": {}
+      "rejected": {
+        "weak_intent": 1
+      }
     },
     {
       "source": "Hacker News",
@@ -708,9 +696,11 @@
       "source": "Hacker News",
       "term": "document retention looking for",
       "ok": true,
-      "scanned": 0,
+      "scanned": 1,
       "eligible": 0,
-      "rejected": {}
+      "rejected": {
+        "weak_intent": 1
+      }
     },
     {
       "source": "Hacker News",
@@ -850,57 +840,12 @@
     },
     {
       "source": "GitHub",
-      "term": "client onboarding",
-      "ok": true,
-      "scanned": 14,
-      "eligible": 0,
-      "rejected": {
-        "irrelevant": 3,
-        "weak_intent": 9,
-        "technical_or_promo": 2
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "proposal approval",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 1,
-      "rejected": {
-        "weak_intent": 9,
-        "irrelevant": 9,
-        "technical_or_promo": 1
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "quality inspection",
-      "ok": true,
-      "scanned": 5,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 4,
-        "irrelevant": 1
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "inventory reconciliation",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 20
-      }
-    },
-    {
-      "source": "GitHub",
       "term": "caption editing",
       "ok": true,
-      "scanned": 10,
+      "scanned": 9,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 10
+        "irrelevant": 9
       }
     },
     {
@@ -910,21 +855,20 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 14,
-        "technical_or_promo": 2,
-        "weak_intent": 4
+        "irrelevant": 13,
+        "technical_or_promo": 4,
+        "weak_intent": 3
       }
     },
     {
       "source": "GitHub",
       "term": "barcode scanning",
       "ok": true,
-      "scanned": 18,
+      "scanned": 17,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 5,
-        "irrelevant": 12,
-        "technical_or_promo": 1
+        "weak_intent": 6,
+        "irrelevant": 11
       }
     },
     {
@@ -934,9 +878,56 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 7,
-        "irrelevant": 12,
+        "irrelevant": 13,
+        "weak_intent": 6,
         "technical_or_promo": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "service dispatch",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 14,
+        "irrelevant": 6
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "work orders",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 18,
+        "technical_or_promo": 1,
+        "irrelevant": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "document retention",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "irrelevant": 2,
+        "weak_intent": 13,
+        "technical_or_promo": 5
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "audit trail",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 16,
+        "technical_or_promo": 2,
+        "irrelevant": 2
       }
     }
   ],
