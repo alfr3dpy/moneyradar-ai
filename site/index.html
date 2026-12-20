@@ -41,4 +41,23 @@ status.textContent=new Date().toLocaleString('tr-TR')+' · '+good+'/'+jobs.lengt
 }
 button.onclick=scan;scan();setInterval(()=>{if(!document.hidden)scan()},900000);
 })();
+</script>
+<script>
+(()=>{
+const section=document.createElement('section');section.className='notice';
+const e=(tag,t)=>{const n=document.createElement(tag);n.textContent=t;return n};
+section.append(e('h2','Rakip ve açık kaynak çözüm araştırması'));
+const input=document.createElement('input');input.placeholder='Örn. attendance tracking';input.setAttribute('aria-label','Araştırma konusu');
+const btn=e('button','Araştır'),out=e('div','');section.append(input,btn,out);document.getElementById('cards').before(section);
+async function run(){const q=input.value.trim();if(!q)return;btn.disabled=true;out.replaceChildren(e('p','Kaynaklar sorgulanıyor…'));
+try{const jobs=[['Açık kaynak çözümler','https://api.github.com/search/repositories?sort=stars&per_page=8&q='+encodeURIComponent(q+' in:name,description')],['Ticari uygulamalar (Apple mağazası)','https://itunes.apple.com/search?entity=software&country=us&limit=10&term='+encodeURIComponent(q)]];
+const results=await Promise.allSettled(jobs.map(x=>read(x[1])));out.replaceChildren();
+for(let i=0;i<jobs.length;i++){out.append(e('h3',jobs[i][0]));const r=results[i];if(r.status==='rejected'){out.append(e('p','Kaynak erişilemedi: '+r.reason.message));continue}
+const rows=i===0?r.value.items:r.value.results;if(!Array.isArray(rows)||!rows.length){out.append(e('p','Sonuç yok'));continue}
+for(const x of rows){const p=e('p','');p.append(link(i===0?x.full_name:x.trackName,i===0?x.html_url:x.trackViewUrl));p.append(e('small',i===0?' · ★ '+x.stargazers_count+' · '+(x.license?.spdx_id||'Lisans belirsiz')+' · Çalıştırılmadı':' · Mağaza fiyatı: '+(x.formattedPrice||'Belirtilmemiş')+' · Abonelik fiyatı doğrulanmadı'));out.append(p)}
+}
+}catch(err){out.replaceChildren(e('p',err.message))}finally{btn.disabled=false}}
+btn.onclick=run;
+document.getElementById('cards').addEventListener('click',ev=>{const a=ev.target.closest('a');if(a&&a.textContent==='GitHub çözüm ara'){ev.preventDefault();input.value=a.closest('article')?.querySelector('h3')?.textContent||'';section.scrollIntoView();run()}});
+})();
 </script></body></html>
