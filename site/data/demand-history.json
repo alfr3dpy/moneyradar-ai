@@ -136,5 +136,28 @@
       "competition_search": "https://www.google.com/search?q=kids%20read%20teach%20software%20pricing",
       "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
     }
+  },
+  {
+    "published": "2026-12-20",
+    "url": "https://github.com/imDivyansh18/skills-integrate-mcp-with-copilot/issues/14",
+    "title": "QR-code and manual attendance tracking",
+    "candidate": {
+      "id": "gh-7122506711",
+      "url": "https://github.com/imDivyansh18/skills-integrate-mcp-with-copilot/issues/14",
+      "title": "QR-code and manual attendance tracking",
+      "desc": "## Goal Record confirmed attendance for activities through QR check-in or authorized manual entry. ## Proposed scope - Generate a unique QR code for an activity or attendance session. - Allow students to scan or submit a QR code. - Permit instructors, coordinators, and administrators to mark attendance manually. - Record attendance status and verification method. - Prevent duplicate attendance records. - Optionally set QR expiration and usage limits. - Automatically mark a fully attended enrollment as completed. ## Acceptance criteria - Only enrolled students can check in through the QR workflow. - The QR code must match the selected activity",
+      "date": "2026-12-19",
+      "project": "imDivyansh18/skills-integrate-mcp-with-copilot",
+      "comments": 0,
+      "kind": "GitHub",
+      "term": "attendance tracking",
+      "sector": "Eğitim",
+      "payment_language": false,
+      "payment_verified": false,
+      "type": "Çözüm arayışı",
+      "repo_search": "https://github.com/search?type=repositories&q=attendance%20code",
+      "competition_search": "https://www.google.com/search?q=attendance%20code%20software%20pricing",
+      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
+    }
   }
 ]
