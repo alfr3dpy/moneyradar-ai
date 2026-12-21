@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-14T23:20:10.980463+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T13:29:09.449559+00:00",
   "status": [
     {
       "source": "GitHub Issues",
@@ -20,91 +20,91 @@
       "source": "Hacker News",
       "topic": "workflow automation",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "partial": false
     },
     {
       "source": "Ask HN",
       "topic": "workflow automation",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "partial": false
     },
     {
       "source": "GitHub Issues",
       "topic": "price monitoring",
-      "ok": true,
-      "count": 4,
-      "partial": false
-    },
-    {
-      "source": "GitHub Depoları",
-      "topic": "price monitoring",
-      "ok": true,
-      "count": 8,
-      "partial": false
-    },
-    {
-      "source": "Hacker News",
-      "topic": "price monitoring",
-      "ok": true,
-      "count": 0,
-      "partial": false
-    },
-    {
-      "source": "Ask HN",
-      "topic": "price monitoring",
-      "ok": true,
-      "count": 0,
-      "partial": false
-    },
-    {
-      "source": "GitHub Issues",
-      "topic": "PDF invoice",
-      "ok": true,
-      "count": 20,
-      "partial": false
-    },
-    {
-      "source": "GitHub Depoları",
-      "topic": "PDF invoice",
-      "ok": true,
-      "count": 8,
-      "partial": false
-    },
-    {
-      "source": "Hacker News",
-      "topic": "PDF invoice",
-      "ok": true,
-      "count": 2,
-      "partial": false
-    },
-    {
-      "source": "Ask HN",
-      "topic": "PDF invoice",
-      "ok": true,
-      "count": 0,
-      "partial": false
-    },
-    {
-      "source": "GitHub Issues",
-      "topic": "customer feedback",
-      "ok": true,
-      "count": 20,
-      "partial": false
-    },
-    {
-      "source": "GitHub Depoları",
-      "topic": "customer feedback",
-      "ok": true,
-      "count": 8,
-      "partial": false
-    },
-    {
-      "source": "Hacker News",
-      "topic": "customer feedback",
       "ok": true,
       "count": 6,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 3,
       "partial": false
     },
     {
@@ -118,7 +118,7 @@
       "source": "GitHub Issues",
       "topic": "open source alternative",
       "ok": true,
-      "count": 9,
+      "count": 16,
       "partial": false
     },
     {
@@ -139,21 +139,21 @@
       "source": "Ask HN",
       "topic": "open source alternative",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "partial": false
     },
     {
       "source": "GitHub Issues",
       "topic": "spreadsheet automation",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "partial": false
     },
     {
       "source": "GitHub Depoları",
       "topic": "spreadsheet automation",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "partial": false
     },
     {

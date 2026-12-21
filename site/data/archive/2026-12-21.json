@@ -1,0 +1,3509 @@
+{
+  "schema": "moneyradar-report-v1",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T13:29:09.449559+00:00",
+  "mode": "public-source-signals",
+  "status": [
+    {
+      "source": "GitHub Issues",
+      "topic": "workflow automation",
+      "ok": true,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "workflow automation",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "workflow automation",
+      "ok": true,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "workflow automation",
+      "ok": true,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "price monitoring",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "PDF invoice",
+      "ok": true,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "customer feedback",
+      "ok": true,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "open source alternative",
+      "ok": true,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "open source alternative",
+      "ok": true,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "open source alternative",
+      "ok": true,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "open source alternative",
+      "ok": true,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "source": "GitHub Issues",
+      "topic": "spreadsheet automation",
+      "ok": true,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "source": "GitHub Depoları",
+      "topic": "spreadsheet automation",
+      "ok": true,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "source": "Hacker News",
+      "topic": "spreadsheet automation",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "source": "Ask HN",
+      "topic": "spreadsheet automation",
+      "ok": true,
+      "count": 0,
+      "partial": false
+    }
+  ],
+  "signals": [
+    {
+      "id": "gh-7134233577",
+      "title": "Workflows: Port the 16 requested HR Automation workflows to Relay",
+      "desc": "## Goal Port the 16 requested HR Automation workflows to Relay. The operator excluded SharePoint Download (#3399) and Old Kronos Reports (#3400). Use the released source at `69e4ec6714d083c636ad0e71ca6307a7fc43c5a4`. The workflow and system driver trees match the main branch at `06113f30ce30276de64c7dc221c2ec266f72f8fb`. Copy the behavior into Relay's task and workflow contracts. The installed application must run on",
+      "url": "https://github.com/julianthant/hr-relay/issues/3397",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 7,
+      "repos": [
+        "julianthant/hr-relay"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7139296002",
+      "title": "[Feature] Import n8n workflow JSON as a Paca Automation",
+      "desc": "## Summary Add a one-way import path from an exported n8n workflow JSON file into a Paca Automation. A user should be able to select an n8n workflow export, preview how it will map to Paca nodes, see unsupported parts and required secrets before writing, and create an inactive Automation without rebuilding the graph by hand. ## Problem Paca already has portable configuration bundles (`paca.config/v1`), including `aut",
+      "url": "https://github.com/Paca-AI/paca/issues/1103",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 3,
+      "comments": 1,
+      "repos": [
+        "Paca-AI/paca"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7151020386",
+      "title": "feat(android): complete workflow and personal automation management in the native catalog",
+      "desc": "## User need Android members can see workflow rules that they cannot fully configure. Managing the same workflow across platforms also requires leaving the Android catalog for sharing, files, deletion and skill import. Deliver these actions together in the native workflow experience in one PR. ## Acceptance - Create and edit custom cron schedules, intervals after completion and one-time schedules. Preserve existing p",
+      "url": "https://github.com/okou-ai/okou/issues/58212",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 3,
+      "repos": [
+        "okou-ai/okou"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7136747920",
+      "title": "Implement Shared Workflow Contract for Career-Ops Automation Engine",
+      "desc": "### Code of Conduct - [x] I agree to follow the [Code of Conduct](https://github.com/career-ops-hq/career-ops/blob/main/CODE_OF_CONDUCT.md) ### Existing issues - [x] I searched existing issues and this hasn't been requested yet ### Problem ## Problem Career-Ops currently has multiple execution mechanisms, including CLI workflows, batch processing, scheduled scanning and web-based execution. Although these components ",
+      "url": "https://github.com/career-ops-hq/career-ops/issues/9630",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "career-ops-hq/career-ops"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7149005179",
+      "title": "This is created for Automation workflow testing",
+      "desc": "This is created for Automation workflow testing",
+      "url": "https://github.com/VanshikaR7/Testing_Purpose/issues/721",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "VanshikaR7/Testing_Purpose"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7148381441",
+      "title": "[github-docs-seo] Daily baseline analysis: improve GitHub Agentic Workflows discoverability for repository automation",
+      "desc": "### Summary AW appeared in 2 of 10 evaluations (20%), both at rank 2; its average rank when present was 2.0. The strongest opportunity is to make GitHub Agentic Workflows discoverable for recurring, agent-driven repository maintenance—especially issue triage, documentation maintenance, alert remediation, release preparation, and report generation. The baseline consistently preferred conventional scheduled GitHub Acti",
+      "url": "https://github.com/github/gh-aw/issues/91048",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "github/gh-aw"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7142327839",
+      "title": "[Automation][Docs] Contributing guide says the mock workflow excludes @visual although visual specs gate CI",
+      "desc": "## What is wrong or missing `CONTRIBUTING.md` tells contributors that the hermetic mock Playwright workflow excludes `@visual` specs. Both occurrences are stale: `.github/workflows/e2e-mock.yml` runs the full `mock` project including `mock/visual.spec.ts`, and both darwin and linux mock visual baselines are committed, so visual regression is part of the CI gate. The same file also says the Playwright suite needs a ru",
+      "url": "https://github.com/RohithV16/aem-job-manager/issues/186",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "RohithV16/aem-job-manager"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7140074287",
+      "title": "[P2] No n8n-style workflow automation: triggers, nodes, credentials, expressions, error handling and subworkflows",
+      "desc": "*This issue was created by an AI agent (OpenHands) on behalf of @yk445kauod-coder. It is an ecosystem parity feature request, not a bug report.* > **بالعربية:** لا يوجد محرك أتمتة مثل n8n؛ لا triggers/nodes ولا credentials/expressions ولا معالجة أخطاء أو subworkflows. ## Current state Cortex can run HTTP servers/clients and schedule via `on_tick`, but has no workflow engine: no visual/JSON workflow definition, trigge",
+      "url": "https://github.com/yk445kauod-coder/cortex/issues/280",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "yk445kauod-coder/cortex"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7138596974",
+      "title": "[automation incident] Automation Incident Reporter: Deduplicate workflow failure / Create or update the canonical incident",
+      "desc": "## Canonical automation failure This issue groups repeated runs with the same normalized failure signature. - Workflow: `Automation Incident Reporter` - Workflow file: `.github/workflows/automation-incident-reporter.yml` - First observed: 2026-12-20T15:16:03.519Z - Run: [50636482050](https://github.com/VeVarunSharma/contoso-vibe-engineering/actions/runs/50636482050) - Attempt: 1 - Conclusion: `failure` - Job: `Dedupl",
+      "url": "https://github.com/VeVarunSharma/contoso-vibe-engineering/issues/573",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "VeVarunSharma/contoso-vibe-engineering"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7126690285",
+      "title": "Configure automation workflow",
+      "desc": "Configure automation workflow",
+      "url": "https://github.com/habtufekadu/git-actions-assignment/issues/4",
+      "date": "2026-12-19",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "habtufekadu/git-actions-assignment"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7123488696",
+      "title": "feat(app,scheduled-view): bring scheduled tasks and workflow runs together in Automations",
+      "desc": "Part of #1174. Follows #1181. ## Summary Give users one place to find scheduled prompts, running workflows and work that needs them. ## Details Add an Automations destination in the workspace, through `crates/app/src/main.rs:379–389,487–490` and `crates/app/src/workspace/scheduled.rs`. Implement the workflow list in `crates/scheduled-view/src/workflows.rs` and `workflows/list.rs`, and extend `host.rs` and `text.rs`. ",
+      "url": "https://github.com/terndotdev/tern/issues/1182",
+      "date": "2026-12-19",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "terndotdev/tern"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7123485144",
+      "title": "feat(scheduled,scheduled-view,server-scheduled): add visual workflows to Automations",
+      "desc": "## Summary Let users run multi-stage coding workflows, follow each step visually, open the threads doing the work and make decisions when a workflow needs them. The Workflows page becomes the place where users follow work that moves between agents, worktrees and people. Existing scheduled tasks stay available for individual prompts. ## Why workflows The Automations section lists scheduled tasks today, and each one is",
+      "url": "https://github.com/terndotdev/tern/issues/1174",
+      "date": "2026-12-19",
+      "kind": "GitHub",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "terndotdev/tern"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "gh-7025727111",
+      "title": "Open Prices: bot protection on scaleway-proxy, monitoring and backups",
+      "desc": "### Context On 2026-12-15, the Open Prices API (prices.openfoodfacts.org) was very slow / partly down: ~40% of requests ended in 499/504 over 2h, the gunicorn workers were saturated by slow requests, and crawlers (e.g. `meta-externalagent`) show up in the logs. The backend side is tracked in https://github.com/openfoodfacts/open-prices/issues/1741. Investigating it showed some infra gaps for Open Prices (deployed on ",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-infrastructure/issues/762",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "price monitoring",
+      "signals": 1,
+      "comments": 1,
+      "repos": [
+        "openfoodfacts/openfoodfacts-infrastructure"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "gh-7048161713",
+      "title": "Add Real-Time Price Monitoring",
+      "desc": "## Background Traders need real-time price data for decision-making. The SDK should provide live price updates with configurable polling. ## Scope - Monitor prices in real-time. - Support price alerts (threshold crossings). - Provide historical price data. ## Acceptance Criteria - Real-time prices available. - Price change alerts working. - Historical data accessible. - Tests verify monitoring. - `npm run typecheck`,",
+      "url": "https://github.com/Sorokit/core/issues/1155",
+      "date": "2026-12-16",
+      "kind": "GitHub",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 2,
+      "repos": [
+        "Sorokit/core"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "gh-7025682417",
+      "title": "Open Prices API saturated by slow requests and bots: protection, monitoring and backups",
+      "desc": "### Context On 2026-12-15, the API (prices.openfoodfacts.org) was very slow / partly down: - in 2h, ~19k requests ended in 499 (client gave up) and ~600 in 504, out of ~48k - gunicorn logged 475 `WORKER TIMEOUT` in 6h (not OOM: `OOMKilled=false`, no restarts) - the 4 gunicorn workers are saturated by requests taking > 30s, everything else queues behind them - crawlers (e.g. `meta-externalagent`) show up in the logs I",
+      "url": "https://github.com/openfoodfacts/open-prices/issues/1741",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "openfoodfacts/open-prices"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "gh-7125439083",
+      "title": "Monitoring offer and price sheet",
+      "desc": "**Sprint:** Sprint 08 · Pre-sell monitoring (2027-04-26 to 2027-05-07) **Done when:** Per-client monthly price with partner margin Close this task by merging a PR whose description says `Closes # `, or close it by hand if it isn't code work. --- _Generated by [Claude Code](https://claude.ai/code)_",
+      "url": "https://github.com/red1blue0/command-center/issues/42",
+      "date": "2026-12-19",
+      "kind": "GitHub",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "red1blue0/command-center"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "gh-7086065827",
+      "title": "Post-v1 — 14 retailer candidates and optional price/stock monitoring backlog",
+      "desc": "Dedicated future candidates: Temu, Etsy, Alibaba, Banggood, Skroutz, Trendyol, Hepsiburada, DigiKey, Mouser, RS Components, Farnell, McMaster-Carr, MISUMI, Conrad. Additional planned research: price/availability tracking/history/alerts, alternatives, advanced comparison, conversion, encrypted/scheduled backup, optional sync/cloud, AI and shared collections. **Acceptance:** backlog only, do not introduce monitoring/re",
+      "url": "https://github.com/attaloslife/custodarium/issues/11",
+      "date": "2026-12-17",
+      "kind": "GitHub",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "attaloslife/custodarium"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "gh-7042529311",
+      "title": "[Pricing Radar] Monitoring failure — scan_20261216T025625_f085",
+      "desc": "## Monitoring run needs attention Run `scan_20261216T025625_f085` (live) finished with status **partial**. Sources attempted: 19, successful: 16. | Provider | Source | Failure | Detail | |---|---|---|---| | bachs | [bch-docs-fees](https://docs.bachs.io/for-you/fees) | extraction_failed | NGN checkout bank transfer fee not found | | bachs | [bch-pricing](https://bachs.io/pricing) | extraction_failed | Headline NGN ban",
+      "url": "https://github.com/Esohe1/pricing-radar/issues/20",
+      "date": "2026-12-16",
+      "kind": "GitHub",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Esohe1/pricing-radar"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "gh-7118826024",
+      "title": "Add a disk-backed DocumentStore so invoice PDFs survive restarts",
+      "desc": "### Description Invoice PDFs are held in an in-memory LRU of 50 entries, so a restart or the 51st upload loses documents whose SHA-256 may already be anchored on-chain as an attestation. There is no way to keep documents durable without an external service. ### Requirements and Context - Add `createFileDocumentStore({ dir, maxDocs })` in `src/data/documentStore.js` implementing the same `save/getMeta/getBuffer/has/re",
+      "url": "https://github.com/Liquifact/Liquifact-backend/issues/1792",
+      "date": "2026-12-19",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 6,
+      "repos": [
+        "Liquifact/Liquifact-backend"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7118345910",
+      "title": "Verify an invoice PDF against the escrow's on-chain attestation digests",
+      "desc": "### Description The submit wizard fingerprints the invoice PDF with SHA-256, but investors have no way to check that a document they were sent matches what was attested on-chain. The contract publishes get_primary_attestation_hash, get_attestation_digests and is_attestation_revoked; surfacing a client-side verifier closes the loop on document integrity. ### Requirements and Context - Context: `lib/validation/pdf.js` ",
+      "url": "https://github.com/Liquifact/Liquifact-frontend/issues/1603",
+      "date": "2026-12-19",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 4,
+      "repos": [
+        "Liquifact/Liquifact-frontend"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7139457849",
+      "title": "Take back a refused first send's PDF when its invoice was deleted meanwhile",
+      "desc": "When an invoice is deleted while Gmail is refusing its first send, the refused send cannot take its PDF back through the record, so the file stays in the documents folder with no record naming it. #1075 promised that no refused send leaves a PDF no record names; this path breaks that promise, though the leftover file is harmless. Found while building #1075 (`Ovation/Mail/SendPDF.swift`, the refused path). Both delete",
+      "url": "https://github.com/danwright32/ovation/issues/1124",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 2,
+      "repos": [
+        "danwright32/ovation"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7142627889",
+      "title": "[hard] Add font fallback for non Latin text in invoice PDFs",
+      "desc": "## Summary lib/pdf.tsx has no font fallback for non Latin client names. ## Requirements - Bundle or register a font with wide coverage - Fall back gracefully for unsupported glyphs - Test names with accents, Arabic and CJK characters - Document font licensing ## Requirements (continued) - Add unit tests covering the happy path and the key failure modes described above - Follow the existing code style and error-handli",
+      "url": "https://github.com/davedumto/LancePay/issues/2262",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "davedumto/LancePay"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7128862726",
+      "title": "Add a PDF export of the billing invoice list",
+      "desc": "### Outcome A viewer with access to the billing invoice list can export that list as a PDF with a title and the invoice total at the bottom, through the app's authorized export flow. This is a hand-over under ADR-32 and `.opencode/skills/deliver-request/SKILL.md`: the request needs a person's decisions for the framework-level PDF renderer/library/font (WF-06) and for the product rules the code, specs, and upstream do",
+      "url": "https://github.com/yutna/rafelo-trials/issues/348",
+      "date": "2026-12-19",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "yutna/rafelo-trials"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7108032024",
+      "title": "Supabase storage: a `#`, `?` or `%` in a file name cuts or changes the object key, so attachments share one object: `Invoice #1041.pdf` and `Invoice #1042.pdf` are both stored as `Invoice `",
+      "desc": "## Summary `SupabaseStorage` (`src/core/storage/supabase.ts`) builds each object URL by pasting the path in: ```ts private url(path: string): string { return `${this.projectUrl}/storage/v1/object/${this.bucket}/${path}`; } ``` `upload` and `uploadFile` (below the 100 MB TUS threshold), `download` and `exists` use it as is, and the signed URL is built the same way. In a URL a `#` starts the fragment and a `?` the quer",
+      "url": "https://github.com/garrytan/gbrain/issues/12654",
+      "date": "2026-12-18",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "garrytan/gbrain"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7100675105",
+      "title": "ZUGFeRD hybrid PDF's visible layer ignores the selected invoice template",
+      "desc": "### Use case When a ZUGFeRD hybrid PDF is produced, its visible layer is drawn by the built-in pdf-lib renderer (packages/backend/src/services/einvoice-pdf.service.ts), which never looks at the invoice's selected template. Customers therefore receive the fixed built-in layout even when a branded template (logo, colors, layout) is chosen — and the send path deliberately skips the template-rendered PDF because the hybr",
+      "url": "https://github.com/pigontech/inkvoice/issues/76",
+      "date": "2026-12-18",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "pigontech/inkvoice"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7155722344",
+      "title": "In CustomerSalesReport from Invoice Slip Preview dialog save pdf button will down same invoice pdf of that sale",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://github.com/SaimumRahman/AFiS.UI/issues/324",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "SaimumRahman/AFiS.UI"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7155233212",
+      "title": "In All Invoices Modify in PDF",
+      "desc": "remove Cash tender and show only ledger name for eg. nkash-914",
+      "url": "https://github.com/SaimumRahman/AFiS.UI/issues/321",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "SaimumRahman/AFiS.UI"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7148034089",
+      "title": "Apple Mail import restores Finder metadata as a missing invoice PDF",
+      "desc": "## The situation Parse a partial EMLX with an empty invoice.pdf part and only a synthetic .DS_Store in that part’s cache directory. The parser reports one restoration and reopening invoice.pdf returns the .DS_Store bytes. ## What works today, and why it is not enough An empty directory leaves the placeholder intact, and when both files exist the real PDF wins. Metadata alone makes a missing invoice appear recovered. ",
+      "url": "https://github.com/kenn-io/msgvault/issues/3113",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "kenn-io/msgvault"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7145256491",
+      "title": "feat(office): issue, revise, void, history, print and PDF for invoices",
+      "desc": "### Workspace Office: Invoices ### Goal Finish the invoice screens: issue, revise, void, history, print and PDF. **Start when:** #253 is merged. Build against mocks at once; http mode needs shahriarkhansakib/Qrew#128. ### Scope - [ ] Endpoints, hooks and mock handlers for the routes in shahriarkhansakib/Qrew#128, on the `qrew1/` contracts. - [ ] **Issue:** a confirmation with recipient, total and issue date (default ",
+      "url": "https://github.com/shahriarkhansakib/wiring.qrew/issues/254",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "shahriarkhansakib/wiring.qrew"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7145254830",
+      "title": "feat(invoices): issue, revise and void with ledger posting, and PDF download",
+      "desc": "### Goal Issue, revise and void invoices, post them to the client ledger, and serve the PDF. **Start when:** #126 and #127 are merged. #125 is not needed. ### Scope | Route (under `.../invoices/{id}`) | Permission | | :--- | :--- | | `POST /issue` `{ lockVersion, issueDate? }` | `office.invoice.general.issue` | | `POST /revisions/preview`, `POST /revisions` `{ lockVersion, reason, refreshHeader, ...editable body }` |",
+      "url": "https://github.com/shahriarkhansakib/Qrew/issues/128",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "shahriarkhansakib/Qrew"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "gh-7004059250",
+      "title": "Add a customer feedback popup",
+      "desc": "PR #163 now requires a submission callback and keeps a draft after a rejected submission. The workspace entry point, durable submission endpoint and shared rate limiting remain open. Give visitors and signed-in users a quiet way to report a bug or share an idea. - [ ] Add a **Send feedback** entry in the workspace and a dismissible, opt-in popup after meaningful use. Remember dismissal and avoid interrupting active s",
+      "url": "https://github.com/KanishJebaMathewM/DSA_Studio/issues/154",
+      "date": "2026-12-14",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 3,
+      "repos": [
+        "KanishJebaMathewM/DSA_Studio"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7156531861",
+      "title": "Add a fictional customer feedback JSON Schema example",
+      "desc": "## Goal Add a small, fictional customer feedback form example that demonstrates how the protocol works with a custom JSON Schema. The existing attendance example in #1 provides a guide. ## Acceptance criteria - Create a versioned form definition for an anonymous feedback form with a 0–10 recommendation score, optional comment and fictional branch identifier. - Add valid sample response data and a negative case such a",
+      "url": "https://github.com/Gadainfo/gadainfo-sync/issues/2",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Gadainfo/gadainfo-sync"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7136177778",
+      "title": "Implement Customer Ratings and Feedback Moderation",
+      "desc": "Description Implement the customer ratings and feedback moderation functionality that allows administrators to review and manage feedback submitted through MuyaNet. Administrators should be able to identify inappropriate or reported feedback and take moderation actions to maintain the reliability and integrity of the platform's feedback system. Acceptance Criteria - Implement the Admin Ratings and Feedback Management",
+      "url": "https://github.com/mulukenkassaw2025/MuyaNet/issues/52",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "mulukenkassaw2025/MuyaNet"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7134925175",
+      "title": "Let customers give feedback about an event they experienced",
+      "desc": "## Context A customer wants to tell the organizer that setup went smoothly but the reception started late. They booked several events with the same business. The organizer needs to know which experience the feedback concerns, and the customer needs to know who will see it. The [reports example](https://github.com/XerojUlgasan/event-management/blob/1833b14380b415f74938eb32d6b1576b502e098f/apps/web/src/components/works",
+      "url": "https://github.com/XerojUlgasan/event-management/issues/170",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "XerojUlgasan/event-management"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7104819450",
+      "title": "[Feedback] Customer: Need to add Termination for cause verbiage to agreements: Does the ...",
+      "desc": "> Need to add Termination for cause verbiage to agreements: Does the contract require written notice of deficiencies and an opportunity for Talent to remedy them before termination? | | | |---|---| | From | Lindsey Dye (office) | | Screen | Customer | | Proposal | none | | App build | 62e4db9 | | Device | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 |",
+      "url": "https://github.com/nbhf757/TalentTermite/issues/82",
+      "date": "2026-12-18",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "nbhf757/TalentTermite"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7095740653",
+      "title": "Customer Check-In — SFI Foundation Feedback & Follow-Up (Dec. 17)",
+      "desc": "## Objective Document the December 17 customer meeting with Jennifer and Chris, translate feedback into actionable work, and prepare the next customer review. The team demonstrated progress and received positive feedback. A follow-up email requesting additional information has been sent. ## Responsibilities - Ruhaan: manufacturer dashboard, specification search, manufacturer directory mapping and all customer data re",
+      "url": "https://github.com/SFI-Foundation/Frontend/issues/78",
+      "date": "2026-12-18",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "SFI-Foundation/Frontend"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7083855841",
+      "title": "[Feedback] Customer: Does the proposals have the $250 same day cancellation of scheduled...",
+      "desc": "> Does the proposals have the $250 same day cancellation of scheduled work verbiage on the agreement? | | | |---|---| | From | Lindsey Dye (office) | | Screen | Customer | | Proposal | none | | App build | 8d46f87 | | Device | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 | | Screen size | 1920x911 | | Feedback id | `4967dbf0-52bb-44f8-a739-28d5e1c57f0",
+      "url": "https://github.com/nbhf757/TalentTermite/issues/77",
+      "date": "2026-12-17",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "nbhf757/TalentTermite"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7030221403",
+      "title": "[Feedback] Open proposals: Are we able to know when customer view the proposal?",
+      "desc": "> Are we able to know when customer view the proposal? > > Are we able to add our own bundle packages? Like if I want to put a basic crawlspace package together with poly—sanitize-borate-dehu without giving the customer the option to pick and choose like a dollar menu? | | | |---|---| | From | Ricky Schmitt (rep) | | Screen | Open proposals | | Proposal | 7 | | App build | 956d0ff | | Device | Mozilla/5.0 (Macintosh;",
+      "url": "https://github.com/nbhf757/TalentTermite/issues/59",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "nbhf757/TalentTermite"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7025361200",
+      "title": "[Agent task] Add the Customer feedback report page",
+      "desc": "## Business outcome Managers can read the feedback report on desktop or phone and see which requested products they already sell. ## Current problem or requested behaviour The report API exists (#1416) with no page. Depends on #1416. ## Acceptance criteria - [ ] Reports menu entry \"Customer feedback\" under its `reports.*` key and plan rule; route guarded by `Reports.View`. - [ ] Date range and machine filters; per-ma",
+      "url": "https://github.com/cristhyanc/InventoryApp/issues/1428",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "cristhyanc/InventoryApp"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7025360687",
+      "title": "[Agent task] Add the Customer Feedback page to the Admin menu",
+      "desc": "## Business outcome Operators open one page in the Admin menu that lists every customer feedback message for the business, with faults and payment problems marked, and work through them on desktop or phone. ## Current problem or requested behaviour The inbox API exists (#1413) but there is no page. The owner decided on 17 December 2026 that the page lives in the **Admin** menu and that new feedback is announced by a ",
+      "url": "https://github.com/cristhyanc/InventoryApp/issues/1426",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "cristhyanc/InventoryApp"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7025360038",
+      "title": "[Parent] Customer feedback through machine QR codes",
+      "desc": "(Umbrella only. Never labelled, never closed by a PR. Children linked as real GitHub sub-issues.) ## Goal A customer standing at a machine scans a QR sticker and privately tells that machine's operator about a fault, a failed payment, a restock need or a product they want. The operator sees new feedback in a Dashboard alert, works through it on the Admin page \"Customer Feedback\", replies by hand if the customer left ",
+      "url": "https://github.com/cristhyanc/InventoryApp/issues/1424",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "cristhyanc/InventoryApp"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7021512921",
+      "title": "Add migration 013 for soap product lines, customer loyalty/referral accounts, sampling feedback, promotions, and least-privilege DB guards",
+      "desc": "Part of #84 ## Problem / Goal Provide the authoritative PostgreSQL schema foundation specified in `docs/24-growth-loyalty-referrals-architecture.md` via forward migration `013_soap_lines_growth_loyalty.sql`—adding `product_lines`, typed `inventory_movements.movement_type`, append-only sampling/feedback and loyalty ledgers, customer/referral/voucher/promotion tables, and strict `checkAdminDatabaseAccess` least-privile",
+      "url": "https://github.com/Cody-Sims/the-true-hive/issues/88",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Cody-Sims/the-true-hive"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "gh-7036218608",
+      "title": "Documento di riferimento pilota: Microsoft 365 / Office e alternative open source",
+      "desc": "Parte di #73 (fase C). Richiesta di Fabio del 15/12/2026. **Che cosa.** Primo documento di riferimento completo, per **Microsoft 365 / Office** (suite d'ufficio, posta, collaborazione), per collaudare il metodo (#75). **Alternative da valutare (prima lista, da verificare):** LibreOffice (anche nella versione Collabora/LibreOffice Online), OnlyOffice, Nextcloud Hub, openDesk (ZenDiS, Germania), La Suite numérique (DIN",
+      "url": "https://github.com/hermescenter/valutazionecomparativa/issues/77",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 6,
+      "repos": [
+        "hermescenter/valutazionecomparativa"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7068544390",
+      "title": "Desktop LPBF: alternatives to FT-1's Zaber stages (eBay, open source, camera feedback)",
+      "desc": "**Do FT-1's two Zaber stages need to be Zabers?** The recoater stage is M1d (X-LSM150B-E03, about $3,000) and the build-piston stage is M2 (X-VSR20A-E01, about $3,000). Together they're over the card's $3,500 limit, so they need a requisition, and that pushes first coupons from about Jan 26 to about Feb 4 (issue 455). The question here is whether cheaper, faster-to-get options would do the job. That includes eBay, op",
+      "url": "https://github.com/vertical-cloud-lab/digital-alloy-lab/issues/483",
+      "date": "2026-12-17",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 4,
+      "repos": [
+        "vertical-cloud-lab/digital-alloy-lab"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7036722677",
+      "title": "Documento di riferimento: Google Workspace e alternative open source",
+      "desc": "Parte di #73 (fase C). Decisione di Fabio del 15/12/2026 (D-39): Microsoft 365 e Google Workspace sono i **due obiettivi iniziali** del programma. Gemello di #77. **Che cosa.** Documento di riferimento completo per **Google Workspace** (Gmail, Calendar, Drive, Docs/Sheets/Slides, Meet, Chat), con lo stesso metodo (#75) e la stessa ricerca sulle alternative di #77, perché le alternative sono in gran parte le stesse. *",
+      "url": "https://github.com/hermescenter/valutazionecomparativa/issues/78",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 2,
+      "repos": [
+        "hermescenter/valutazionecomparativa"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7107736025",
+      "title": "Add: Artёmio — Open-source alternative to Cluely and Otter.ai",
+      "desc": "### Project name Artёmio ### Link to its code https://github.com/avslyv/artemio ### Its website https://avslyv.github.io/getartemio/ ### Group None of these fit (a mod will choose) ### Closed apps it replaces Cluely, Final Round AI, Interview Coder, LockedIn AI, Otter.ai ### How much of the job does it do? Replaces fully: someone could switch and do the main job ### What's missing compared with the closed apps? _No r",
+      "url": "https://github.com/itsdestin/opensourceeverything/issues/12",
+      "date": "2026-12-18",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "itsdestin/opensourceeverything"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7083209539",
+      "title": "OpenWaka – An Open-Source Alternative to Viktor",
+      "desc": "Hi! I’m part of the OpenWaka team. We built OpenWaka as an open-source alternative to Viktor. OpenWaka is an AI employee your entire team can share in Slack, WhatsApp, Telegram or web chat. It connects to 1,700+ apps and 6,000+ external data APIs to complete business tasks, from competitor research and lead generation to financial reporting. Teams can share skills and company knowledge, customize the agent and deploy",
+      "url": "https://github.com/junaid33/opensource.builders/issues/627",
+      "date": "2026-12-17",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "junaid33/opensource.builders"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7077835779",
+      "title": "Reuse or integrate OpenTechHub (opentechhub.io) data: open-source alternatives, usefully and nicely",
+      "desc": "**What (Fabio, 17/12/2026).** Can we reuse the data of OpenTechHub (https://opentechhub.io/, \"Find Open Source Alternatives and Service-Providers who deliver them\") or integrate it in a useful and nice way? Note that `opentechub.io` (one h) does not resolve; the site is opentechhub.io. **What it seems to offer** (from the home page on 17/12, to be verified): - a hub of *Open Source Alternatives*, each likely mapped t",
+      "url": "https://github.com/hermescenter/eu-reuse-software-catalogue/issues/31",
+      "date": "2026-12-17",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "hermescenter/eu-reuse-software-catalogue"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7049678798",
+      "title": "Selezione delle alternative con criteri di software selection open source e registro delle scelte",
+      "desc": "Seguito di #82. Richiesta di Fabio del 16/12/2026: estendere a top 12 (fino a 20 se passano i criteri), scegliendo con **criteri propri della selezione di software open source**: adozione, aziende o fondazioni dietro, manutenibilità, sicurezza, comunità; niente soluzioni che esistono solo perché un bando le ha adottate. Il metodo e ogni scelta vanno **documentati in un registro**. **Piano** - [ ] metodo da quadri ric",
+      "url": "https://github.com/hermescenter/valutazionecomparativa/issues/85",
+      "date": "2026-12-16",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "hermescenter/valutazionecomparativa"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7020339136",
+      "title": "[Gap][enterprise]: Missing indigenous supply-chain/WMS, manufacturing MES, and open-source HRMS/CRM alternatives",
+      "desc": "**Category:** `enterprise` (9 included) **Currently Covered:** ERP/framework (`ERPNext`, `Frappe Framework`), accounting/GST (`TallyPrime`, `Vyapar`, `Zoho Books`), HR (`Darwinbox`, `Keka HR`), CRM (`Zoho CRM`), and support (`Freshdesk`). **What's Missing:** - **Ecosystem gaps:** **Open-source HRMS/payroll** tailored to Indian labour/PF/ESI laws, **indigenous warehouse/logistics WMS & manufacturing MES**, and **legal",
+      "url": "https://github.com/harvatechs/indic-software-index/issues/12",
+      "date": "2026-12-15",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 1,
+      "repos": [
+        "harvatechs/indic-software-index"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7152132542",
+      "title": "\"LocalThings\" (Home Assistant integration) is an open-source alternative to Samsung SmartThings cloud services",
+      "desc": "\"LocalThings\" is a self-hosted SmartThings-compatible server and provisioning tool for certain Wi‑Fi Direct Connected devices from Samsung: * https://github.com/mbillow/localthings LocalThings connects Home Assistant to Samsung washers, dryers, refrigerators, air conditioners, ovens and other appliances that work with the SmartThings app. It talks to each appliance on your local network. * https://www.opensourcealter",
+      "url": "https://github.com/alexgaoth/awesome-reverse-engineered/issues/139",
+      "date": "2026-12-21",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "alexgaoth/awesome-reverse-engineered"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7143351731",
+      "title": "Submit Clowd to OpenAlternative as an open-source alternative to LM Studio",
+      "desc": "[OpenAlternative](https://openalternative.co) is a directory of open-source alternatives to proprietary software. Its [LM Studio alternatives page](https://openalternative.co/alternatives/lm-studio) lists Jan, GPT4All, Cherry Studio, Ollama and others, and the site also has \"Built with Tauri\" and \"Built with Rust\" collections. Clowd, a Tauri and Rust desktop app for local models, is not listed yet. ## The list - **Di",
+      "url": "https://github.com/local-llm-net/clowd/issues/66",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "local-llm-net/clowd"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7135696728",
+      "title": "Post (slot Mon 2027-01-11): Palantir Foundry Open-Source Alternative: What It Covers and What It Doesn't",
+      "desc": "Filing gate ③: a task the maintainer directed — wave 5 (「按推荐前五篇」, 2026-12-20, PM session chat, from the seat's keyword-checked candidate list). Filed by the `repo:www.objectos.ai` seat, session `session_01FeA1nwBz1ohH65dvffUGKr`. **Priority: P2.** ## Slot **Mon 2027-01-11, `date: 2027-01-11`**. Merge on the slot day only. ## 维护者速读 写给在找 Palantir Foundry 开源替代的人：逐项对照 Foundry 公开页面上的能力，哪些开源 ObjectStack 覆盖、哪些不覆盖、哪些在开发中——不夸",
+      "url": "https://github.com/objectstack-ai/www.objectos.ai/issues/498",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "objectstack-ai/www.objectos.ai"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7116088720",
+      "title": "Add the open-source EDG frontend as an alternative to Clang",
+      "desc": "## Goal Bring the EDG C/C++ front end back to p3c as an alternative to Clang. EDG was ROSE's original frontend; REX removed it because it was closed source, and it is now open source. Builds can include Clang, EDG or both. When both are built, the frontend is chosen at run time. This is a long-term goal, not an immediate change. ## What's now available - **EDG.** [`edgcpp/compiler`](https://github.com/edgcpp/compiler",
+      "url": "https://github.com/ouankou/p3c/issues/15",
+      "date": "2026-12-19",
+      "kind": "GitHub",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "ouankou/p3c"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "gh-7131525818",
+      "title": "Revision needed: Spreadsheet Automation for Operations",
+      "desc": "missing_required_file",
+      "url": "https://github.com/nextatlas20/WorkshopStudio/issues/6",
+      "date": "2026-12-20",
+      "kind": "GitHub",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "nextatlas20/WorkshopStudio"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "hn-50891739",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "desc": "I’m Archit, and I created AgentJam ( https:&#x2F;&#x2F;agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=tOZc3SI-F5w I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It fel",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "date": "2026-12-14",
+      "kind": "Hacker News",
+      "query": "workflow automation",
+      "signals": 83,
+      "comments": 51,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "hn-50890033",
+      "title": "Show HN: Made A local CRM app called CabinCRM",
+      "desc": "Just another CRM, But you can have it locally on your Mac. You can track clients, deals, quotes, add companies, add followups, have reports and also a MCP server that you can connect your AI agents&#x2F;harness into and create many workflows using rules and autoamtions.",
+      "url": "https://news.ycombinator.com/item?id=50890033",
+      "date": "2026-12-14",
+      "kind": "Hacker News",
+      "query": "workflow automation",
+      "signals": 3,
+      "comments": 4,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "hn-50897093",
+      "title": "Show HN: Unc – Moving coding agents to a web app works surprisingly well",
+      "desc": "unc is a self-hosted PWA that runs coding and other tasks on Claude Code, Codex and OpenCode in docker containers or Kata VMs. A task runs as one agent or, if needed, as a team of 20 agents, with shared project memory, cross-harness comms, automatic plan and code review, and PR&#x2F;CI handling. There&#x27;s a simplified demo on GitHub and 2 more on unc.sh. Memory. Watching 3x150k explore subagents was a pain. What w",
+      "url": "https://news.ycombinator.com/item?id=50897093",
+      "date": "2026-12-14",
+      "kind": "Hacker News",
+      "query": "workflow automation",
+      "signals": 3,
+      "comments": 3,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "hn-50938463",
+      "title": "Show HN: 9lives – reuse E2E Playwright scenarios in native mobile with 2x speed",
+      "desc": "Hey all, I have built 9lives - e2e test automation framework that reuses the same Playwright scripts against web, native Android and native iOS workflows, while being up to 2x faster than Appium on Android, and uses 3x less token with local MCP connectivity. 9lives also always leaves traces and receipts on each test runs. This gives any agent 100% information how well the test is working on, and helps it to work much",
+      "url": "https://news.ycombinator.com/item?id=50938463",
+      "date": "2026-12-17",
+      "kind": "Hacker News",
+      "query": "workflow automation",
+      "signals": 2,
+      "comments": 1,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "hn-50909334",
+      "title": "Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor",
+      "desc": "Isolyn is an open-source execution engine, that provides single platform for executing WebAssembly and isolated linux workloads. The project focuses on a core architectural challenge: abstracting various execution runtimes while preserving their distinct security boundaries and isolation capabilities. Isolyn currently supports Wasmtime and gVisor, featuring policy-driven runtime selection, resource limits, cancellati",
+      "url": "https://news.ycombinator.com/item?id=50909334",
+      "date": "2026-12-15",
+      "kind": "Hacker News",
+      "query": "workflow automation",
+      "signals": 4,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "hn-50978406",
+      "title": "Ask HN: Anyone else losing track of projects across multiple accounts?",
+      "desc": "Hey everyone! While experimenting with free tiers of Codex, Antigravity, Railway, Render and other platforms, I ended up using multiple Google and GitHub accounts. Recently, after resetting my PC, I wanted to revisit an old project but couldn&#x27;t remember which account I used, where the repository was or its deployment URL. I&#x27;m thinking of building a platform that automatically discovers and organizes project",
+      "url": "https://news.ycombinator.com/item?id=50978406",
+      "date": "2026-12-20",
+      "kind": "Hacker News",
+      "query": "workflow automation",
+      "signals": 3,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "hn-50921867",
+      "title": "Show HN: Dssh – Durable SSH sessions with working agent forwarding",
+      "desc": "Due to slow Rust compilation times and long-running AI agents, I do most of my work on a beefy machine I ssh into rather than my laptop. That works great except for two things. Every time I suspended my laptop, I had to ssh back in and reattach tmux (I often have multiple terminal windows, each with a different tmux session). And ssh agent forwarding would fail inside those sessions, because the new connection gets a",
+      "url": "https://news.ycombinator.com/item?id=50921867",
+      "date": "2026-12-16",
+      "kind": "Hacker News",
+      "query": "workflow automation",
+      "signals": 2,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "hn-50955234",
+      "title": "Ask HN: Freshbooks Outage, and Alternatives",
+      "desc": "Freshbooks is down as of the morning of yesterday, 17 Dec, with only vague, noncommittal intimations that service may be restored by the weekend, possibly. The status page, https:&#x2F;&#x2F;status.freshbooks.com, gestures at the possibility of a &quot;security incident&quot;, with no substantive information whatsoever about the nature of the incident, whether data loss or breach has occurred, or, most importantly, a",
+      "url": "https://news.ycombinator.com/item?id=50955234",
+      "date": "2026-12-18",
+      "kind": "Hacker News",
+      "query": "PDF invoice",
+      "signals": 4,
+      "comments": 7,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "hn-50983673",
+      "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+      "desc": "Hello Hacker News, I wanted to share my theory on the future of SaaS and share a project I&#x27;ve been working on for the last year. It is a mixture of a hand-coded and a vibe-coded app. I&#x27;ve been looking at how much software has matured in the last decade and realized that it&#x27;s now possible to charge users exactly by their usage. When software as a service started, it was incredibly hard to measure the st",
+      "url": "https://news.ycombinator.com/item?id=50983673",
+      "date": "2026-12-21",
+      "kind": "Hacker News",
+      "query": "customer feedback",
+      "signals": 5,
+      "comments": 4,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "hn-50937923",
+      "title": "SWE at a Decision Point",
+      "desc": "We are now at a crossroad, philosophical crossroad where we have to choose between two philosophical approaches. Whether we still see code as a thing that needs to be understood or we adopt new approach were we see code as a blackbox and concentrate on poking it, seeing what comes out, and tweaking it based on feedback. Based on this decision every company needs to bring, different workflow changes will need to be im",
+      "url": "https://news.ycombinator.com/item?id=50937923",
+      "date": "2026-12-17",
+      "kind": "Hacker News",
+      "query": "customer feedback",
+      "signals": 2,
+      "comments": 6,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "hn-50967275",
+      "title": "Show HN: Your Website Through a Buyer's Eyes",
+      "desc": "We had buyers tell us they looked at our website and thought our product wasn&#x27;t for them. A double whammy for us. We don&#x27;t always think like a buyer, and we ship so often that our website is usually weeks behind. It turns out our customers, even the larger ones, had the same problem. So we built a feature that reads your public pages and tries to answer a few questions a buyer might ask. It was received wel",
+      "url": "https://news.ycombinator.com/item?id=50967275",
+      "date": "2026-12-19",
+      "kind": "Hacker News",
+      "query": "customer feedback",
+      "signals": 5,
+      "comments": 1,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "hn-50920909",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50920909",
+      "date": "2026-12-16",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 614,
+      "comments": 158,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50905062",
+      "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50905062",
+      "date": "2026-12-15",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 36,
+      "comments": 8,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50944265",
+      "title": "Show HN: A better open-source alternative of Readwise",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50944265",
+      "date": "2026-12-17",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 6,
+      "comments": 1,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50904331",
+      "title": "Show HN: Dropshelf – Open-source alternative to Claude Artifacts, for any agents",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50904331",
+      "date": "2026-12-15",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 5,
+      "comments": 1,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50967297",
+      "title": "Show HN: ResearchBook – Local, open-source NotebookLM alternative with MCP",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50967297",
+      "date": "2026-12-19",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 3,
+      "comments": 1,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50901733",
+      "title": "Freefall – Open-source alternative to OpenAI Skydive",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50901733",
+      "date": "2026-12-15",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 9,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50902613",
+      "title": "Opensky (An open-source alternative to OpenAI Skydive)",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50902613",
+      "date": "2026-12-15",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 2,
+      "comments": 1,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50966049",
+      "title": "Wednesday, a self-hosted, open-source alternative to monday.com",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50966049",
+      "date": "2026-12-19",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 5,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50948060",
+      "title": "Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50948060",
+      "date": "2026-12-18",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 3,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50938650",
+      "title": "Show HN: Cryzo – open-source Cursor alternative",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50938650",
+      "date": "2026-12-17",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 3,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50920880",
+      "title": "SQLNav - I built an open-source Navicat alternative for Linux and MacOS",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50920880",
+      "date": "2026-12-16",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 3,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "hn-50894229",
+      "title": "Open-source Facebook alternative signed up 98K users in just 3 days",
+      "desc": "Açıklama yok; kaynağı incele.",
+      "url": "https://news.ycombinator.com/item?id=50894229",
+      "date": "2026-12-14",
+      "kind": "Hacker News",
+      "query": "open source alternative",
+      "signals": 3,
+      "comments": 0,
+      "repos": [],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-193215554",
+      "title": "n8n-io/n8n",
+      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/n8n-io/n8n",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 214844,
+      "comments": 0,
+      "repos": [
+        "n8n-io/n8n"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-573661753",
+      "title": "activepieces/activepieces",
+      "desc": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/activepieces/activepieces",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 26225,
+      "comments": 0,
+      "repos": [
+        "activepieces/activepieces"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1418870339",
+      "title": "awap-platform/ai-native-workflow-automation-platform",
+      "desc": "AI-native, multi-tenant workflow automation platform: visual no-code designer, tasks & approvals, event-driven engine, and a LangGraph copilot. | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/awap-platform/ai-native-workflow-automation-platform",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 3,
+      "comments": 0,
+      "repos": [
+        "awap-platform/ai-native-workflow-automation-platform"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1279391906",
+      "title": "BradMoyetones/flux",
+      "desc": "Native desktop workflow automation: chain HTTP requests, data and WhatsApp messages, run or schedule them locally. Built with Tauri, Rust and React. | Lisans: GPL-3.0 | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/BradMoyetones/flux",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 1,
+      "comments": 0,
+      "repos": [
+        "BradMoyetones/flux"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1500680371",
+      "title": "thom1505/Enterprise-AI-Automation-Toolkit",
+      "desc": "Enterprise-AI-Automation-Toolkit for institutional knowledge retrieval, intelligent agents, workflow automation and responsible AI governance. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/thom1505/Enterprise-AI-Automation-Toolkit",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "thom1505/Enterprise-AI-Automation-Toolkit"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1505613414",
+      "title": "RitaAse/textilevision",
+      "desc": "Computer vision and image processing for textile design, creative workflow automation and digital asset preparation. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/RitaAse/textilevision",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "RitaAse/textilevision"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1496373095",
+      "title": "isabiressaad/isabiressaad",
+      "desc": "Sabir Essaad • AI & Automation Engineer | AI agents, document search and workflow automation | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/isabiressaad/isabiressaad",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "isabiressaad/isabiressaad"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1505659815",
+      "title": "vibhatsrivastava/ScriptFlow",
+      "desc": "PowerShell Script & Workflow Automation Platform | Lisans: Apache-2.0 | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/vibhatsrivastava/ScriptFlow",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "workflow automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "vibhatsrivastava/ScriptFlow"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "workflow automation"
+      ]
+    },
+    {
+      "id": "repo-1208975307",
+      "title": "ChardXBT/CS2-Marketplace-Trading-System",
+      "desc": "Python-based trading system for CS2 marketplaces, with automated buy orders, inventory management, price monitoring, and failure recovery. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/ChardXBT/CS2-Marketplace-Trading-System",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 16,
+      "comments": 0,
+      "repos": [
+        "ChardXBT/CS2-Marketplace-Trading-System"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "repo-1500371744",
+      "title": "Wat-sons/flightly",
+      "desc": "Personal flight price monitor - Terminal 02 | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/Wat-sons/flightly",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 1,
+      "comments": 0,
+      "repos": [
+        "Wat-sons/flightly"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "repo-1505666539",
+      "title": "murodkopolov-eng/akfa-price-monitoring",
+      "desc": "This repository shows the real time prices of Aluminium and PVC | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/murodkopolov-eng/akfa-price-monitoring",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "murodkopolov-eng/akfa-price-monitoring"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "repo-1342906392",
+      "title": "joao-victor-e-b/s25-prices",
+      "desc": "S25 Ultra refurb price monitor (BR) | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/joao-victor-e-b/s25-prices",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "joao-victor-e-b/s25-prices"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "repo-1479734278",
+      "title": "bddah/opencode-teamo-monitor",
+      "desc": "OpenCode plugins: TeamoRouter price monitoring with context-tiered pricing and a Pareto frontier (price vs quality) GUI panel | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/bddah/opencode-teamo-monitor",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "bddah/opencode-teamo-monitor"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "repo-1505616769",
+      "title": "matheusnext0159-create/CaliTCG",
+      "desc": "Open-source Pokémon TCG price monitoring and deal automation. | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/matheusnext0159-create/CaliTCG",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "matheusnext0159-create/CaliTCG"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "repo-1012378736",
+      "title": "steamMonitor/steamMonitor.github.io",
+      "desc": "steam-price-monitor-frontend | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/steamMonitor/steamMonitor.github.io",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "steamMonitor/steamMonitor.github.io"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "repo-1453534279",
+      "title": "Ritchie12233/flight-ticket",
+      "desc": "bug price monitor | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/Ritchie12233/flight-ticket",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "price monitoring",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Ritchie12233/flight-ticket"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "price monitoring"
+      ]
+    },
+    {
+      "id": "repo-742584496",
+      "title": "anirudhkille/ez-shop",
+      "desc": "A full-stack MERN e-commerce app with Stripe and cash-on-delivery checkout, PDF invoices, coupons and an admin dashboard. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/anirudhkille/ez-shop",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 2,
+      "comments": 0,
+      "repos": [
+        "anirudhkille/ez-shop"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "repo-1505681971",
+      "title": "samintegrates/invoice-to-json",
+      "desc": "Parse supplier PDF invoices into validated JSON/CSV via CLI & FastAPI—catches math mismatches, EU/US/INR formats, duplicates, and scanned PDFs. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/samintegrates/invoice-to-json",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "samintegrates/invoice-to-json"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "repo-1505420872",
+      "title": "Andrii2203/invoice-reader",
+      "desc": "PDF invoices to a table, in your browser. Files are not uploaded. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/Andrii2203/invoice-reader",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Andrii2203/invoice-reader"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "repo-1505608727",
+      "title": "ilyashablouski/invoice-pdf-automation-ultra",
+      "desc": "Google Apps Script that files Gmail PDF invoices in Drive, extracts text, parses billing dates, and logs them to a spreadsheet for accounting. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/ilyashablouski/invoice-pdf-automation-ultra",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "ilyashablouski/invoice-pdf-automation-ultra"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "repo-1367830850",
+      "title": "makmurphy69-cpu/MigaBuilder",
+      "desc": "66 free, open-source browser tools in one site: build websites, games, 3D games, cartoons, AI pictures, music, video, PDFs, invoices, floor plans, OCR, quizzes and more. No signup, your files stay in your browser. Available in English, Spanish, Arabic, Chinese and Kiswahili. Plain HTML/CSS/JS | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/makmurphy69-cpu/MigaBuilder",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "makmurphy69-cpu/MigaBuilder"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "repo-1495190789",
+      "title": "ddob-dev/Document-Simulator",
+      "desc": "Local AI assistant for automated PDF invoice processing | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/ddob-dev/Document-Simulator",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "ddob-dev/Document-Simulator"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "repo-1494215015",
+      "title": "chaitanyamore003/Blissora-Full-Stack-Salon-Appointment-Booking-System",
+      "desc": "Blissora is a full-stack salon appointment booking system featuring real-time availability, appointment management, role-based dashboards, Razorpay test payments, automated email reminders, PDF invoices, and customer reviews. Built with React, Node.js, Express, Sequelize, and TiDB. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/chaitanyamore003/Blissora-Full-Stack-Salon-Appointment-Booking-System",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "chaitanyamore003/Blissora-Full-Stack-Salon-Appointment-Booking-System"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "repo-1505359381",
+      "title": "mahadsheikh644-ui/invoiceai",
+      "desc": "Turns PDF invoices and receipt photos into a checked spreadsheet | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/mahadsheikh644-ui/invoiceai",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "PDF invoice",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "mahadsheikh644-ui/invoiceai"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "PDF invoice"
+      ]
+    },
+    {
+      "id": "repo-175963382",
+      "title": "GleapSDK/JavaScript-SDK",
+      "desc": "JavaScript and TypeScript SDK for Gleap, an Intercom alternative with AI customer support, live chat, in-app bug reporting and customer feedback. | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/GleapSDK/JavaScript-SDK",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 9,
+      "comments": 0,
+      "repos": [
+        "GleapSDK/JavaScript-SDK"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1505652943",
+      "title": "eddabob/automated_customer_feedback_triage_routing_agent",
+      "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/eddabob/automated_customer_feedback_triage_routing_agent",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "eddabob/automated_customer_feedback_triage_routing_agent"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1504403444",
+      "title": "SziNo/feedback-insights",
+      "desc": "AI-tagged customer feedback: filter, search and analyse trends with SQL (fictional demo data) | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/SziNo/feedback-insights",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "SziNo/feedback-insights"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1486802977",
+      "title": "Devansh23007/Customer-Feedback-Intelligence",
+      "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/Devansh23007/Customer-Feedback-Intelligence",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Devansh23007/Customer-Feedback-Intelligence"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1505627567",
+      "title": "fifi-fiona/launch-review-insight-tool",
+      "desc": "Turn scattered post-launch customer feedback into a checked, one-page insight brief. AI does the reading; the analyst makes the calls. | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/fifi-fiona/launch-review-insight-tool",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "fifi-fiona/launch-review-insight-tool"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1505552228",
+      "title": "Kanishka-Parate/Invoqe_Task4",
+      "desc": "Performed Sentiment Analysis on Amazon Fine Food Reviews using Python to classify customer feedback into positive, negative, and neutral sentiments. Applied text preprocessing, VADER analysis, word clouds, and data visualisation to identify customer opinions and review patterns. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/Kanishka-Parate/Invoqe_Task4",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Kanishka-Parate/Invoqe_Task4"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1474525134",
+      "title": "douaaKH/customer-feedback-intelligence",
+      "desc": "| Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/douaaKH/customer-feedback-intelligence",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "douaaKH/customer-feedback-intelligence"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1505476011",
+      "title": "safvansanukk10-lgtm/SIGN-RESTAURANT",
+      "desc": "Restaurant Customer Insights Dashboard using Microsoft Excel, analyzing customer feedback, dining preferences, payment methods, and customer satisfaction through data visualization. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/safvansanukk10-lgtm/SIGN-RESTAURANT",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "customer feedback",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "safvansanukk10-lgtm/SIGN-RESTAURANT"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "customer feedback"
+      ]
+    },
+    {
+      "id": "repo-1343438200",
+      "title": "rome-os/rome",
+      "desc": "A compounding agent OS for recursive agents. Also an open source alternative to Grok Bot and Meta's Muse. | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/rome-os/rome",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 1155,
+      "comments": 0,
+      "repos": [
+        "rome-os/rome"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1498392613",
+      "title": "ThinkFlowLab/openSkydive",
+      "desc": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux. | Lisans: Apache-2.0 | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/ThinkFlowLab/openSkydive",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 203,
+      "comments": 0,
+      "repos": [
+        "ThinkFlowLab/openSkydive"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1258944375",
+      "title": "Amal-David/pagecast",
+      "desc": "Open publish button for coding agents — preview and publish HTML, Markdown, and static mini apps to your own Cloudflare Pages account. Free, open-source alternative to Claude Artifacts and Codex Sites. Works with Pi, OpenCode, Command Code, Amp, Codex, Claude Code. | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/Amal-David/pagecast",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 193,
+      "comments": 0,
+      "repos": [
+        "Amal-David/pagecast"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1188609851",
+      "title": "janwilmake/openpolsia",
+      "desc": "OpenPolsia / Firmkit: an open-source alternative to Polsia. Your own AI starts and runs a company with you: website, apps, email, domain, payments, social. | Lisans: AGPL-3.0 | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/janwilmake/openpolsia",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 63,
+      "comments": 0,
+      "repos": [
+        "janwilmake/openpolsia"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1192013932",
+      "title": "onmyway133/awesome-open-source-alternatives",
+      "desc": "A curated list of open source alternatives to popular SaaS | Lisans: Belirsiz | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/onmyway133/awesome-open-source-alternatives",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 10,
+      "comments": 0,
+      "repos": [
+        "onmyway133/awesome-open-source-alternatives"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1479042325",
+      "title": "sumamakhan761/tryinstance",
+      "desc": "The open source alternative to Manychat, designed for AI | Lisans: AGPL-3.0 | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/sumamakhan761/tryinstance",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 2,
+      "comments": 0,
+      "repos": [
+        "sumamakhan761/tryinstance"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1503838196",
+      "title": "aliaftab-tech/Flare",
+      "desc": "Open-source alternative to OpenAI Skydive built natively for Windows 10/11. Hands-free voice & screen AI desktop agent supporting free cloud models (Gemini, NVIDIA NIM, Groq, OpenRouter) and local Ollama. | Lisans: NOASSERTION | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/aliaftab-tech/Flare",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "aliaftab-tech/Flare"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1503728499",
+      "title": "windowsxpchan/signme",
+      "desc": "The free, open-source alternative to DocuSign for Nextcloud: request, sign and verify PDFs in your own cloud. | Lisans: MIT | Son kod gönderimi: 2026-12-21",
+      "url": "https://github.com/windowsxpchan/signme",
+      "date": "2026-12-21",
+      "kind": "GitHub Deposu",
+      "query": "open source alternative",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "windowsxpchan/signme"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "open source alternative"
+      ]
+    },
+    {
+      "id": "repo-1482494687",
+      "title": "LongNguyen1806/AI-office-assistant",
+      "desc": "AI Office Assistant is an AI-powered Microsoft Office add-in that integrates Antigravity CLI and Claude Code CLI to assist with document editing, spreadsheet automation, and everyday office tasks using your own AI accounts. | Lisans: MIT | Son kod gönderimi: 2026-12-16",
+      "url": "https://github.com/LongNguyen1806/AI-office-assistant",
+      "date": "2026-12-16",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 1,
+      "comments": 0,
+      "repos": [
+        "LongNguyen1806/AI-office-assistant"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1504851355",
+      "title": "aseldon149/SpreadsheetAutomation",
+      "desc": "Python Spreadsheet Automation Menu | Lisans: Belirsiz | Son kod gönderimi: 2026-12-20",
+      "url": "https://github.com/aseldon149/SpreadsheetAutomation",
+      "date": "2026-12-20",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "aseldon149/SpreadsheetAutomation"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1256376985",
+      "title": "neuraaak/Flash-Excel",
+      "desc": "A fast and intuitive Python tool for high-performance Excel file manipulation and spreadsheet automation. | Lisans: MIT | Son kod gönderimi: 2026-12-19",
+      "url": "https://github.com/neuraaak/Flash-Excel",
+      "date": "2026-12-19",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "neuraaak/Flash-Excel"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1502773170",
+      "title": "ekanemlawrencetech-prog/logicfast-day2-data-cleaning-automation",
+      "desc": "LogicFast AI Automation Internship – Day 2: Data Cleaning & Spreadsheet Automation | Lisans: Belirsiz | Son kod gönderimi: 2026-12-19",
+      "url": "https://github.com/ekanemlawrencetech-prog/logicfast-day2-data-cleaning-automation",
+      "date": "2026-12-19",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "ekanemlawrencetech-prog/logicfast-day2-data-cleaning-automation"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1356084402",
+      "title": "sousa2008/spreadsheet-automation-tool",
+      "desc": "Script em Google Apps Script desenvolvido durante meu estágio para automatizar diversos processos e otimizar o fluxo de trabalho. Utilizado para acompanhar meus novos aprendizados, com novas funcionalidades sempre sendo adicionadas | Lisans: Belirsiz | Son kod gönderimi: 2026-12-18",
+      "url": "https://github.com/sousa2008/spreadsheet-automation-tool",
+      "date": "2026-12-18",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "sousa2008/spreadsheet-automation-tool"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1386903408",
+      "title": "camilagrandinii/expenses-spreadsheet-automation",
+      "desc": "Automação que envia texto selecionado no Bloco de Notas do iPhone direto para planilha de gastos, com categorização automática e conversão de moeda estrangeira (EUR/USD/TRY) para BRL. | Lisans: Belirsiz | Son kod gönderimi: 2026-12-17",
+      "url": "https://github.com/camilagrandinii/expenses-spreadsheet-automation",
+      "date": "2026-12-17",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "camilagrandinii/expenses-spreadsheet-automation"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    },
+    {
+      "id": "repo-1496701677",
+      "title": "Wewake257/Self-Healing-Spreadsheet-Automation-Engine",
+      "desc": "Spreadsheet-Sentinel: Self-Healing Data Hygiene & RapidFuzz Multi-Table Reconciliation Engine (Python, Streamlit, OpenPyXL) | Lisans: Belirsiz | Son kod gönderimi: 2026-12-14",
+      "url": "https://github.com/Wewake257/Self-Healing-Spreadsheet-Automation-Engine",
+      "date": "2026-12-14",
+      "kind": "GitHub Deposu",
+      "query": "spreadsheet automation",
+      "signals": 0,
+      "comments": 0,
+      "repos": [
+        "Wewake257/Self-Healing-Spreadsheet-Automation-Engine"
+      ],
+      "cat": "Hizmet",
+      "rating": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 0,
+      "model": "Müşteri talebi ve ödeme isteği ayrıca doğrulanmalı.",
+      "queries": [
+        "spreadsheet automation"
+      ]
+    }
+  ],
+  "opportunities": [],
+  "note": "Etkileşim ve lisans bilgileri kaynak sinyalidir; ödeme isteği veya ticari kullanım izni doğrulanmadı. ChatGPT raporu değildir."
+}
