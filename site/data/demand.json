@@ -1,15 +1,16 @@
 {
   "schema": "moneyradar-demand-v1",
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T15:55:10.793102+03:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:38:39.167747+03:00",
   "candidates": [],
-  "scanned": 187,
-  "eligible": 5,
-  "duplicates": 5,
+  "scanned": 222,
+  "eligible": 2,
+  "duplicates": 2,
   "limited": 0,
   "rejected": {
-    "weak_intent": 145,
-    "irrelevant": 37
+    "weak_intent": 167,
+    "irrelevant": 47,
+    "technical_or_promo": 6
   },
   "history_count": 7,
   "status": [
@@ -17,20 +18,20 @@
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 10,
+      "scanned": 12,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 9
+        "weak_intent": 11
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 12,
+      "scanned": 15,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 11,
+        "weak_intent": 14,
         "irrelevant": 1
       }
     },
@@ -111,30 +112,29 @@
       "source": "Hacker News",
       "term": "spreadsheet alternative",
       "ok": true,
-      "scanned": 1,
+      "scanned": 0,
       "eligible": 0,
-      "rejected": {
-        "weak_intent": 1
-      }
+      "rejected": {}
     },
     {
       "source": "Hacker News",
       "term": "looking for a service",
       "ok": true,
-      "scanned": 9,
+      "scanned": 12,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 9
+        "weak_intent": 12
       }
     },
     {
       "source": "Hacker News",
       "term": "any recommendations",
       "ok": true,
-      "scanned": 4,
+      "scanned": 6,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 4
+        "irrelevant": 1,
+        "weak_intent": 5
       }
     },
     {
@@ -247,11 +247,9 @@
       "source": "Hacker News",
       "term": "job costing manual",
       "ok": true,
-      "scanned": 1,
+      "scanned": 0,
       "eligible": 0,
-      "rejected": {
-        "weak_intent": 1
-      }
+      "rejected": {}
     },
     {
       "source": "Hacker News",
@@ -697,9 +695,11 @@
       "source": "Hacker News",
       "term": "audit trail looking for",
       "ok": true,
-      "scanned": 0,
+      "scanned": 1,
       "eligible": 0,
-      "rejected": {}
+      "rejected": {
+        "weak_intent": 1
+      }
     },
     {
       "source": "Hacker News",
@@ -815,52 +815,13 @@
     },
     {
       "source": "GitHub",
-      "term": "job costing",
-      "ok": true,
-      "scanned": 2,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 2
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "change orders",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 10,
-        "irrelevant": 10
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "attendance tracking",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 3,
-      "rejected": {
-        "weak_intent": 17
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "course scheduling",
-      "ok": true,
-      "scanned": 0,
-      "eligible": 0,
-      "rejected": {}
-    },
-    {
-      "source": "GitHub",
       "term": "lease renewal",
       "ok": true,
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 12,
-        "weak_intent": 8
+        "irrelevant": 13,
+        "weak_intent": 7
       }
     },
     {
@@ -870,8 +831,8 @@
       "scanned": 6,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 2,
-        "weak_intent": 4
+        "irrelevant": 3,
+        "weak_intent": 3
       }
     },
     {
@@ -889,8 +850,53 @@
       "scanned": 16,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 5,
-        "weak_intent": 11
+        "weak_intent": 11,
+        "irrelevant": 5
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "client onboarding",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "irrelevant": 3,
+        "weak_intent": 14,
+        "technical_or_promo": 3
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "proposal approval",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "technical_or_promo": 3,
+        "weak_intent": 6,
+        "irrelevant": 11
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "quality inspection",
+      "ok": true,
+      "scanned": 8,
+      "eligible": 0,
+      "rejected": {
+        "irrelevant": 3,
+        "weak_intent": 5
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "inventory reconciliation",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 20
       }
     }
   ],
