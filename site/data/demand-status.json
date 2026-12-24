@@ -1,43 +1,47 @@
 {
-  "date": "2026-12-23",
-  "checked_at": "2026-12-23T15:15:26.128270+03:00",
+  "date": "2026-12-24",
+  "checked_at": "2026-12-24T15:23:13.976523+03:00",
   "status": [
     {
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 14,
+      "scanned": 16,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 13
+        "weak_intent": 15
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 6,
+      "scanned": 16,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 6
+        "weak_intent": 14,
+        "technical_or_promo": 1,
+        "irrelevant": 1
       }
     },
     {
       "source": "Hacker News",
       "term": "recommend a tool",
       "ok": true,
-      "scanned": 0,
+      "scanned": 1,
       "eligible": 0,
-      "rejected": {}
+      "rejected": {
+        "weak_intent": 1
+      }
     },
     {
       "source": "Hacker News",
       "term": "would pay",
       "ok": true,
       "scanned": 30,
-      "eligible": 0,
+      "eligible": 1,
       "rejected": {
-        "weak_intent": 29,
+        "weak_intent": 28,
         "technical_or_promo": 1
       }
     },
@@ -45,10 +49,10 @@
       "source": "Hacker News",
       "term": "too expensive",
       "ok": true,
-      "scanned": 6,
+      "scanned": 7,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 6
+        "weak_intent": 7
       }
     },
     {
@@ -65,21 +69,21 @@
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 20,
+      "scanned": 22,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 15,
-        "irrelevant": 4
+        "weak_intent": 16,
+        "irrelevant": 5
       }
     },
     {
       "source": "Hacker News",
       "term": "how do you track",
       "ok": true,
-      "scanned": 10,
+      "scanned": 11,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 8,
+        "weak_intent": 9,
         "irrelevant": 2
       }
     },
@@ -105,21 +109,21 @@
       "source": "Hacker News",
       "term": "looking for a service",
       "ok": true,
-      "scanned": 15,
+      "scanned": 16,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 15
+        "weak_intent": 16
       }
     },
     {
       "source": "Hacker News",
       "term": "any recommendations",
       "ok": true,
-      "scanned": 5,
+      "scanned": 7,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 1,
-        "weak_intent": 4
+        "weak_intent": 6,
+        "irrelevant": 1
       }
     },
     {
@@ -798,51 +802,6 @@
     },
     {
       "source": "GitHub",
-      "term": "client onboarding",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 15,
-        "irrelevant": 2,
-        "technical_or_promo": 3
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "proposal approval",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "irrelevant": 10,
-        "weak_intent": 9,
-        "technical_or_promo": 1
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "quality inspection",
-      "ok": true,
-      "scanned": 14,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 10,
-        "irrelevant": 4
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "inventory reconciliation",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 20
-      }
-    },
-    {
-      "source": "GitHub",
       "term": "caption editing",
       "ok": true,
       "scanned": 5,
@@ -859,20 +818,20 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 12,
+        "irrelevant": 13,
         "technical_or_promo": 3,
-        "weak_intent": 5
+        "weak_intent": 4
       }
     },
     {
       "source": "GitHub",
       "term": "barcode scanning",
       "ok": true,
-      "scanned": 14,
+      "scanned": 16,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 3,
-        "irrelevant": 11
+        "irrelevant": 12,
+        "weak_intent": 4
       }
     },
     {
@@ -882,8 +841,56 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 14,
-        "weak_intent": 6
+        "technical_or_promo": 2,
+        "irrelevant": 15,
+        "weak_intent": 3
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "service dispatch",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 11,
+        "irrelevant": 8,
+        "technical_or_promo": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "work orders",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 18,
+        "technical_or_promo": 2
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "document retention",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "irrelevant": 4,
+        "weak_intent": 15,
+        "technical_or_promo": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "audit trail",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 14,
+        "irrelevant": 5,
+        "technical_or_promo": 1
       }
     }
   ]
