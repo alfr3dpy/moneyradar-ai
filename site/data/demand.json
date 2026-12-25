@@ -1,16 +1,16 @@
 {
   "schema": "moneyradar-demand-v1",
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:43:59.236076+03:00",
+  "generated_at": "2026-12-25T15:09:15.668118+03:00",
   "candidates": [],
   "scanned": 202,
   "eligible": 3,
   "duplicates": 3,
   "limited": 0,
   "rejected": {
-    "weak_intent": 155,
-    "irrelevant": 39,
-    "technical_or_promo": 5
+    "weak_intent": 154,
+    "irrelevant": 38,
+    "technical_or_promo": 7
   },
   "history_count": 8,
   "status": [
@@ -828,8 +828,8 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 18,
-        "technical_or_promo": 2
+        "weak_intent": 17,
+        "technical_or_promo": 3
       }
     },
     {
@@ -839,8 +839,8 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 6,
-        "weak_intent": 14
+        "weak_intent": 15,
+        "irrelevant": 5
       }
     },
     {
@@ -850,9 +850,9 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 13,
-        "irrelevant": 5,
-        "technical_or_promo": 2
+        "technical_or_promo": 3,
+        "weak_intent": 12,
+        "irrelevant": 5
       }
     },
     {
