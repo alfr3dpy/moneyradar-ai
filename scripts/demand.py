@@ -166,4 +166,10 @@ def main():
       history_count=len(history),status=status,note="Gerçek kaynak ifadeleri, ticari talep veya doğrulanmış ödeme değildir. Başlıklar kaynak dilindedir. Yeni kanıt yoksa liste boş kalır.")
     write_json(DATA/"demand-history.json",history);write_json(DATA/"demand.json",report)
     print(json.dumps({**{k:report[k] for k in ("date","scanned","eligible","duplicates","limited","rejected")},"published":len(selected),"queries_ok":sum(x["ok"] for x in status)},ensure_ascii=False))
-if __name__=="__main__":main()
+if __name__=="__main__":
+    try:
+        import world
+        world.main()
+    except Exception as exc:
+        print("Dünya gündemi yenilenemedi:",type(exc).__name__)
+    main()
