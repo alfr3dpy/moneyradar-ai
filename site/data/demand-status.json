@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-24",
-  "checked_at": "2026-12-24T15:23:13.976523+03:00",
+  "date": "2026-12-25",
+  "checked_at": "2026-12-25T12:43:59.236076+03:00",
   "status": [
     {
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 16,
+      "scanned": 12,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 15
+        "weak_intent": 11
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 16,
+      "scanned": 11,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 14,
-        "technical_or_promo": 1,
+        "weak_intent": 10,
         "irrelevant": 1
       }
     },
@@ -41,18 +40,17 @@
       "scanned": 30,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 28,
-        "technical_or_promo": 1
+        "weak_intent": 29
       }
     },
     {
       "source": "Hacker News",
       "term": "too expensive",
       "ok": true,
-      "scanned": 7,
+      "scanned": 4,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 7
+        "weak_intent": 4
       }
     },
     {
@@ -69,21 +67,21 @@
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 22,
+      "scanned": 16,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 16,
-        "irrelevant": 5
+        "weak_intent": 12,
+        "irrelevant": 3
       }
     },
     {
       "source": "Hacker News",
       "term": "how do you track",
       "ok": true,
-      "scanned": 11,
+      "scanned": 7,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 9,
+        "weak_intent": 5,
         "irrelevant": 2
       }
     },
@@ -109,10 +107,10 @@
       "source": "Hacker News",
       "term": "looking for a service",
       "ok": true,
-      "scanned": 16,
+      "scanned": 9,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 16
+        "weak_intent": 9
       }
     },
     {
@@ -802,60 +800,13 @@
     },
     {
       "source": "GitHub",
-      "term": "caption editing",
-      "ok": true,
-      "scanned": 5,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 1,
-        "irrelevant": 4
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "accessible forms",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "irrelevant": 13,
-        "technical_or_promo": 3,
-        "weak_intent": 4
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "barcode scanning",
-      "ok": true,
-      "scanned": 16,
-      "eligible": 0,
-      "rejected": {
-        "irrelevant": 12,
-        "weak_intent": 4
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "stock count",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "technical_or_promo": 2,
-        "irrelevant": 15,
-        "weak_intent": 3
-      }
-    },
-    {
-      "source": "GitHub",
       "term": "service dispatch",
       "ok": true,
-      "scanned": 20,
+      "scanned": 19,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 11,
-        "irrelevant": 8,
-        "technical_or_promo": 1
+        "weak_intent": 12,
+        "irrelevant": 7
       }
     },
     {
@@ -876,9 +827,8 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 4,
-        "weak_intent": 15,
-        "technical_or_promo": 1
+        "irrelevant": 6,
+        "weak_intent": 14
       }
     },
     {
@@ -888,10 +838,46 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 14,
+        "weak_intent": 13,
         "irrelevant": 5,
-        "technical_or_promo": 1
+        "technical_or_promo": 2
       }
+    },
+    {
+      "source": "GitHub",
+      "term": "royalty tracking",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "GitHub",
+      "term": "content approval",
+      "ok": true,
+      "scanned": 20,
+      "eligible": 0,
+      "rejected": {
+        "technical_or_promo": 1,
+        "irrelevant": 13,
+        "weak_intent": 6
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "donor reporting",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
+    },
+    {
+      "source": "GitHub",
+      "term": "volunteer scheduling",
+      "ok": true,
+      "scanned": 0,
+      "eligible": 0,
+      "rejected": {}
     }
   ]
 }
