@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "checked_at": "2026-12-25T15:09:15.668118+03:00",
+  "date": "2026-12-26",
+  "checked_at": "2026-12-26T13:45:10.670469+03:00",
   "status": [
     {
       "source": "Hacker News",
@@ -16,10 +16,10 @@
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 11,
+      "scanned": 12,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 10,
+        "weak_intent": 11,
         "irrelevant": 1
       }
     },
@@ -40,7 +40,8 @@
       "scanned": 30,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 29
+        "weak_intent": 28,
+        "irrelevant": 1
       }
     },
     {
@@ -67,11 +68,11 @@
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 16,
+      "scanned": 18,
       "eligible": 1,
       "rejected": {
         "weak_intent": 12,
-        "irrelevant": 3
+        "irrelevant": 5
       }
     },
     {
@@ -117,10 +118,10 @@
       "source": "Hacker News",
       "term": "any recommendations",
       "ok": true,
-      "scanned": 7,
+      "scanned": 6,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 6,
+        "weak_intent": 5,
         "irrelevant": 1
       }
     },
@@ -730,9 +731,11 @@
       "source": "Hacker News",
       "term": "content approval looking for",
       "ok": true,
-      "scanned": 0,
+      "scanned": 1,
       "eligible": 0,
-      "rejected": {}
+      "rejected": {
+        "irrelevant": 1
+      }
     },
     {
       "source": "Hacker News",
@@ -800,51 +803,6 @@
     },
     {
       "source": "GitHub",
-      "term": "service dispatch",
-      "ok": true,
-      "scanned": 19,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 12,
-        "irrelevant": 7
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "work orders",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 17,
-        "technical_or_promo": 3
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "document retention",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "weak_intent": 15,
-        "irrelevant": 5
-      }
-    },
-    {
-      "source": "GitHub",
-      "term": "audit trail",
-      "ok": true,
-      "scanned": 20,
-      "eligible": 0,
-      "rejected": {
-        "technical_or_promo": 3,
-        "weak_intent": 12,
-        "irrelevant": 5
-      }
-    },
-    {
-      "source": "GitHub",
       "term": "royalty tracking",
       "ok": true,
       "scanned": 0,
@@ -858,9 +816,9 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
+        "irrelevant": 12,
         "technical_or_promo": 1,
-        "irrelevant": 13,
-        "weak_intent": 6
+        "weak_intent": 7
       }
     },
     {
@@ -878,6 +836,50 @@
       "scanned": 0,
       "eligible": 0,
       "rejected": {}
+    },
+    {
+      "source": "GitHub",
+      "term": "shipping label",
+      "ok": true,
+      "scanned": 10,
+      "eligible": 0,
+      "rejected": {
+        "irrelevant": 7,
+        "weak_intent": 2,
+        "technical_or_promo": 1
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "returns management",
+      "ok": true,
+      "scanned": 9,
+      "eligible": 0,
+      "rejected": {
+        "irrelevant": 4,
+        "weak_intent": 5
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "clinic scheduling",
+      "ok": true,
+      "scanned": 2,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 2
+      }
+    },
+    {
+      "source": "GitHub",
+      "term": "patient intake",
+      "ok": true,
+      "scanned": 5,
+      "eligible": 0,
+      "rejected": {
+        "weak_intent": 4,
+        "irrelevant": 1
+      }
     }
   ]
 }
