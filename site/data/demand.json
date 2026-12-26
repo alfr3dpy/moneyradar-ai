@@ -1,15 +1,16 @@
 {
   "schema": "moneyradar-demand-v1",
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T13:45:10.670469+03:00",
+  "generated_at": "2026-12-26T14:38:53.752413+03:00",
   "candidates": [],
-  "scanned": 152,
+  "scanned": 153,
   "eligible": 3,
   "duplicates": 3,
   "limited": 0,
   "rejected": {
-    "weak_intent": 111,
-    "irrelevant": 36,
+    "weak_intent": 112,
+    "irrelevant": 35,
+    "old_theme": 1,
     "technical_or_promo": 2
   },
   "history_count": 8,
@@ -18,20 +19,20 @@
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 12,
+      "scanned": 13,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 11
+        "weak_intent": 12
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 12,
+      "scanned": 13,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 11,
+        "weak_intent": 12,
         "irrelevant": 1
       }
     },
@@ -828,9 +829,10 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
+        "old_theme": 1,
         "irrelevant": 12,
         "technical_or_promo": 1,
-        "weak_intent": 7
+        "weak_intent": 6
       }
     },
     {
@@ -853,10 +855,10 @@
       "source": "GitHub",
       "term": "shipping label",
       "ok": true,
-      "scanned": 10,
+      "scanned": 9,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 7,
+        "irrelevant": 6,
         "weak_intent": 2,
         "technical_or_promo": 1
       }

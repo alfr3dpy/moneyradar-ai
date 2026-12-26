@@ -1,25 +1,25 @@
 {
   "date": "2026-12-26",
-  "checked_at": "2026-12-26T13:45:10.670469+03:00",
+  "checked_at": "2026-12-26T14:38:53.752413+03:00",
   "status": [
     {
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 12,
+      "scanned": 13,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 11
+        "weak_intent": 12
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 12,
+      "scanned": 13,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 11,
+        "weak_intent": 12,
         "irrelevant": 1
       }
     },
@@ -816,9 +816,10 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
+        "old_theme": 1,
         "irrelevant": 12,
         "technical_or_promo": 1,
-        "weak_intent": 7
+        "weak_intent": 6
       }
     },
     {
@@ -841,10 +842,10 @@
       "source": "GitHub",
       "term": "shipping label",
       "ok": true,
-      "scanned": 10,
+      "scanned": 9,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 7,
+        "irrelevant": 6,
         "weak_intent": 2,
         "technical_or_promo": 1
       }
