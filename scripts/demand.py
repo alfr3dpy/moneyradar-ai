@@ -112,6 +112,13 @@ def get_candidates(day,fetch=get,workers=4):
         for x in batch:rows.setdefault(x["id"],x)
     return list(rows.values()),statuses
 def related(a,b):
+    if "url_hash" in b:
+        if hashlib.sha256(str(a.get("url","")).encode()).hexdigest()==b["url_hash"]:return True
+        left={hashlib.sha256(t.encode()).hexdigest() for t in words(a["title"])}
+        right=set(b.get("token_hashes",[]))
+        if not left or not right:return False
+        common=len(left&right)
+        return common>=2 and (common/len(left|right)>=.60 or (min(len(left),len(right))>=3 and common/min(len(left),len(right))>=.85))
     return a.get("url")==b.get("url") or fingerprint(a["title"])==fingerprint(b.get("title","")) or similar(a["title"],b.get("title",""))
 def rank(row):
     try:comments=min(12,max(0,int(row.get("comments") or 0)))
@@ -157,7 +164,7 @@ def main():
     write_json(DATA/"demand-status.json",dict(date=str(day),checked_at=now.isoformat(),status=status))
     if not any(x["ok"] for x in status):
         print("All demand queries failed; last successful report preserved");return
-    selected,history,dupes,limited=select(rows,day,read_list(DATA/"demand-history.json"),read_list(DATA/"discovery-history.json"))
+    selected,history,dupes,limited=select(rows,day,read_list(DATA/"demand-history.json"),read_list(DATA/"discovery-history.json")+read_list(DATA/"reddit-history.json"))
     rejected={}
     for s in status:
         for k,n in s.get("rejected",{}).items():rejected[k]=rejected.get(k,0)+n
@@ -173,3 +180,4 @@ if __name__=="__main__":
     except Exception as exc:
         print("Dünya gündemi yenilenemedi:",type(exc).__name__)
     main()
+

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/**', 'tests/**', 'site/**', '.github/workflows/moneyradar.yml']
+    paths: ['scripts/**', 'tests/**', 'site/**', 'requirements-reddit.txt', '.gitignore', '.github/workflows/moneyradar.yml']
 concurrency:
   group: moneyradar-cloud
   cancel-in-progress: false
@@ -37,11 +37,25 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/demand.py
+      - name: Reddit API istemcisi (onaylı erişim)
+        if: vars.REDDIT_APPROVED == 'true'
+        continue-on-error: true
+        run: python3 -m pip install -r requirements-reddit.txt
+      - name: Reddit günlük forum taraması
+        env:
+          REDDIT_APPROVED: ${{ vars.REDDIT_APPROVED }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
+        run: python3 scripts/reddit_feed.py
       - name: Arşivi kaydet
         run: |
           git config user.name 'moneyradar-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/data
+          if git diff --cached --name-only | grep -Fxq site/data/reddit-report.json; then
+            echo "Reddit report must not enter Git history"; exit 1
+          fi
           if ! git diff --cached --quiet; then
             git commit -m 'MoneyRadar: kaynak arşivi'
             git push
@@ -66,3 +80,4 @@ jobs:
       - name: GitHub Pages yayınla
         id: deployment
         uses: actions/deploy-pages@v4
+
