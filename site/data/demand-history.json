@@ -182,5 +182,28 @@
       "competition_search": "https://www.google.com/search?q=anthropic%20doesn%20forever%20tell%20software%20pricing",
       "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
     }
+  },
+  {
+    "published": "2026-12-30",
+    "url": "https://news.ycombinator.com/item?id=51107971",
+    "title": "Hacker News needs to urgently implement multifactor authentication",
+    "candidate": {
+      "id": "hn-51107971",
+      "url": "https://news.ycombinator.com/item?id=51107971",
+      "title": "Hacker News needs to urgently implement multifactor authentication",
+      "desc": "Seems very few want any additional fuctionality out of Hacker News. When I made a thread about it, it saw little traction. Yeah. But security is very pressing. In this era of AI-accelerated hacking and instant malware, proving that a given user is a given user is even more important than before, and very few can project how much more of a height this vulnerability wave can achieve before we see meaningful declines. GitHub has already mandated compulsory MFA for specific group over three years ago , with other corporation following. A policy of companies mandating that a majority of their employees have to adopt MFA for every account they use ",
+      "date": "2026-12-29",
+      "project": "",
+      "comments": 8,
+      "kind": "Hacker News",
+      "term": "would pay",
+      "sector": "Serbest keşif",
+      "payment_language": false,
+      "payment_verified": false,
+      "type": "Çözüm arayışı",
+      "repo_search": "https://github.com/search?type=repositories&q=authentication%20hacker%20implement%20multifactor%20news",
+      "competition_search": "https://www.google.com/search?q=authentication%20hacker%20implement%20multifactor%20news%20software%20pricing",
+      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
+    }
   }
 ]
