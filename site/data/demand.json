@@ -1,7 +1,7 @@
 {
   "schema": "moneyradar-demand-v1",
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T01:12:52.931348+03:00",
+  "generated_at": "2026-12-30T15:47:07.618238+03:00",
   "candidates": [
     {
       "id": "hn-51107971",
@@ -22,14 +22,14 @@
       "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
     }
   ],
-  "scanned": 270,
+  "scanned": 274,
   "eligible": 3,
-  "duplicates": 2,
+  "duplicates": 3,
   "limited": 0,
   "rejected": {
-    "weak_intent": 191,
+    "weak_intent": 193,
     "technical_or_promo": 6,
-    "irrelevant": 70
+    "irrelevant": 72
   },
   "history_count": 9,
   "status": [
@@ -37,20 +37,20 @@
       "source": "Hacker News",
       "term": "looking for software",
       "ok": true,
-      "scanned": 21,
+      "scanned": 22,
       "eligible": 1,
       "rejected": {
-        "weak_intent": 20
+        "weak_intent": 21
       }
     },
     {
       "source": "Hacker News",
       "term": "looking for a tool",
       "ok": true,
-      "scanned": 16,
+      "scanned": 17,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 14,
+        "weak_intent": 15,
         "technical_or_promo": 1,
         "irrelevant": 1
       }
@@ -99,11 +99,11 @@
       "source": "Hacker News",
       "term": "how do you manage",
       "ok": true,
-      "scanned": 17,
+      "scanned": 18,
       "eligible": 1,
       "rejected": {
+        "weak_intent": 13,
         "technical_or_promo": 1,
-        "weak_intent": 12,
         "irrelevant": 3
       }
     },
@@ -140,10 +140,10 @@
       "source": "Hacker News",
       "term": "looking for a service",
       "ok": true,
-      "scanned": 13,
+      "scanned": 14,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 13
+        "weak_intent": 14
       }
     },
     {
@@ -872,11 +872,11 @@
       "source": "GitHub",
       "term": "quality inspection",
       "ok": true,
-      "scanned": 17,
+      "scanned": 16,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 6,
-        "weak_intent": 10,
+        "irrelevant": 7,
+        "weak_intent": 8,
         "technical_or_promo": 1
       }
     },
@@ -884,10 +884,10 @@
       "source": "GitHub",
       "term": "inventory reconciliation",
       "ok": true,
-      "scanned": 18,
+      "scanned": 17,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 18
+        "weak_intent": 17
       }
     },
     {
@@ -916,11 +916,11 @@
       "source": "GitHub",
       "term": "barcode scanning",
       "ok": true,
-      "scanned": 16,
+      "scanned": 18,
       "eligible": 0,
       "rejected": {
-        "irrelevant": 11,
-        "weak_intent": 5
+        "weak_intent": 6,
+        "irrelevant": 12
       }
     },
     {
@@ -930,8 +930,8 @@
       "scanned": 20,
       "eligible": 0,
       "rejected": {
-        "weak_intent": 6,
-        "irrelevant": 14
+        "irrelevant": 14,
+        "weak_intent": 6
       }
     }
   ],
