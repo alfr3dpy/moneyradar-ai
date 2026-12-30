@@ -34,6 +34,16 @@ CONTEXT=re.compile(r"\b(?:business|customer|client|shop|store|team|company|agenc
 HARD_NO=re.compile(r"\b(?:deterministic witness|competing acquisition|mutex|deadlock|race condition|rust preview|segfault|stack trace|test case|unit test|sprint|roadmap|changelog|benchmark|pull request|release notes|sentry|fixme|acceptance criteria|user story|log out securely|stack overflow|coding interview|career advice|job interview|hiring thread|who is hiring|what are you working on|what are you building)\b",re.I)
 PROMO=re.compile(r"^\s*(?:show hn:|launch hn:|i (?:built|made|launched|created)|we (?:built|made|launched|created)|(?:feat|fix|refactor|chore|docs|test|ci)(?:\([^)]*\))?:|(?:us|story|task)[\s-]*\d+[\d.:]*\s*:)",re.I)
 GH_STORY=re.compile(r"\bas (?:an?|the) .{1,80},?\s+i want\b",re.I)
+# A request for an existing forum to implement a feature is not demand for
+# independently purchasable software. Match a platform as the subject, not
+# every mention of that platform (e.g. buyers seeking mention tracking).
+PLATFORM=r"(?:hacker news|hn|reddit|github|stackoverflow|stack overflow|discord|linkedin|twitter)"
+PLATFORM_FEATURE=re.compile(
+    r"^\s*(?:ask hn:\s*)?(?:why\s+(?:doesn['’]t|won['’]t|can['’]t)\s+)?"+PLATFORM+
+    r"\s+(?:(?:needs? to|should|must|ought to|has to|would benefit from)\s+(?:[a-z]+ly\s+)*|(?:please\s+))"
+    r"(?:add|implement|support|enable|offer|provide|fix|remove|introduce|have)\b"
+    r"|^\s*(?:ask hn:\s*)?why\s+(?:doesn['’]t|won['’]t|can['’]t)\s+"+PLATFORM+
+    r"\s+(?:add|implement|support|enable|offer|provide|fix|remove|introduce|have)\b",re.I)
 OLD=re.compile(r"\b(?:pdf (?:invoice|converter|export)|workflow automation|price monitor(?:ing)?|customer feedback|spreadsheet automation|open.source alternative)\b",re.I)
 STOP=set("a an the for to in of is are i we you my our with and or on at by from can do how ask hn need needs looking want would like please add request feature support issue tool app software new make use using unable cannot missing manual recommend recommendations best any what about should could".split())
 GENERIC=set("software tool service business company team small customer client manage tracking process alternative".split())
@@ -68,6 +78,7 @@ def qualify(row,day):
         # A generic feature ticket is not a buyer. Require explicit spending/friction.
         if not (PAY.search(title) or (WANT.search(title) and re.search(r"\b(?:manual(?:ly)?|hours? (?:a|per|each)|every day|time.consuming|tedious)\b",text,re.I))):return "weak_intent"
     elif source=="Hacker News":
+        if PLATFORM_FEATURE.search(title):return "platform_feature"
         if not (PAY.search(title) or WANT.search(title)):return "weak_intent"
         if not CONTEXT.search(text):return "irrelevant"
         if len(words(title)-GENERIC)<2:return "generic"
@@ -83,33 +94,38 @@ def make_jobs(day):
         for q in terms:
             jobs.append(("GitHub",q,sector,"https://api.github.com/search/issues",{"q":f'"{q}" in:title is:issue is:open created:>={recent} -label:bug',"sort":"created","order":"desc","per_page":20},"items"))
     return jobs
-def get_candidates(day,fetch=get,workers=4):
+def get_candidates(day,fetch=get,workers=4,stats=None):
     def run(job):
         source,term,sector,base,params,key=job
-        out=[];rejected={}
+        out=[];rejected={};seen=set()
         try:
             response=fetch(base,params)
             if not isinstance(response.get(key),list):raise ValueError("API shape")
             for x in response[key]:
                 if not isinstance(x,dict):continue
                 if source=="GitHub":
+                    oid=str(x.get("id",""))
+                    if oid.isdigit():seen.add("gh-"+oid)
                     row=dict(id="gh-"+str(x.get("id","")),url=x.get("html_url",""),title=clean(x.get("title"),300),desc=clean(x.get("body"),650),date=str(x.get("created_at",""))[:10],project=x.get("repository_url","").split("/repos/")[-1],comments=x.get("comments",0))
                 else:
                     oid=str(x.get("objectID",""))
                     if not oid.isdigit():continue
+                    seen.add("hn-"+oid)
                     row=dict(id="hn-"+oid,url="https://news.ycombinator.com/item?id="+oid,title=clean(x.get("title"),300),desc=clean(x.get("story_text"),650),date=str(x.get("created_at",""))[:10],project="",comments=x.get("num_comments",0))
                 row.update(kind=source,term=term,sector=sector)
                 reason=qualify(row,day)
                 if reason=="eligible":out.append(row)
                 else:rejected[reason]=rejected.get(reason,0)+1
-            return out,dict(source=source,term=term,ok=True,scanned=len(response[key]),eligible=len(out),rejected=rejected)
-        except Exception as e:return [],dict(source=source,term=term,ok=False,scanned=0,eligible=0,error=type(e).__name__+(" HTTP "+str(e.code) if hasattr(e,"code") else ""))
+            return out,dict(source=source,term=term,ok=True,scanned=len(response[key]),eligible=len(out),rejected=rejected),seen
+        except Exception as e:return [],dict(source=source,term=term,ok=False,scanned=0,eligible=0,error=type(e).__name__+(" HTTP "+str(e.code) if hasattr(e,"code") else "")),set()
     with ThreadPoolExecutor(max_workers=workers) as ex:
         batches=list(ex.map(run,make_jobs(day)))
-    rows={}; statuses=[]
-    for batch,status in batches:
-        statuses.append(status)
+    rows={}; statuses=[]; unique=set()
+    for batch,status,ids in batches:
+        statuses.append(status);unique.update(ids)
         for x in batch:rows.setdefault(x["id"],x)
+    if stats is not None:
+        stats["unique_scanned"]=len(unique)
     return list(rows.values()),statuses
 def related(a,b):
     if "url_hash" in b:
@@ -160,7 +176,7 @@ def read_list(path):
     return d
 def main():
     now=dt.datetime.now(ZoneInfo("Europe/Istanbul"));day=now.date()
-    rows,status=get_candidates(day)
+    stats={};rows,status=get_candidates(day,stats=stats)
     write_json(DATA/"demand-status.json",dict(date=str(day),checked_at=now.isoformat(),status=status))
     if not any(x["ok"] for x in status):
         print("All demand queries failed; last successful report preserved");return
@@ -169,10 +185,10 @@ def main():
     for s in status:
         for k,n in s.get("rejected",{}).items():rejected[k]=rejected.get(k,0)+n
     report=dict(schema="moneyradar-demand-v1",date=str(day),generated_at=now.isoformat(),candidates=selected,
-      scanned=sum(x["scanned"] for x in status),eligible=len(rows),duplicates=dupes,limited=limited,rejected=rejected,
+      scanned=sum(x["scanned"] for x in status),unique_scanned=stats["unique_scanned"],eligible=len(rows),duplicates=dupes,limited=limited,rejected=rejected,
       history_count=len(history),status=status,note="Gerçek kaynak ifadeleri, ticari talep veya doğrulanmış ödeme değildir. Başlıklar kaynak dilindedir. Yeni kanıt yoksa liste boş kalır.")
     write_json(DATA/"demand-history.json",history);write_json(DATA/"demand.json",report)
-    print(json.dumps({**{k:report[k] for k in ("date","scanned","eligible","duplicates","limited","rejected")},"published":len(selected),"queries_ok":sum(x["ok"] for x in status)},ensure_ascii=False))
+    print(json.dumps({**{k:report[k] for k in ("date","scanned","unique_scanned","eligible","duplicates","limited","rejected")},"published":len(selected),"queries_ok":sum(x["ok"] for x in status)},ensure_ascii=False))
 if __name__=="__main__":
     try:
         import world
