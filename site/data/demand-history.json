@@ -205,5 +205,28 @@
       "competition_search": "https://www.google.com/search?q=authentication%20hacker%20implement%20multifactor%20news%20software%20pricing",
       "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
     }
+  },
+  {
+    "published": "2026-12-31",
+    "url": "https://github.com/watchthelight/pawtropolis-tech/issues/502",
+    "title": "[00345.2] Stopping automatic orders keeps manual work possible",
+    "candidate": {
+      "id": "gh-7380355439",
+      "url": "https://github.com/watchthelight/pawtropolis-tech/issues/502",
+      "title": "[00345.2] Stopping automatic orders keeps manual work possible",
+      "desc": "Stopping automatic orders keeps manual work possible. Step 2 of 2 in #344. It is done when this is true and a test or a look in the browser shows it.",
+      "date": "2026-12-30",
+      "project": "watchthelight/pawtropolis-tech",
+      "comments": 0,
+      "kind": "GitHub",
+      "term": "work orders",
+      "sector": "Saha hizmeti",
+      "payment_language": false,
+      "payment_verified": false,
+      "type": "Çözüm arayışı",
+      "repo_search": "https://github.com/search?type=repositories&q=00345%20automatic%20keeps%20orders%20possible",
+      "competition_search": "https://www.google.com/search?q=00345%20automatic%20keeps%20orders%20possible%20software%20pricing",
+      "validation": "Önce kaynak sahibinin anlattığı işi ve mevcut çözümünü doğrula; sonra aynı sorunu yaşayan 3 kişiyle görüş. Ücretli pilot olmadan ürün geliştirme."
+    }
   }
 ]
